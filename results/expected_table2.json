@@ -1,0 +1,626 @@
+{
+  "description": "All 162 primary scores of Paper Table 2 (3 models x 9 benchmarks x 6 settings). For PerturbQA (P1) and Methionine oxidation (M3H), the none column corresponds to the training-examples-only control (train), matching Table 2.",
+  "models": {
+    "iquest_q1": {
+      "label": "IQuest-Q1",
+      "benchmarks": {
+        "P1": {
+          "name": "PerturbQA",
+          "metric": "AUROC",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.713",
+            "hetionet": "0.682",
+            "primekg": "0.725",
+            "optimuskg": "0.703",
+            "3m_biokn": "0.774",
+            "without_property": "0.713"
+          },
+          "scores_4dp": {
+            "none": 0.7129,
+            "hetionet": 0.682,
+            "primekg": 0.7246,
+            "optimuskg": 0.7034,
+            "3m_biokn": 0.7735,
+            "without_property": 0.7133
+          },
+          "pure_none_4dp": 0.603,
+          "pure_none_3dp": "0.603"
+        },
+        "P2": {
+          "name": "Knockdown identification",
+          "metric": "Top-1 acc.",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.290",
+            "hetionet": "0.295",
+            "primekg": "0.310",
+            "optimuskg": "0.335",
+            "3m_biokn": "0.750",
+            "without_property": "0.335"
+          },
+          "scores_4dp": {
+            "none": 0.29,
+            "hetionet": 0.295,
+            "primekg": 0.31,
+            "optimuskg": 0.335,
+            "3m_biokn": 0.75,
+            "without_property": 0.335
+          }
+        },
+        "P3": {
+          "name": "Compound response",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.820",
+            "hetionet": "0.836",
+            "primekg": "0.794",
+            "optimuskg": "0.818",
+            "3m_biokn": "0.875",
+            "without_property": "0.815"
+          },
+          "scores_4dp": {
+            "none": 0.8196,
+            "hetionet": 0.8356,
+            "primekg": 0.7943,
+            "optimuskg": 0.8181,
+            "3m_biokn": 0.875,
+            "without_property": 0.8154
+          }
+        },
+        "M1": {
+          "name": "ProteinGym",
+          "metric": "Spearman",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.219",
+            "hetionet": "0.245",
+            "primekg": "0.249",
+            "optimuskg": "0.259",
+            "3m_biokn": "0.396",
+            "without_property": "0.272"
+          },
+          "scores_4dp": {
+            "none": 0.2187,
+            "hetionet": 0.2449,
+            "primekg": 0.2487,
+            "optimuskg": 0.2587,
+            "3m_biokn": 0.396,
+            "without_property": 0.2721
+          }
+        },
+        "M2": {
+          "name": "Mutation--interaction",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.582",
+            "hetionet": "0.647",
+            "primekg": "0.596",
+            "optimuskg": "0.540",
+            "3m_biokn": "0.669",
+            "without_property": "0.614"
+          },
+          "scores_4dp": {
+            "none": 0.5823,
+            "hetionet": 0.6468,
+            "primekg": 0.5955,
+            "optimuskg": 0.5398,
+            "3m_biokn": 0.669,
+            "without_property": 0.6142
+          }
+        },
+        "M3H": {
+          "name": "Methionine oxidation",
+          "metric": "Concordance",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.514",
+            "hetionet": "0.523",
+            "primekg": "0.511",
+            "optimuskg": "0.550",
+            "3m_biokn": "0.638",
+            "without_property": "0.527"
+          },
+          "scores_4dp": {
+            "none": 0.514,
+            "hetionet": 0.5229,
+            "primekg": 0.5112,
+            "optimuskg": 0.55,
+            "3m_biokn": 0.6376,
+            "without_property": 0.527
+          },
+          "pure_none_4dp": 0.5191,
+          "pure_none_3dp": "0.519"
+        },
+        "S1": {
+          "name": "TrIP-seq",
+          "metric": "Accuracy",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.560",
+            "hetionet": "0.485",
+            "primekg": "0.545",
+            "optimuskg": "0.565",
+            "3m_biokn": "0.670",
+            "without_property": "0.535"
+          },
+          "scores_4dp": {
+            "none": 0.56,
+            "hetionet": 0.485,
+            "primekg": 0.545,
+            "optimuskg": 0.565,
+            "3m_biokn": 0.67,
+            "without_property": 0.535
+          }
+        },
+        "S2": {
+          "name": "TFIso1",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.539",
+            "hetionet": "0.500",
+            "primekg": "0.536",
+            "optimuskg": "0.500",
+            "3m_biokn": "0.683",
+            "without_property": "0.577"
+          },
+          "scores_4dp": {
+            "none": 0.5385,
+            "hetionet": 0.4997,
+            "primekg": 0.5357,
+            "optimuskg": 0.4998,
+            "3m_biokn": 0.6829,
+            "without_property": 0.577
+          }
+        },
+        "S3": {
+          "name": "Exon usage",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.481",
+            "hetionet": "0.509",
+            "primekg": "0.538",
+            "optimuskg": "0.799",
+            "3m_biokn": "0.976",
+            "without_property": "0.505"
+          },
+          "scores_4dp": {
+            "none": 0.4813,
+            "hetionet": 0.5091,
+            "primekg": 0.5377,
+            "optimuskg": 0.7993,
+            "3m_biokn": 0.9759,
+            "without_property": 0.5053
+          }
+        }
+      }
+    },
+    "deepseek_flash": {
+      "label": "DeepSeek-Flash",
+      "benchmarks": {
+        "P1": {
+          "name": "PerturbQA",
+          "metric": "AUROC",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.735",
+            "hetionet": "0.700",
+            "primekg": "0.746",
+            "optimuskg": "0.738",
+            "3m_biokn": "0.807",
+            "without_property": "0.738"
+          },
+          "scores_4dp": {
+            "none": 0.7354,
+            "hetionet": 0.6999,
+            "primekg": 0.7458,
+            "optimuskg": 0.7379,
+            "3m_biokn": 0.8074,
+            "without_property": 0.738
+          },
+          "pure_none_4dp": 0.6147,
+          "pure_none_3dp": "0.615"
+        },
+        "P2": {
+          "name": "Knockdown identification",
+          "metric": "Top-1 acc.",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.305",
+            "hetionet": "0.370",
+            "primekg": "0.385",
+            "optimuskg": "0.345",
+            "3m_biokn": "0.745",
+            "without_property": "0.395"
+          },
+          "scores_4dp": {
+            "none": 0.305,
+            "hetionet": 0.37,
+            "primekg": 0.385,
+            "optimuskg": 0.345,
+            "3m_biokn": 0.745,
+            "without_property": 0.395
+          }
+        },
+        "P3": {
+          "name": "Compound response",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.807",
+            "hetionet": "0.816",
+            "primekg": "0.812",
+            "optimuskg": "0.815",
+            "3m_biokn": "0.890",
+            "without_property": "0.823"
+          },
+          "scores_4dp": {
+            "none": 0.8069,
+            "hetionet": 0.816,
+            "primekg": 0.8121,
+            "optimuskg": 0.815,
+            "3m_biokn": 0.8902,
+            "without_property": 0.8226
+          }
+        },
+        "M1": {
+          "name": "ProteinGym",
+          "metric": "Spearman",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.307",
+            "hetionet": "0.314",
+            "primekg": "0.317",
+            "optimuskg": "0.325",
+            "3m_biokn": "0.430",
+            "without_property": "0.336"
+          },
+          "scores_4dp": {
+            "none": 0.3069,
+            "hetionet": 0.3139,
+            "primekg": 0.3171,
+            "optimuskg": 0.3253,
+            "3m_biokn": 0.4296,
+            "without_property": 0.3361
+          }
+        },
+        "M2": {
+          "name": "Mutation--interaction",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.669",
+            "hetionet": "0.635",
+            "primekg": "0.660",
+            "optimuskg": "0.676",
+            "3m_biokn": "0.732",
+            "without_property": "0.692"
+          },
+          "scores_4dp": {
+            "none": 0.6686,
+            "hetionet": 0.6345,
+            "primekg": 0.6596,
+            "optimuskg": 0.6758,
+            "3m_biokn": 0.7316,
+            "without_property": 0.6921
+          }
+        },
+        "M3H": {
+          "name": "Methionine oxidation",
+          "metric": "Concordance",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.560",
+            "hetionet": "0.529",
+            "primekg": "0.552",
+            "optimuskg": "0.574",
+            "3m_biokn": "0.652",
+            "without_property": "0.550"
+          },
+          "scores_4dp": {
+            "none": 0.56,
+            "hetionet": 0.5294,
+            "primekg": 0.552,
+            "optimuskg": 0.5744,
+            "3m_biokn": 0.6518,
+            "without_property": 0.5501
+          },
+          "pure_none_4dp": 0.5466,
+          "pure_none_3dp": "0.547"
+        },
+        "S1": {
+          "name": "TrIP-seq",
+          "metric": "Accuracy",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.535",
+            "hetionet": "0.545",
+            "primekg": "0.565",
+            "optimuskg": "0.580",
+            "3m_biokn": "0.670",
+            "without_property": "0.555"
+          },
+          "scores_4dp": {
+            "none": 0.535,
+            "hetionet": 0.545,
+            "primekg": 0.565,
+            "optimuskg": 0.58,
+            "3m_biokn": 0.67,
+            "without_property": 0.555
+          }
+        },
+        "S2": {
+          "name": "TFIso1",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.530",
+            "hetionet": "0.539",
+            "primekg": "0.557",
+            "optimuskg": "0.486",
+            "3m_biokn": "0.735",
+            "without_property": "0.562"
+          },
+          "scores_4dp": {
+            "none": 0.5302,
+            "hetionet": 0.5392,
+            "primekg": 0.5568,
+            "optimuskg": 0.4859,
+            "3m_biokn": 0.7351,
+            "without_property": 0.5622
+          }
+        },
+        "S3": {
+          "name": "Exon usage",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.522",
+            "hetionet": "0.545",
+            "primekg": "0.531",
+            "optimuskg": "0.831",
+            "3m_biokn": "0.978",
+            "without_property": "0.515"
+          },
+          "scores_4dp": {
+            "none": 0.5218,
+            "hetionet": 0.5448,
+            "primekg": 0.5309,
+            "optimuskg": 0.8306,
+            "3m_biokn": 0.9784,
+            "without_property": 0.5145
+          }
+        }
+      }
+    },
+    "glm_5_3_flash": {
+      "label": "GLM-5.3-Flash",
+      "benchmarks": {
+        "P1": {
+          "name": "PerturbQA",
+          "metric": "AUROC",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.701",
+            "hetionet": "0.705",
+            "primekg": "0.704",
+            "optimuskg": "0.711",
+            "3m_biokn": "0.781",
+            "without_property": "0.710"
+          },
+          "scores_4dp": {
+            "none": 0.7005,
+            "hetionet": 0.7053,
+            "primekg": 0.7035,
+            "optimuskg": 0.7105,
+            "3m_biokn": 0.781,
+            "without_property": 0.71
+          },
+          "pure_none_4dp": 0.6047,
+          "pure_none_3dp": "0.605"
+        },
+        "P2": {
+          "name": "Knockdown identification",
+          "metric": "Top-1 acc.",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.260",
+            "hetionet": "0.330",
+            "primekg": "0.295",
+            "optimuskg": "0.295",
+            "3m_biokn": "0.710",
+            "without_property": "0.305"
+          },
+          "scores_4dp": {
+            "none": 0.26,
+            "hetionet": 0.33,
+            "primekg": 0.295,
+            "optimuskg": 0.295,
+            "3m_biokn": 0.71,
+            "without_property": 0.305
+          }
+        },
+        "P3": {
+          "name": "Compound response",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noP",
+          "scores_3dp": {
+            "none": "0.745",
+            "hetionet": "0.780",
+            "primekg": "0.757",
+            "optimuskg": "0.790",
+            "3m_biokn": "0.862",
+            "without_property": "0.754"
+          },
+          "scores_4dp": {
+            "none": 0.7449,
+            "hetionet": 0.7801,
+            "primekg": 0.7571,
+            "optimuskg": 0.7901,
+            "3m_biokn": 0.862,
+            "without_property": 0.7542
+          }
+        },
+        "M1": {
+          "name": "ProteinGym",
+          "metric": "Spearman",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.292",
+            "hetionet": "0.296",
+            "primekg": "0.284",
+            "optimuskg": "0.306",
+            "3m_biokn": "0.419",
+            "without_property": "0.309"
+          },
+          "scores_4dp": {
+            "none": 0.2916,
+            "hetionet": 0.2955,
+            "primekg": 0.2838,
+            "optimuskg": 0.3057,
+            "3m_biokn": 0.4192,
+            "without_property": 0.3091
+          }
+        },
+        "M2": {
+          "name": "Mutation--interaction",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.632",
+            "hetionet": "0.606",
+            "primekg": "0.638",
+            "optimuskg": "0.675",
+            "3m_biokn": "0.757",
+            "without_property": "0.621"
+          },
+          "scores_4dp": {
+            "none": 0.6317,
+            "hetionet": 0.6063,
+            "primekg": 0.6378,
+            "optimuskg": 0.6747,
+            "3m_biokn": 0.7568,
+            "without_property": 0.621
+          }
+        },
+        "M3H": {
+          "name": "Methionine oxidation",
+          "metric": "Concordance",
+          "none_arm_key": "train",
+          "ablation_arm_key": "3m_biokn_noM",
+          "scores_3dp": {
+            "none": "0.547",
+            "hetionet": "0.535",
+            "primekg": "0.510",
+            "optimuskg": "0.549",
+            "3m_biokn": "0.638",
+            "without_property": "0.533"
+          },
+          "scores_4dp": {
+            "none": 0.5468,
+            "hetionet": 0.5346,
+            "primekg": 0.5101,
+            "optimuskg": 0.5493,
+            "3m_biokn": 0.6377,
+            "without_property": 0.5329
+          },
+          "pure_none_4dp": 0.5143,
+          "pure_none_3dp": "0.514"
+        },
+        "S1": {
+          "name": "TrIP-seq",
+          "metric": "Accuracy",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.530",
+            "hetionet": "0.535",
+            "primekg": "0.575",
+            "optimuskg": "0.605",
+            "3m_biokn": "0.680",
+            "without_property": "0.530"
+          },
+          "scores_4dp": {
+            "none": 0.53,
+            "hetionet": 0.535,
+            "primekg": 0.575,
+            "optimuskg": 0.605,
+            "3m_biokn": 0.68,
+            "without_property": 0.53
+          }
+        },
+        "S2": {
+          "name": "TFIso1",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.511",
+            "hetionet": "0.485",
+            "primekg": "0.534",
+            "optimuskg": "0.590",
+            "3m_biokn": "0.670",
+            "without_property": "0.517"
+          },
+          "scores_4dp": {
+            "none": 0.5109,
+            "hetionet": 0.4853,
+            "primekg": 0.5336,
+            "optimuskg": 0.5904,
+            "3m_biokn": 0.6699,
+            "without_property": 0.5165
+          }
+        },
+        "S3": {
+          "name": "Exon usage",
+          "metric": "AUROC",
+          "none_arm_key": "none",
+          "ablation_arm_key": "3m_biokn_noS",
+          "scores_3dp": {
+            "none": "0.524",
+            "hetionet": "0.515",
+            "primekg": "0.519",
+            "optimuskg": "0.829",
+            "3m_biokn": "0.982",
+            "without_property": "0.519"
+          },
+          "scores_4dp": {
+            "none": 0.5235,
+            "hetionet": 0.5145,
+            "primekg": 0.5186,
+            "optimuskg": 0.8289,
+            "3m_biokn": 0.9816,
+            "without_property": 0.5185
+          }
+        }
+      }
+    }
+  }
+}

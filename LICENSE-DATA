@@ -1,0 +1,94 @@
+# 3M-BioKN Data, Benchmark, and Prediction Collection License
+
+This license governs the **3M-BioKN public data release** (Apache Parquet tables
+in `data_a3/`, readable directly via DuckDB or loaded into PostgreSQL 16 via
+`scripts/load_postgres.sh`), together with the curated **benchmark task slices**
+(`benchmarks/tasks/`), **verbatim prompt archives** (`benchmarks/prompts/`),
+**transparent leakage masks** (`benchmarks/benchmark_masks.json`), and
+**official model prediction archives** (`results/`).
+
+Source code in the 3M-BioKN code repository (`biokn/`, `sql/`, `scripts/`,
+`tests/`, `benchmarks/scoring/`, `benchmarks/runners/`, `benchmarks/rivals/`,
+`docker-compose.yml`, and `pyproject.toml`) is licensed separately under the
+**MIT License** (see `LICENSE` in the code repository).
+
+---
+
+## 1. Collection License: CC BY-NC-SA 4.0
+
+The original compilation, relational schema annotations, harmonized benchmark
+slices, prompt archives, leakage masks, and official model prediction archives
+created by the 3M-BioKN authors are licensed under the **Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0)**.
+
+Full legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+### Human-Readable Summary (Not a Substitute for the Legal Code)
+
+You are free to:
+- **Share** -- copy and redistribute the material in any medium or format.
+- **Adapt** -- remix, transform, and build upon the material.
+
+Under the following terms:
+- **Attribution** -- You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made.
+- **NonCommercial** -- You may not use the material for commercial purposes.
+- **ShareAlike** -- If you remix, transform, or build upon the material, you
+  must distribute your contributions under the same license as the original.
+- **No additional restrictions** -- You may not apply legal terms or
+  technological measures that legally restrict others from doing anything the
+  license permits.
+
+---
+
+## 2. Collection Notice and Preservation of Upstream Licenses
+
+The 3M-BioKN public Parquet release (`data_a3/`) is distributed as a
+**Collection** assembling records from multiple independent public biomedical
+resources. Distributing the combined Collection under CC BY-NC-SA 4.0 does
+**not** re-license upstream records under more restrictive terms:
+
+- **Tier A -- Permissive Upstream Records** (`CC0-1.0`, `Public-Domain`, `MIT`,
+  `Apache-2.0`, `CC-BY-4.0`): Remain governed by their respective upstream
+  licenses recorded in the `source_license` column, rather than being
+  re-licensed under CC BY-NC-SA 4.0.
+- **Tier B -- ShareAlike Upstream Records** (`CC-BY-SA-3.0`, `CC-BY-SA-4.0`,
+  including ChEMBL, BindingDB, Human Protein Atlas [HPA], and TRRUST v2):
+  Remain governed by their respective upstream `source_license` terms and are
+  **not** re-licensed under CC BY-NC-SA 4.0. Any standalone extraction,
+  adaptation, or redistribution of Tier B records must comply with the
+  applicable upstream CC BY-SA 3.0 or CC BY-SA 4.0 license.
+- **Tier C -- Non-Commercial Academic Upstream Records** (`CC-BY-NC-SA-4.0`,
+  such as X-Atlas/Orion, and `Academic-NC`, such as Broad CLUE LINCS L1000 and
+  BioLiP2): Remain restricted to non-commercial academic and research use under
+  their upstream terms. Because the full Collection incorporates Tier C records,
+  redistribution or use of the full combined dataset is restricted to
+  non-commercial research under CC BY-NC-SA 4.0.
+
+---
+
+## 3. Source-Level Provenance and Permissive Filtering
+
+Core entity, edge, molecular-view, protein-feature, exon-PSI, perturbation
+screen, and LINCS L1000 tables (`lincs_compounds` and `lincs_signatures`, tagged
+`Academic-NC`) carry an explicit `source_license` column so downstream users can
+audit upstream provenance or filter to strictly permissive records directly in
+SQL (PostgreSQL 16 or DuckDB):
+
+```sql
+SELECT *
+FROM biokn.edges
+WHERE source_license IN (
+    'CC0-1.0',
+    'Public-Domain',
+    'MIT',
+    'Apache-2.0',
+    'CC-BY-4.0'
+);
+```
+
+See [`DATA_LICENSES.md`](DATA_LICENSES.md) for the complete source-by-source
+provenance inventory, license breakdown, and list of hard-excluded restricted
+upstream resources.

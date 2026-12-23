@@ -1,0 +1,1793 @@
+[
+ {
+  "qi": 0,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "meprednisone",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 1,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "nilotinib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 2,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "SGI-1776",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 3,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "trichostatin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 4,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "bosutinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 5,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "UNC0379",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 6,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Altretamine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 7,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "fulvestrant",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 8,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "pelitinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 9,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Andarine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 10,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "PCI-34051",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 11,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "baricitinib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 12,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "curcumin",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 13,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "PD98059",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 14,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Gandotinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 15,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "regorafenib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 16,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Ellagic",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 17,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Streptozotocin",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 18,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "belinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 19,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "resveratrol",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 20,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "ITSA-1",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 21,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "luminespib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 22,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Divalproex",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 23,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "GSK",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 24,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "MC1568",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 25,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "sirtinol",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 26,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Enzastaurin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 27,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "lomustine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 28,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Fedratinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 29,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Pirarubicin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 30,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "lenalidomide",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 31,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "quisinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 32,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Dacinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 33,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "Barasertib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 34,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "rigosertib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 35,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "S3I-201",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 36,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "AR-42",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 37,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "PF-573228",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 38,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "capecitabine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 39,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "(+)-JQ1",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 40,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "BMS-536924",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 41,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "SNS-314",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 42,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "veliparib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 43,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "toremifene",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 44,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "RG108",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 45,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "ruxolitinib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 46,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "BRD4770",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 47,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "linifanib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 48,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "vandetanib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 49,
+  "source": "mcf7",
+  "set": "old",
+  "cell": "MCF7",
+  "name": "nintedanib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 50,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "AICAR",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 51,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "AT9283",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 52,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "AZD1480",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 53,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Aurora",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 54,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Azacitidine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 55,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "BMS-265246",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 56,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "BMS-754807",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 57,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "BMS-911543",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 58,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "CUDC-101",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 59,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "CUDC-907",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 60,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Cediranib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 61,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Danusertib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 62,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Dasatinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 63,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Droxinostat",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 64,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "EED226",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 65,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "ENMD-2076",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 66,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "FLLL32",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 67,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "GSK1070916",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 68,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "IOX2",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 69,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "KI16425",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 70,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "KW-2449",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 71,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "M344",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 72,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Mesna",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 73,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Obatoclax",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 74,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "PF-3845",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 75,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "PFI-1",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 76,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "PHA-680632",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 77,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Ramelteon",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 78,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Roscovitine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 79,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "SRT2104",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 80,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "SRT3025",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 81,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Selisistat",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 82,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "TAK-901",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 83,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "TG101209",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 84,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Tucidinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 85,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "Valproic",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 86,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "abexinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 87,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "aminoglutethimide",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 88,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "busulfan",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 89,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "celecoxib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 90,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "cimetidine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 91,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "clevudine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 92,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "crizotinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 93,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "disulfiram",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 94,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "entinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 95,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "givinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 96,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "hesperadin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 97,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "ivosidenib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 98,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "lapatinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 99,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "maraviroc",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 100,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "mocetinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 101,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "momelotinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 102,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "ofloxacin",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 103,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "panobinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 104,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "pracinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 105,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "prednisone",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 106,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "resminostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 107,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "sorafenib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 108,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "tacedinaline",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 109,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "tanespimycin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 110,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "tazemetostat",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 111,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "trametinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 112,
+  "source": "mcf7",
+  "set": "new",
+  "cell": "MCF7",
+  "name": "zileuton",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 113,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "1360705-96-9",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 114,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "141400-58-0",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 115,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "212631-79-3",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 116,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "232271-19-1",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 117,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "391210-10-9",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 118,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "5,5'-(2,5-Furandiyl)bis-2-thiophenemethanol",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 119,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "5-Fluorouracil",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 120,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "722544-51-6",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 121,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "878739-06-1",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 122,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "AZD8055",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 123,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Alectinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 124,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Alitretinoin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 125,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "BI 2536",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 126,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Belinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 127,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Bortezomib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 128,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Bosutinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 129,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "CGI-1746",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 130,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Cediranib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 131,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Clofarabine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 132,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Dacinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 133,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Dasatinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 134,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Decitabine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 135,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Doramapimod",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 136,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "EC-08-KS82",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 137,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "EPZ020411",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 138,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Erlotinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 139,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Everolimus",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 140,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Filgotinib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 141,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Firategrast",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 142,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Flavopiridol",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 143,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "GDC-0834",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 144,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "GSK126",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 145,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "IB-06-YD91",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 146,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Idelalisib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 147,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Isotretinoin",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 148,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Istaroxime",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 149,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "JNJ-7706621",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 150,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "MK-2206",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 151,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "MS023",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 152,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Midostaurin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 153,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Navitoclax",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 154,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "PJ34",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 155,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "PONATINIB",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 156,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Palbociclib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 157,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Pioglitazone",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 158,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "RUCAPARIB",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 159,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "RefChem:560289",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 160,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Refametinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 161,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Repaglinide",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 162,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "SGC707",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 163,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Selumetinib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 164,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Sepantronium",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 165,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Tacedinaline",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 166,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Tipifarnib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 167,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Tofacitinib",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 168,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "VALPROIC ACID",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 169,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Vemurafenib",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 170,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Vorinostat",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 171,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "Ximelegatran",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 172,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "atorvastatin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 173,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "caffeine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 174,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "calcitriol",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 175,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "cycloheximide",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 176,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "dexamethasone",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 177,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "estradiol",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 178,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "floxuridine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 179,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "fluvoxamine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 180,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "gamma-aminobutyric acid",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 181,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "gossypol",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 182,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "griseofulvin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 183,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "hexachlorophene",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 184,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "hydroxyurea",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 185,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "k-252a",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 186,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "lfm-a13",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 187,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "losartan",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 188,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "metformin",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 189,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "mifepristone",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 190,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "nitrendipine",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 191,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "nocodazole",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 192,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "papaverine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 193,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "pentoxifylline",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 194,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "raloxifene",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 195,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "rosiglitazone",
+  "label": "weak",
+  "y": 0
+ },
+ {
+  "qi": 196,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "temozolomide",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 197,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "trifluoperazine",
+  "label": "strong",
+  "y": 1
+ },
+ {
+  "qi": 198,
+  "source": "u2os",
+  "set": "new",
+  "cell": "U2OS",
+  "name": "troglitazone",
+  "label": "weak",
+  "y": 0
+ }
+]

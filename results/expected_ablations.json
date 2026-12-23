@@ -1,0 +1,99 @@
+{
+  "description": "Reference scores for targeted biological ablations, cross-property ablations, counterfactual evidence swaps/rotations, representation ladders, and hyperparameter sweeps (IQuest-Q1).",
+  "bioabl": {
+    "P2": {
+      "3m_biokn_fullR": 0.725,
+      "3m_biokn_singleK562": 0.625
+    },
+    "M3H": {
+      "3m_biokn_noStruct": 0.5526,
+      "3m_biokn_noHom": 0.6343
+    },
+    "S3": {
+      "3m_biokn_noPSI": 0.7828
+    },
+    "M1": {
+      "3m_biokn_noStruct": 0.3307,
+      "3m_biokn_noHom": 0.3765
+    }
+  },
+  "cross_property_xabl": {
+    "P2": {
+      "3m_biokn_noM": 0.725,
+      "3m_biokn_noS": 0.74
+    },
+    "M1": {
+      "3m_biokn_noP": 0.3983,
+      "3m_biokn_noS": 0.3825
+    },
+    "S3": {
+      "3m_biokn_noM": 0.9789,
+      "3m_biokn_noP": 0.9803
+    }
+  },
+  "counterfactuals": {
+    "P2_swap_200q": {
+      "top1_3m_biokn_swap": 0.095,
+      "follow_swapped_profile_rate": 0.7
+    },
+    "M1_shuffle": {
+      "official_spearman_imputed": 0.2275
+    }
+  },
+  "representation_ladders": {
+    "P2_rand": 0.745,
+    "P2_step": {
+      "3m_biokn_noEff": 0.685,
+      "3m_biokn_noNull": 0.705,
+      "3m_biokn_noCell": 0.745,
+      "3m_biokn_triple": 0.73
+    },
+    "P2_step_repr": {
+      "3m_biokn_noEffR": 0.655,
+      "3m_biokn_tripleR": 0.705
+    },
+    "P1_step_100q": {
+      "3m_biokn": 0.7495,
+      "train": 0.697,
+      "3m_biokn_noP": 0.6973,
+      "3m_biokn_noEffR": 0.7585,
+      "3m_biokn_noNull": 0.763,
+      "3m_biokn_noCell": 0.7284,
+      "3m_biokn_tripleR": 0.7112
+    }
+  },
+  "hyperparameters": {
+    "P2_budget_100q": {
+      "10": {
+        "3m_biokn": 0.57,
+        "optimuskg": 0.3
+      },
+      "20": {
+        "3m_biokn": 0.66,
+        "optimuskg": 0.29
+      },
+      "30": {
+        "3m_biokn": 0.71,
+        "optimuskg": 0.31
+      }
+    },
+    "P2_rerun_200q": {
+      "3m_biokn": 0.78,
+      "optimuskg": 0.315
+    },
+    "P1_train_frac_100q": {
+      "100%": {
+        "3m_biokn": 0.7495,
+        "train": 0.697
+      },
+      "50%": {
+        "3m_biokn": 0.7164,
+        "train": 0.6629
+      },
+      "25%": {
+        "3m_biokn": 0.7294,
+        "train": 0.625
+      }
+    }
+  }
+}

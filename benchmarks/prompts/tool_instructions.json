@@ -1,0 +1,46 @@
+{
+  "use_line_placeholder": "Use the information above together with your own knowledge.",
+  "tools_text_template": "Use the tools to gather evidence before answering. Your only tools are the ones provided in this session (names starting with mcp__kg__); there is no shell, no file access and no internet. You may make at most {k} tool calls in total.\n\nCombine your own biological knowledge with what the tools return. It may be incomplete, weak or noisy, so weigh each piece by how informative it is rather than relying on it alone.",
+  "pure_text": "Answer from your own knowledge. No tools are available in this session; there is no shell, no file access and no internet.",
+  "default_max_tool_calls": 60,
+  "p1_prompt_replacements": {
+    "none_line": "No knowledge graph evidence is provided. Use your own biological knowledge.",
+    "train_line": "No knowledge graph evidence is provided. Use your own biological knowledge together with the K562 training results above.",
+    "train_replacement": "Take the K562 training results above into account. Use the information above together with your own knowledge."
+  },
+  "benchmark_prompt_files": {
+    "P1": {
+      "none": "P1_none.jsonl.gz",
+      "train_and_tools": "P1_train.jsonl.gz"
+    },
+    "P2": {
+      "base": "P2.jsonl.gz"
+    },
+    "P3": {
+      "base": "P3.jsonl.gz"
+    },
+    "M1": {
+      "base": "M1.jsonl.gz"
+    },
+    "M2": {
+      "base": "M2.jsonl.gz"
+    },
+    "M3H": {
+      "none": "M3H_none.jsonl.gz",
+      "train_and_tools": "M3H_train.jsonl.gz"
+    },
+    "S1": {
+      "base": "S1.jsonl.gz"
+    },
+    "S2": {
+      "base": "S2.jsonl.gz"
+    },
+    "S3": {
+      "base": "S3.jsonl.gz"
+    },
+    "3M-Chain": {
+      "none": "3M_Chain_none.jsonl.gz",
+      "tools": "3M_Chain_tools.jsonl.gz"
+    }
+  }
+}

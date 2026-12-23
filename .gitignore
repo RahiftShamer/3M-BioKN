@@ -1,0 +1,34 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging & virtual environments
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.*
+
+# OS & temporary artifacts
+.DS_Store
+*.log
+*.tmp
+
+# Large local datasets, database dumps, and experiment run outputs
+# Note: Do NOT globally ignore *.parquet; benchmarks/tasks/*/*.parquet
+# are small tracked task files required for offline benchmark reproduction.
+data_a3/
+data_a3_*/
+/data/
+runs_*/
+*.dump
+*.duckdb
+*.duckdb.wal

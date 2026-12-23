@@ -1,0 +1,665 @@
+{"gene": "AATF", "perturbations": ["EPRS", "INTS5", "PSMD11", "ALG13", "ILF2", "MED20", "BYSL"]}
+{"gene": "ACAT2", "perturbations": ["POLRMT", "MRPL43", "MBTPS1", "HUWE1", "SMARCE1"]}
+{"gene": "ACIN1", "perturbations": ["MRPL2", "TSR2", "RPA3", "CDC5L", "SSBP1", "GPS1"]}
+{"gene": "ACP5", "perturbations": ["RPLP1", "SUGT1", "NDUFB8", "PPP1R8", "GAB2", "MRPL16", "DDX49"]}
+{"gene": "ACSM3", "perturbations": ["BNIP1", "SNRNP25", "BUB3", "CCT2", "RANGAP1", "ARMC7", "EXOSC2"]}
+{"gene": "ACTG1", "perturbations": ["INTS1", "CCT7", "CAPZB", "CSTF1", "GPS1", "COPS2", "COPS6", "WDR26", "TCOF1", "CCT2", "XRN2", "MRPL27"]}
+{"gene": "ACTR3", "perturbations": ["CAPZB", "LTV1", "RRP9"]}
+{"gene": "AGPS", "perturbations": ["LSM5", "DNAJC8", "DDX56", "VPS28", "RFC3", "HIST1H2AE"]}
+{"gene": "AHCY", "perturbations": ["POLD3", "C1QBP", "PSMA2", "GTF2H3", "MOB4", "TBP"]}
+{"gene": "AHNAK", "perturbations": ["NFRKB", "BUB3", "MED6", "OPA1", "RBM19"]}
+{"gene": "AIF1", "perturbations": ["MCMBP", "HUWE1", "SRRM1", "INTS5", "DHX36", "GPS1", "KLHL11", "KIF20A", "PSMD4", "TBP"]}
+{"gene": "AKIP1", "perturbations": ["BUB3", "RPLP1", "SMN2", "RPL4", "SNRPC", "MRPL38"]}
+{"gene": "AKR7A2", "perturbations": ["RPS6", "GINS3", "CMTR1", "KIF20A", "ACTL6A", "RPS18", "PSMC1", "SMARCE1", "POLRMT", "RPL31", "LSM10", "PCBP1", "DICER1"]}
+{"gene": "ALAS2", "perturbations": ["PRIM2", "GAB2", "GINS3", "KIF20A", "CHD4", "HNRNPC", "WDR75", "TPR", "POLR1C", "POLD3", "SRSF10", "CPSF4", "MOB4", "SUGT1", "RFC3", "BCR", "CCT2", "XPO1", "RRM1"]}
+{"gene": "ALG14", "perturbations": ["RPLP1", "RPS15", "THAP11", "URB2", "RPS6", "KRR1", "RBM4"]}
+{"gene": "ANAPC16", "perturbations": ["PPP1R8", "RBMX2", "ETF1", "MED1", "PHB", "PELP1"]}
+{"gene": "ANKRD10", "perturbations": ["COG2", "BYSL", "SRP68", "BNIP1", "NAT10", "RAD21", "CNOT3"]}
+{"gene": "ANXA2", "perturbations": ["PSMD11", "ILF2", "PARN", "PSMC1", "PSMG3", "INTS5", "THOC6", "XRN2", "SMARCE1", "PSMD4", "BYSL"]}
+{"gene": "ANXA2R", "perturbations": ["MRPS2", "EXOSC6", "ILF2", "RPLP1"]}
+{"gene": "ANXA5", "perturbations": ["CCT7", "ETF1", "DDX56", "MED29"]}
+{"gene": "ANXA6", "perturbations": ["NOP58", "MED1", "THAP11", "FARSA", "UQCRFS1", "CHD4", "CNOT3", "ZNF674", "SUGT1"]}
+{"gene": "AP2S1", "perturbations": ["RAD21", "PSMD11", "POLR2C", "RANGAP1", "UQCRFS1", "MRPS28", "NAA38"]}
+{"gene": "APC", "perturbations": ["PHB", "GTF2E1", "DDX10", "SRSF10", "RRM1"]}
+{"gene": "APOE", "perturbations": ["MED1", "TIMELESS", "EIF6", "ORC6", "ATF5", "RPL23", "ILF2", "BCR", "BDP1", "EXOSC2", "RFC3", "DDX24", "ABCE1", "INTS5", "WDR26", "DDX56", "MCM3AP", "POLD3", "TIMM9", "SMARCE1", "RPL36", "XPO1", "MED20", "GINS3", "SFSWAP", "PRIM2", "CEBPZ", "PPP1R8", "TPR", "LAS1L", "NIFK", "EBNA1BP2", "INTS1", "RPL4"]}
+{"gene": "APRT", "perturbations": ["CMTR1", "SNRPC", "SUPT5H", "PRPF3", "GINS3", "ACTL6A", "SRSF10", "CDC5L", "SDE2", "INTS1", "NAA10", "ATP6V1B2"]}
+{"gene": "ARF4", "perturbations": ["RBM19", "URB2", "OGFOD1", "DNAJC8", "TBC1D28"]}
+{"gene": "ARHGEF6", "perturbations": ["JAZF1", "UQCRFS1", "MED29", "AHCY", "OPA1", "HUWE1"]}
+{"gene": "ARL2", "perturbations": ["GRB2", "MRPL38", "PSMA2", "MRPL2", "SNRNP25"]}
+{"gene": "ARL6IP5", "perturbations": ["RAD21", "GPS1", "MRPL43", "NRBP1", "NUDCD3", "NUP133", "ACTL6A", "CCT7", "NFRKB"]}
+{"gene": "ARL8B", "perturbations": ["OGFOD1", "RBMX2", "TOP1"]}
+{"gene": "ARPC1B", "perturbations": ["METAP2", "CEBPZ", "NAA10"]}
+{"gene": "ARPC2", "perturbations": ["METTL3", "RPS20", "SNRPC", "WDR75", "PWP1", "ABCE1"]}
+{"gene": "ARPC3", "perturbations": ["SNRNP25", "RPL4", "CDC5L", "MRPL51", "RPS26", "RBM4", "TMEM199"]}
+{"gene": "ARPC5", "perturbations": ["ATP6V1B2", "NUDCD3", "C6orf15", "CAPZB"]}
+{"gene": "ARV1", "perturbations": ["SGPP1", "EIF6", "POLR1C", "HSPE1", "MARS", "TAF5"]}
+{"gene": "ASAH1", "perturbations": ["MED1", "ENO1", "RPL4", "MED29", "XPO1", "MCM3AP", "GAB2", "MED6", "RPL17", "RPS20", "DDX49", "MED14", "WDR75", "NRBP1", "TAF12", "POLR1C"]}
+{"gene": "ASL", "perturbations": ["KCNA10", "NELFB", "OGFOD1", "POP7", "XRN2", "NDUFB8"]}
+{"gene": "ASRGL1", "perturbations": ["POLD3", "DDX10", "TADA2A", "SEM1", "COX17", "KAT8", "SGPP1", "PPP1R8", "MED14", "SLC25A10", "GINS3"]}
+{"gene": "ATF4", "perturbations": ["EIF2B1", "BNIP1", "TCOF1", "TTI1", "RBBP5", "TOE1", "NOP10"]}
+{"gene": "ATF5", "perturbations": ["MARS", "RPS18", "EIF2B1", "RPL4", "EIF2B5", "RPSA", "PHB"]}
+{"gene": "ATP5IF1", "perturbations": ["WDR46", "NOP10", "RPL23", "KRR1", "FCF1", "EBNA1BP2", "IMP4", "RPS3", "DDX10", "MYBBP1A", "SP2", "RPS18", "LTV1", "GTF2H3", "UTP20", "RPF2", "RPL31", "BYSL", "TSR2", "PNO1", "RPL27", "NOL7", "EIF6", "BDP1", "RIOK1"]}
+{"gene": "ATP5MC1", "perturbations": ["OGFOD1", "RRM1", "GEMIN4", "MRPL16"]}
+{"gene": "ATP5MC3", "perturbations": ["MRPL38", "ZNF506", "SFSWAP", "PCBP1", "NUP88", "COX17", "TIMM9", "RBBP5", "NDUFB8"]}
+{"gene": "ATP5MPL", "perturbations": ["MRPL38", "NUDCD3", "CLTC", "WDR46", "PCBP1", "RPS15"]}
+{"gene": "ATP6V1E1", "perturbations": ["ABCE1", "TRMT10C", "PSMD11", "MRPL34"]}
+{"gene": "ATP6V1F", "perturbations": ["RPS15", "WDR75", "COG2", "MED20", "PDPK1", "POP7", "TCOF1", "TOP1", "POLR1C", "RPL4", "NUP88", "OGFOD1", "XPO1", "BCR", "METTL3"]}
+{"gene": "ATP6V1G1", "perturbations": ["MED29", "TCOF1", "TANGO6", "GSPT1", "MCM3AP", "ALG13", "MED14", "PSMC1", "RANGAP1"]}
+{"gene": "AUP1", "perturbations": ["SSBP1", "COG2", "EIF6", "ARMC7", "TAF12", "RPL36", "UFM1", "EBNA1BP2", "LAS1L", "RPL27", "CEBPZ", "MYBBP1A", "NIFK", "HARS2"]}
+{"gene": "B2M", "perturbations": ["SUPT5H", "ALG13", "LSM10", "TPR", "GRB2", "MED6", "SMARCE1", "BNIP1", "POLR2C", "ORC6", "THOC6", "MED29", "MED20", "TANGO6", "RBBP5", "SUGT1", "MED14", "MED1"]}
+{"gene": "BAG1", "perturbations": ["PPIE", "N6AMT1", "WDR46", "EIF3G", "RPL23"]}
+{"gene": "BEX2", "perturbations": ["POP7", "GEMIN4", "HNRNPC", "RFC3"]}
+{"gene": "BEX4", "perturbations": ["SNRPC", "CAPZB", "WDR75", "OGFOD1", "DICER1", "EIF6", "NUP133", "GSPT1", "PPP1R8", "NAA10"]}
+{"gene": "BHLHE40", "perturbations": ["XPO1", "NRBP1", "PSMG3", "NAA10", "UBL5", "PHB", "PWP1"]}
+{"gene": "BLOC1S4", "perturbations": ["METTL3", "PDPK1", "COPS2"]}
+{"gene": "BLVRB", "perturbations": ["RFC3", "RRM1", "TIMELESS", "MCM3AP", "SP2", "PSMD4", "MED20", "TPR", "KIF20A", "SRSF10", "PRIM2", "BCR", "POLR1C", "TTI1", "CHD4", "POLD3", "PPP1R8", "PSMA2", "MED14", "KAT8", "PTBP1", "TOP1", "LSM10", "UQCRFS1", "GAB2", "EXOC4", "GINS3"]}
+{"gene": "BMP2K", "perturbations": ["MOB4", "CEBPZ", "SRSF10", "POLR1C", "COPS2", "NUP133"]}
+{"gene": "BNIP3L", "perturbations": ["PTBP1", "TPR", "GEMIN4", "MED29", "ATF5", "GAB2"]}
+{"gene": "BOP1", "perturbations": ["CENPK", "VARS2", "METTL3", "PRPF3", "DDX10"]}
+{"gene": "BPTF", "perturbations": ["SGPP1", "EXOSC6", "CCT2", "ILF2", "HNRNPC", "ALG13", "PELP1", "DDX24", "GCOM1", "LSM10"]}
+{"gene": "BRD2", "perturbations": ["INTS5", "COX17", "PPIE", "TAF5", "UFM1", "TAF12"]}
+{"gene": "BRI3", "perturbations": ["HNRNPC", "AURKA", "VPS28", "GINS3", "C6orf15"]}
+{"gene": "BRK1", "perturbations": ["RBBP5", "NRBP1", "SUPT5H", "VARS2", "EPRS", "PARN", "NOL10"]}
+{"gene": "BSDC1", "perturbations": ["PSMC1", "SLC25A10", "GSPT1", "PARN", "SUGT1", "EPRS"]}
+{"gene": "BSG", "perturbations": ["RPS20", "MED20", "RBMX2", "MED29", "CCT7", "MED14", "RBM4", "MED6", "MED1", "TANGO6", "CTDP1", "CCT2", "KIF20A", "GTF2E1", "MOB4", "POLR2C", "NRBP1", "CDC5L", "SUGT1", "NELFB", "EIF2B1", "NFYB", "TPR", "SUPT5H", "RRP9"]}
+{"gene": "BTG1", "perturbations": ["RPL12", "FCF1", "RBMX2", "KRR1", "IMP4", "UFM1", "PNO1", "NOP58", "EIF3M", "BDP1", "DDX56", "RPS3", "EIF3G", "ETF1", "EBNA1BP2", "ORC6", "SNRPC", "UTP20", "EIF3A", "GAB2", "LTV1", "RPL31", "RPS18", "XPO1", "RPL17", "WDR46", "SUGT1", "YEATS4", "RBBP5", "ATF5", "MYBBP1A", "SEM1", "MCM3AP", "HNRNPC", "RPS6", "BYSL", "EXOSC6", "RPL36", "CEBPZ", "EXOSC2", "ABCE1", "NIFK", "RPL4", "RPS26", "EIF2B1", "TSR2", "RPS11", "RPL23", "NRBP1", "EIF6", "NELFB"]}
+{"gene": "BTG2", "perturbations": ["PMF1", "MRPS2", "PSMA2", "RFC3", "NUP88", "PSMD11", "PRIM2", "MED1"]}
+{"gene": "C12orf57", "perturbations": ["TIMM9", "DHX36", "MARS", "SMARCE1", "NRBP1", "POLD3", "UBL5", "SNAPC1", "SSBP1", "ATF5", "RPS15"]}
+{"gene": "C1orf35", "perturbations": ["RPS6", "KIF20A", "BUB3", "RPS11", "RNGTT", "POP7", "BYSL", "RPS3", "SNRPG", "XPO1", "TMSB10"]}
+{"gene": "C7orf50", "perturbations": ["ATF5", "SAMM50", "MRPS28", "PWP1"]}
+{"gene": "C9orf16", "perturbations": ["EPRS", "WDR75", "KCNA10", "PPP1R8", "NELFB", "TAF12", "LTV1", "SUPT5H", "MED20", "TAF5", "RBBP5", "ARMC7", "HIST1H2AE", "UQCRFS1", "POLR2C", "NRBP1", "RNGTT", "MED6", "NFRKB", "SNRPC", "DNAJC8"]}
+{"gene": "CAB39", "perturbations": ["MED20", "DDX10", "TRMT10C", "PNO1", "GSPT1", "DICER1"]}
+{"gene": "CACYBP", "perturbations": ["ATP6V1B2", "SEC61B", "TCOF1", "WDR26", "CLTC", "C1QBP"]}
+{"gene": "CALM1", "perturbations": ["UBL5", "MCMBP"]}
+{"gene": "CALM2", "perturbations": ["CMTR1", "DDX10", "JAZF1", "AURKA", "OPA1", "AARS2", "EIF3M"]}
+{"gene": "CALR", "perturbations": ["NOP58", "RAD21", "DHDDS", "MRPL43", "C1QBP", "NUDCD3", "HSPA5", "NOL10", "RNGTT", "SEC61B"]}
+{"gene": "CANX", "perturbations": ["PNO1", "MRPL38", "UFM1", "CAPZB", "SEC61B", "DHDDS", "HSPA5"]}
+{"gene": "CAP1", "perturbations": ["RBMX2", "MARS", "URB2", "METAP2", "DOHH", "ETF1", "SRRM1", "NAA38", "RNGTT", "GPS1", "COPS6", "INTS9"]}
+{"gene": "CAPG", "perturbations": ["XPO1", "AURKA", "NDUFB8", "CAPZB", "NUDCD3", "MRPL38"]}
+{"gene": "CCDC85B", "perturbations": ["EBNA1BP2", "SRRM1", "ARMC7", "HARS2", "MOB4", "INTS1"]}
+{"gene": "CCND3", "perturbations": ["TOP1", "DHDDS", "RPSA", "DHX36", "FCF1", "WDR26", "SSBP1", "PSMA2"]}
+{"gene": "CCPG1", "perturbations": ["ARMC7", "PHB", "GSPT1", "ETF1", "RPL12", "MARS", "PPIE", "FARSA", "EIF2B5", "FCF1", "SMARCE1", "BUB3", "EPRS"]}
+{"gene": "CCT2", "perturbations": ["PSMA2", "GRB2", "MRPL16", "COPS6", "GCOM1", "ILF2", "MRPL51"]}
+{"gene": "CCT3", "perturbations": ["SRSF10", "AARS2", "MCM3AP", "TOP1", "ALG13", "COPS2"]}
+{"gene": "CCT4", "perturbations": ["TOP1", "TCOF1", "RPS26", "ACTL6A", "GON4L", "ARCN1"]}
+{"gene": "CCT5", "perturbations": ["RRP9", "TIMELESS", "TEFM", "RPA3", "TBC1D28", "CENPK"]}
+{"gene": "CCT6A", "perturbations": ["NFRKB", "SNRNP25", "RPL27", "PSMD11", "ATP6V1B2"]}
+{"gene": "CD164", "perturbations": ["OGFOD1", "CEBPZ", "FARSA", "HIST1H2AE", "DICER1", "RBMX2"]}
+{"gene": "CD46", "perturbations": ["ACTL6A", "OGFOD1", "LAS1L", "TPR"]}
+{"gene": "CD55", "perturbations": ["GPS1", "RPL31", "OGFOD1", "GTF2E1", "OPA1", "SNRNP25", "NAA10"]}
+{"gene": "CD63", "perturbations": ["RBM4", "XPO1", "DOHH", "MED29", "CTDP1", "RPL4", "EIF3A", "RAD21", "NELFB", "RPS18", "RPL31", "CHD4", "GTF2E1", "RRP9", "MED6", "POLR1C", "SUPT5H", "MED14", "BDP1", "MED20", "CPSF4", "DDX56", "TANGO6", "POLR2I", "RPA3", "DDX24", "RPL17", "VPS28", "NFRKB", "TSR2", "POLR2C", "METAP2", "KRR1", "TAF12", "ABCE1", "NIFK", "EIF6", "RPS26", "RPL36", "RPL23"]}
+{"gene": "CD7", "perturbations": ["ALG13", "EPRS", "METAP2", "SRP68", "KAT8"]}
+{"gene": "CDC26", "perturbations": ["NAA38", "TRMT10C", "TBP", "THAP11", "NOP10", "SRP68", "TMSB10", "SNRPG"]}
+{"gene": "CENPU", "perturbations": ["TMSB10", "DNAJC8", "GAB2", "MBTPS1", "EXOSC6"]}
+{"gene": "CENPW", "perturbations": ["RPL7L1", "IMP4", "CPSF4"]}
+{"gene": "CENPX", "perturbations": ["RPS20", "EIF3G", "LPA", "MRPL38"]}
+{"gene": "CEP350", "perturbations": ["TIMM9", "SNRPC", "CLTC", "OGFOD1", "RRM1", "GPS1", "DDX23", "HSPA5"]}
+{"gene": "CFD", "perturbations": ["NUP133", "RPSA", "RAD21", "MED6", "BUB3", "THAP11"]}
+{"gene": "CFL1", "perturbations": ["NAA38", "INTS9", "POLR2I", "MARS", "CTDP1", "NFRKB", "TANGO6", "COPS6", "SUPT5H", "MED29", "CEBPZ", "CAPZB", "MED20", "MRPS24", "MOB4", "RBMX2"]}
+{"gene": "CFLAR", "perturbations": ["EIF6", "DOHH", "RNGTT"]}
+{"gene": "CHAMP1", "perturbations": ["HNRNPC", "TPR", "AARS2", "MRPL27", "MED1"]}
+{"gene": "CHCHD1", "perturbations": ["RPLP1", "METTL3", "TOP1"]}
+{"gene": "CHCHD10", "perturbations": ["NDUFB8", "PCBP1", "NRBP1", "METAP2", "SUGT1"]}
+{"gene": "CHCHD2", "perturbations": ["AARS2", "RRM1", "TOP1", "KCNA10", "VPS28", "PWP1", "MCMBP"]}
+{"gene": "CHD2", "perturbations": ["MRPL9", "MRPS2", "PRIM2", "MVD", "EIF6", "RBM4", "TSR2", "EIF3G", "XRN2", "RPF2"]}
+{"gene": "CHI3L2", "perturbations": ["GAB2", "CCT7", "THAP11", "MOB4", "DDX56", "RBBP5", "ALG13", "NUP133", "EPRS", "MCMBP", "RAD21", "GINS3", "SUGT1", "CLTC", "BCR", "TPR", "TTI1", "MCM3AP", "TBP"]}
+{"gene": "CIRBP", "perturbations": ["ACTL6A", "TMEM199", "TADA2A", "COPS2", "ENO1", "GAB2", "ZNF506", "THOC6"]}
+{"gene": "CITED2", "perturbations": ["MOB4", "AHCY", "RBBP5", "ORC6", "FCF1", "GPS1", "DDX56", "RPL4", "PSMD4"]}
+{"gene": "CKB", "perturbations": ["CHD4", "SRSF10", "SMARCE1", "RPL27", "GTF2E1", "VPS28", "SDE2", "RPS11"]}
+{"gene": "CLIC1", "perturbations": ["METAP2", "GPS1", "RPL17", "DDX56", "PRPF40A", "KAT8", "CAPZB", "INTS9", "ENO1"]}
+{"gene": "CLTC", "perturbations": ["HUWE1", "MOB4", "MRPS14", "TCOF1", "POLR2C", "POLR2I"]}
+{"gene": "COCH", "perturbations": ["BUB3", "NFRKB"]}
+{"gene": "COL18A1", "perturbations": ["GAB2", "SMARCE1", "BCR", "OGFOD1", "MRPL9", "POLRMT", "GINS3", "TTI1", "SUGT1"]}
+{"gene": "COLGALT2", "perturbations": ["NFYB", "SRP68", "SNRNP25", "C1QBP", "HARS2", "DDB1", "RPL17", "EIF2B5", "CCDC84"]}
+{"gene": "COMT", "perturbations": ["BYSL", "PDPK1", "ZNF506", "MRPL38", "NFRKB"]}
+{"gene": "COPS5", "perturbations": ["IMP4", "HUWE1", "RPS11", "EIF6", "NELFB", "SGPP1"]}
+{"gene": "COPS6", "perturbations": ["DDX10", "N6AMT1", "CMTR1", "MRPL43", "EBNA1BP2", "SMN2", "RPL27"]}
+{"gene": "COX5B", "perturbations": ["PSMD11", "XPO1", "RPL4"]}
+{"gene": "CPEB4", "perturbations": ["RFC3", "TPR", "SP2", "NUP133", "CNOT3"]}
+{"gene": "CPVL", "perturbations": ["SNRNP25", "CCDC84", "NAA10", "TIMELESS", "UTP20", "METAP2", "ZNF335"]}
+{"gene": "CPXM1", "perturbations": ["BCR", "MRPS28", "GSPT1", "MED29", "CAPZB"]}
+{"gene": "CRELD2", "perturbations": ["YEATS4", "DDX10", "OGFOD1", "CHD4", "RAD21", "UTP20", "HSPA5"]}
+{"gene": "CRYM", "perturbations": ["CTDP1", "EIF3G", "TOP1", "BCR", "RFC3", "TPR"]}
+{"gene": "CSNK1A1", "perturbations": ["GINS3", "ZNF335", "MRPS2", "POLR2I", "ABCE1", "NOP10"]}
+{"gene": "CSTB", "perturbations": ["VPS28", "PELP1", "RPL31", "POLR2C", "ALG13", "NIFK", "WDR75", "RPL17", "RPS18", "THOC6", "SDE2", "PPIE", "PPP1R8", "DDX24", "NUP88", "POLR1C", "BCR", "TAF12", "RPL23", "ARMC7", "SUPT5H"]}
+{"gene": "CTCFL", "perturbations": ["DHX36", "TADA2A", "RPS3", "EXOC4", "SF3A1", "MRPL9"]}
+{"gene": "CTSC", "perturbations": ["CSTF1", "MVD", "RAD21", "TOE1", "ALG13", "SSBP1", "ENO1", "MRPL43"]}
+{"gene": "CTSH", "perturbations": ["RBMX2", "MRPS28", "TTI1", "CCT2", "ACTL6A", "CPSF4", "TOP1", "CCT7", "NFRKB"]}
+{"gene": "CWC15", "perturbations": ["EIF3M", "RBMX2", "POP7", "RAD21", "PSMG3", "ALG13", "SDE2", "RRP9", "FARSA"]}
+{"gene": "CYC1", "perturbations": ["RPS3", "IMP4", "TIMELESS", "NRBP1", "ORC6", "RRM1", "UTP20"]}
+{"gene": "CYCS", "perturbations": ["METTL3", "NFRKB", "RPLP1", "URB2", "RPS26"]}
+{"gene": "CYP51A1", "perturbations": ["GTF2E1", "DDB1", "NDUFB8", "MBTPS1", "RPF2", "TTI1", "XPO1", "LPA", "PCBP1"]}
+{"gene": "DAD1", "perturbations": ["SLC25A10", "RPF2", "PPIE", "BCR", "NAT10", "NUDCD3", "EIF2B1", "NELFB"]}
+{"gene": "DBI", "perturbations": ["INTS5", "SF3A1", "INTS1"]}
+{"gene": "DDIT3", "perturbations": ["EIF6", "LAS1L", "EBNA1BP2", "RIOK1", "RPL12", "RPL36", "DDX56", "NOP10", "DDX24", "SP2", "RPL23", "UTP20", "EIF3A", "BNIP1", "CEBPZ", "TSR2", "LTV1", "HIST1H2AE", "RPL17", "RRP9", "SEC61B", "EIF3G", "HARS2", "C12orf45", "SSBP1", "KRR1"]}
+{"gene": "DDIT4", "perturbations": ["INTS9", "ZNF506", "MVD", "HSPE1", "MED29", "HARS2", "CTDP1", "KCNA10", "MRPL10", "MRPL43", "CCDC84"]}
+{"gene": "DDX1", "perturbations": ["SRRM1", "RIOK1", "PPIE", "PTBP1", "PMF1", "KAT8", "PELP1", "SNRPC", "THOC6"]}
+{"gene": "DDX21", "perturbations": ["RPS11", "SEM1", "PMF1", "ATF5", "TRMT10C"]}
+{"gene": "DDX42", "perturbations": ["MARS", "CEBPZ", "OGFOD1", "OPA1", "DHX36"]}
+{"gene": "DECR1", "perturbations": ["PRPF3", "POLRMT", "LPA", "RPS20"]}
+{"gene": "DEF8", "perturbations": ["WDR75", "MED14", "KIF20A", "TANGO6", "TPR"]}
+{"gene": "DHCR24", "perturbations": ["METTL3", "NDUFA8", "NOL10", "MRPL51", "EIF3G", "MBTPS1"]}
+{"gene": "DNAJB11", "perturbations": ["BUB3", "HSPA5", "RPS18", "PSMC1", "DOHH", "UFM1", "SLC25A10", "GSPT1", "SRRM1"]}
+{"gene": "DNAJC3", "perturbations": ["HSPA5", "MRPS28", "RBM19", "SUGT1", "DDX56", "DHDDS"]}
+{"gene": "DPM2", "perturbations": ["AHCY", "PNO1"]}
+{"gene": "DRAP1", "perturbations": ["FCF1", "UBL5", "RPS11", "NAT10", "IMP4", "RPSA", "RPF2", "NOC2L", "WDR46", "DDX10", "RPS18", "MOB4", "RPS3", "RRP9"]}
+{"gene": "DTYMK", "perturbations": ["ZNF335", "NAA10", "GINS3", "C6orf15", "GEMIN4"]}
+{"gene": "DUT", "perturbations": ["C12orf45", "GPR61", "DDX49", "LSM5", "SNRPC"]}
+{"gene": "DYNC1LI1", "perturbations": ["NOP58", "RPS15", "ENO1", "GTF2H3", "ORC6", "RPL36"]}
+{"gene": "DYNLL2", "perturbations": ["DR1", "WDR26", "EXOSC2"]}
+{"gene": "EBNA1BP2", "perturbations": ["BNIP1", "CPSF4", "RPL31", "PPP1R8"]}
+{"gene": "ECI1", "perturbations": ["METAP2", "GEMIN4", "SRRM1"]}
+{"gene": "EEF1A1", "perturbations": ["PDPK1", "OPA1", "FARSA", "EIF3M", "TIMM9", "C6orf15", "STARD7", "CCDC84", "PTBP1", "MRPS14", "MRPS28", "COX17", "HNRNPU", "MRPL2", "POLRMT", "MRPS2", "MRPL38", "SLC25A10", "EIF2B5", "SAMM50", "BNIP1", "NUDCD3", "MRPL27", "MRPS5", "HUWE1", "TRMT10C", "HSPE1", "MRPL10", "OXA1L", "NFRKB", "TEFM", "PARN", "SSBP1", "NDUFB8", "SNAPC1", "NDUFA8", "EPRS", "MARS", "SRP68", "HARS2", "SEC61B", "MRPL16", "EIF2B1", "NOL7", "MVD", "DHDDS", "MRPL51", "DAP3"]}
+{"gene": "EEF1G", "perturbations": ["GINS3", "TMEM199", "RBM19", "PPP1R8", "SNAPC1", "TADA2A", "PELP1", "RPL7L1", "NUP88"]}
+{"gene": "EIF1B", "perturbations": ["SEM1", "RPS26", "CMTR1", "ETF1", "RPS6", "TCOF1", "NDUFB8", "LAS1L"]}
+{"gene": "EIF2AK2", "perturbations": ["ZNF674", "INTS1", "SMN2", "DDX49", "FARSA", "BUB3", "EXOSC2", "RPS3"]}
+{"gene": "EIF2S1", "perturbations": ["UQCRFS1", "RPP38", "XRN2", "PNO1"]}
+{"gene": "EIF3E", "perturbations": ["GSPT1", "NOP58", "TCOF1", "ATP6V1B2", "RBBP5"]}
+{"gene": "EIF3H", "perturbations": ["MED1", "RRP9", "NOC2L", "PDPK1", "RRM1", "MRPL43", "PSMC1"]}
+{"gene": "EIF3I", "perturbations": ["MARS", "SRRM1", "ARCN1", "PSMA2", "NDUFB8"]}
+{"gene": "EIF3L", "perturbations": ["ZNF335", "DDX49", "PELP1", "RPP38", "KAT8", "BUB3"]}
+{"gene": "EIF4A2", "perturbations": ["PCBP1", "PRPF40A", "HNRNPU", "C12orf45", "POLD3", "CNOT3", "ILF2", "RBMX2", "DDX56"]}
+{"gene": "EIF4EBP1", "perturbations": ["HARS2", "PSMA2", "TCOF1", "TMEM199"]}
+{"gene": "EIF5", "perturbations": ["BYSL", "TSR2", "RPL17", "KRR1", "C12orf45", "RIOK1", "RPS3", "EIF6", "RANGAP1", "LTV1", "NOP58", "RRP9", "RPL31", "RPS20", "IMP4", "FCF1", "MRPS2", "RPS11", "EIF3A", "RPSA", "SDE2", "RPL27", "UTP20", "RPL36", "DDX56", "MRPL9", "PNO1", "RPS6", "NOP10", "WDR46", "EIF3G", "DDX10", "RPS26"]}
+{"gene": "EIF5A", "perturbations": ["RNGTT", "POLRMT", "CENPK", "MRPL38", "RBM19"]}
+{"gene": "EIF6", "perturbations": ["DDX49", "RPLP1", "RBMX2"]}
+{"gene": "EMC7", "perturbations": ["NOL7", "RPA3", "RPL27", "HSPE1", "RPLP1", "HNRNPU", "THAP11", "XRN2", "RPL7L1"]}
+{"gene": "ENO1", "perturbations": ["MRPS2", "MRPL34", "RPS3"]}
+{"gene": "EPM2AIP1", "perturbations": ["EIF2B5", "CAPZB", "EXOSC2", "JAZF1", "SAMM50", "PDPK1"]}
+{"gene": "ERH", "perturbations": ["CMTR1", "HUWE1", "DDX49", "UFM1"]}
+{"gene": "ERV3-1", "perturbations": ["SDE2", "HUWE1", "MRPS5", "EXOSC2", "EXOSC6"]}
+{"gene": "ERVK3-1", "perturbations": ["MOB4", "RBBP5", "RBM19", "PELP1", "MRPS28", "TIMELESS", "COPS6", "PWP1"]}
+{"gene": "EWSR1", "perturbations": ["SP2", "MRPL16", "GEMIN4", "RFC3", "RBM4", "DOHH"]}
+{"gene": "EXOSC9", "perturbations": ["ARMC7", "TOE1", "JAZF1"]}
+{"gene": "EZH2", "perturbations": ["MED14", "MOB4", "SNRPC", "MBTPS1", "ATP6V1B2", "RBMX2"]}
+{"gene": "FABP5", "perturbations": ["UTP20", "XRN2", "ALG13"]}
+{"gene": "FADS1", "perturbations": ["POLD3", "CNOT3", "MRPS28", "HNRNPC", "PSMD4", "RPS18", "SUGT1"]}
+{"gene": "FAM120AOS", "perturbations": ["CENPK", "BDP1", "NOP58", "URB2", "KPNA6", "TADA2A", "ATF5"]}
+{"gene": "FAM136A", "perturbations": ["GON4L", "PRPF3", "RPS6", "FCF1", "TCOF1", "TSR2"]}
+{"gene": "FAM178B", "perturbations": ["DDB1", "KRR1", "KIF20A", "LSM10", "TTI1", "SLC25A10", "POLRMT"]}
+{"gene": "FAM184A", "perturbations": ["SUGT1", "NOL10"]}
+{"gene": "FAM207A", "perturbations": ["SRP68", "ENO1", "NRBP1", "SLC25A10", "XRN2", "RRM1", "MED29", "PCBP1"]}
+{"gene": "FAM83A", "perturbations": ["CPSF4", "MRPS5", "EPRS", "MED14", "UQCRFS1", "WDR75", "DR1", "GAB2", "KIF20A", "EXOSC6", "MOB4", "SUGT1", "TOP1", "NUDCD3"]}
+{"gene": "FARSB", "perturbations": ["NDUFA8", "AHCY", "RPF2", "ZNF335", "ETF1", "MRPS5"]}
+{"gene": "FAU", "perturbations": ["MRPL16", "LSM5", "GSPT1", "RPL12", "NAA38", "SRP68", "HUWE1", "PRIM2", "RBMX2", "SNRPC", "INTS9", "NDUFB8", "SMN2", "STARD7", "POLD3", "COPS6", "PPIE"]}
+{"gene": "FDFT1", "perturbations": ["RPA3", "MBTPS1", "GINS3", "BNIP1", "URB2"]}
+{"gene": "FDPS", "perturbations": ["MBTPS1", "RBBP5", "CCDC84", "NUDCD3"]}
+{"gene": "FEZ1", "perturbations": ["POLD3", "PRIM2", "NOL10"]}
+{"gene": "FHL3", "perturbations": ["DDX56", "RPSA", "PMF1"]}
+{"gene": "FIP1L1", "perturbations": ["UTP20", "TSR2", "MRPL43", "NRBP1", "CHD4", "ETF1", "KRR1", "TCOF1", "CDC5L", "MCMBP"]}
+{"gene": "FKBP4", "perturbations": ["NAT10", "ARMC7"]}
+{"gene": "FMC1", "perturbations": ["ZNF506", "STARD7", "BUB3", "INTS1", "NRBP1", "DOHH", "RBM19", "NOL10"]}
+{"gene": "FTH1", "perturbations": ["PNO1", "KIF20A", "MED1", "HARS2", "MED6", "EIF6", "MED20", "XRN2", "CENPK", "JAZF1", "PELP1", "GINS3", "TPR", "OXA1L", "WDR46", "RPL12", "RPL31", "EXOSC2", "VPS28", "DDX24", "GSPT1", "RPL7L1", "RPL27", "NELFB", "ETF1", "NOP58", "EPRS", "PHB", "DDX56", "RPS6", "TAF12", "MYBBP1A", "RPL4", "RPS26", "DOHH", "C12orf45", "KRR1", "LTV1", "EBNA1BP2", "TOP1", "MED14", "PTBP1", "RFC3", "DHDDS", "EIF2B1", "HSPE1", "IMP4", "UQCRFS1", "BDP1", "NUDCD3", "RPSA", "RPL17", "GAB2", "MED29", "SAMM50", "MARS", "WDR75", "SRSF10", "LAS1L", "TCOF1", "PRIM2", "EIF2B5", "SFSWAP", "RPL36", "RPL23", "TAF5", "ILF2", "BCR", "SRP68", "CEBPZ", "ABCE1", "CSTF1", "POLR1C", "RBMX2"]}
+{"gene": "FTL", "perturbations": ["CTDP1", "PSMC1", "SP2", "ENO1", "N6AMT1", "NUDCD3", "TOE1", "MCM3AP", "ABCE1", "MED29", "EXOC4", "INTS5", "PSMD4", "POLR2I", "MRPL51", "MED6", "SUPT5H", "OGFOD1", "PSMG3", "MED1", "PELP1", "NELFB", "KIF20A", "KAT8", "LSM10", "TAF12", "TANGO6", "PHB", "TAF5", "PSMD11"]}
+{"gene": "GALC", "perturbations": ["EIF2B5", "MRPL27", "MARS", "PWP1", "SDE2", "NRBP1", "PRPF3", "MCM3AP", "NELFB", "DDX56"]}
+{"gene": "GAMT", "perturbations": ["SNRPC", "XRN2", "NIFK", "NOL7", "MRPS5", "ORC6", "MED20"]}
+{"gene": "GAPDH", "perturbations": ["CDC5L", "TBP", "PDPK1", "ENO1", "DDX23", "NUP88", "MRPL34", "MCMBP", "COG2", "STARD7", "SNRNP25", "MYBBP1A", "RNGTT"]}
+{"gene": "GARS", "perturbations": ["METAP2", "HARS2", "NOP58"]}
+{"gene": "GATAD1", "perturbations": ["EXOC4", "LTV1", "COX17", "POLRMT"]}
+{"gene": "GDF15", "perturbations": ["RPS3", "DR1", "EBNA1BP2", "METTL3", "METAP2"]}
+{"gene": "GGNBP2", "perturbations": ["NDUFB8", "RPSA", "N6AMT1", "RPS26"]}
+{"gene": "GNB1L", "perturbations": ["SSBP1", "BYSL", "DNAJC8", "COX17", "NOP58", "RRM1"]}
+{"gene": "GOLGA4", "perturbations": ["MCM3AP", "MRPS14"]}
+{"gene": "GOLGB1", "perturbations": ["EIF2B5", "EIF3A", "ZNF674", "SRP68"]}
+{"gene": "GPATCH4", "perturbations": ["GCOM1", "LAS1L", "ATP6V1B2", "KCNA10", "SEC61B", "CEBPZ"]}
+{"gene": "GPN3", "perturbations": ["TBP", "RPS20", "TANGO6", "TMEM199", "RPL4", "OGFOD1"]}
+{"gene": "GRN", "perturbations": ["STARD7", "MED20", "RFC3", "RPL27", "CHD4", "MRPS2", "RPA3", "CNOT3", "HIST1H2AE", "NOL10"]}
+{"gene": "GSTP1", "perturbations": ["TIMELESS", "SMARCE1", "RPLP1", "RPL23", "DDX24", "BDP1", "TOP1", "WDR75", "CEBPZ", "HNRNPU", "GINS3", "ORC6", "XPO1", "DDX56", "NRBP1", "NOP58", "GAB2", "NIFK", "ILF2", "TPR", "ATF5", "TCOF1", "PCBP1", "POLR1C"]}
+{"gene": "GTF3A", "perturbations": ["NOL7", "DDX10", "EIF3A", "SP2", "VPS28", "ORC6"]}
+{"gene": "GUK1", "perturbations": ["SUGT1", "RRP9", "NIFK", "TTI1", "PMF1", "SUPT5H", "PSMA2", "TSR2", "RPS26", "RPS11", "HIST1H2AE", "DDX10", "XPO1", "RIOK1"]}
+{"gene": "GYPA", "perturbations": ["RANGAP1", "POLR1C", "AHCY", "MED20", "BDP1", "PSMD4", "MED14", "BCR", "SUGT1", "TPR", "MED6", "NUP133", "RBMX2", "SRSF10", "GAB2", "AURKA", "ALG13", "PNO1"]}
+{"gene": "GYPB", "perturbations": ["POLR1C", "RAD21", "EIF6", "EPRS", "MOB4", "TOP1", "MVD", "SRSF10", "POLD3", "BDP1", "SFSWAP", "CSTF1", "RPL23", "MCM3AP", "WDR75", "SUGT1", "TPR", "PELP1", "RRM1", "BCR", "EXOSC6", "TBP", "ARMC7", "RBBP5", "MED6", "GAB2", "PSMD4", "RFC3", "MRPL34", "SMARCE1", "EXOSC2", "EBNA1BP2", "PTBP1", "NUP133", "RANGAP1"]}
+{"gene": "GYPC", "perturbations": ["MVD", "MCMBP", "GAB2", "CLTC", "TCOF1", "NRBP1", "ABCE1", "PSMA2", "MOB4", "PSMG3", "HNRNPC", "TTI1", "EXOSC2", "BCR"]}
+{"gene": "H1FX", "perturbations": ["PHB", "EIF6", "ALG13", "EXOSC6", "DDX49", "NOL7", "CENPK"]}
+{"gene": "H2AFX", "perturbations": ["MCMBP", "MED20", "MVD"]}
+{"gene": "H2AFZ", "perturbations": ["NUP88", "CENPK", "MED14", "CLTC", "NFRKB", "MRPL9", "NAT10"]}
+{"gene": "H3F3A", "perturbations": ["TOP1", "MED1", "MED20", "EIF3G", "NELFB", "POLR2C", "TBP", "SUPT5H", "POLR2I", "NOP10", "MED14", "MED6", "C1QBP", "RNGTT", "LSM10", "TANGO6", "GTF2E1", "MED29"]}
+{"gene": "H3F3B", "perturbations": ["HNRNPU", "PTBP1", "DHX36", "RIOK1", "SFSWAP", "SP2", "DICER1", "TRMT10C", "PCBP1"]}
+{"gene": "HBG2", "perturbations": ["GINS3", "PRIM2", "GAB2", "POLD3", "THAP11", "BCR", "PSMD4", "INTS5", "METTL3", "MCM3AP", "KIF20A", "RRM1", "PTBP1", "MOB4", "SRSF10", "TIMELESS", "CHD4", "TPR", "SUGT1", "MCMBP", "CSTF1", "PSMA2"]}
+{"gene": "HBZ", "perturbations": ["RRM1", "PDPK1", "TRMT10C", "RPA3", "MYBBP1A", "MOB4", "KIF20A", "PELP1", "WDR75", "CHD4", "SRSF10", "POLD3", "CSTF1", "HNRNPC", "RFC3", "TOP1", "RPL31", "BCR", "PRIM2", "DDX24", "POLR1C", "MCM3AP", "NUP88", "PSMD4", "TTI1", "EBNA1BP2", "NIFK", "TCOF1", "GINS3", "ATF5", "ORC6", "CEBPZ", "TIMELESS", "SUGT1", "GAB2", "TPR"]}
+{"gene": "HDGF", "perturbations": ["POLR2I", "MRPL34", "MRPL38", "PCBP1", "TOE1", "NAT10"]}
+{"gene": "HERPUD1", "perturbations": ["HSPA5", "DNAJC8", "STARD7", "RBBP5", "MRPL10"]}
+{"gene": "HIST1H1C", "perturbations": ["EXOSC6", "PPP1R8", "MCM3AP", "KAT8", "LAS1L", "PDPK1", "TAF12", "TOE1", "CTDP1", "RPS20", "DHX36", "MRPS24", "SNAPC1", "SMN2", "MCMBP", "CPSF4", "RNGTT", "DOHH", "LSM10", "NUP133", "C6orf15", "RBM4", "MED14", "XRN2", "GEMIN4", "TAF5", "RBM19", "TBP", "UQCRFS1", "KIF20A"]}
+{"gene": "HIST1H1E", "perturbations": ["CWC25", "LSM10", "OXA1L", "METAP2", "RPL36", "BYSL", "COG2", "RRP9", "GEMIN4"]}
+{"gene": "HIST1H2AH", "perturbations": ["TIMM9", "COPS2", "RPL36", "IMP4", "TMSB10", "RPS20"]}
+{"gene": "HIST1H3H", "perturbations": ["LSM10", "HNRNPU", "RAD21", "HNRNPC", "RPL27", "MBTPS1", "EXOSC6", "PNO1"]}
+{"gene": "HIST1H4H", "perturbations": ["GEMIN4", "COG2", "SNAPC1", "BYSL", "LSM10", "NOP58", "KIF20A", "MBTPS1", "BCR"]}
+{"gene": "HIST3H2A", "perturbations": ["RPL12", "ZNF674", "TRMT10C", "PELP1", "HNRNPU", "MVD", "SMN2", "LSM10", "CPSF4", "UBL5", "EXOSC6", "TCOF1", "SNRPG", "SRRM1", "LSM5"]}
+{"gene": "HMGA1", "perturbations": ["TCOF1", "ARMC7", "INTS1", "EXOC4", "PCBP1", "RPA3", "SAP30BP"]}
+{"gene": "HMGB3", "perturbations": ["ALG13", "TANGO6", "EXOC4", "COX17", "GTF2E1", "NUP133", "POLR2C"]}
+{"gene": "HMGCR", "perturbations": ["RBMX2", "DDX10", "TMSB10", "SP2", "NELFB", "MED1"]}
+{"gene": "HMGCS1", "perturbations": ["CHD4", "RPP38", "NUP133", "NUDCD3", "MVD"]}
+{"gene": "HMGN2", "perturbations": ["YEATS4", "PDPK1", "TMSB10", "ATP6V1B2", "GRB2", "OPA1", "POLD3", "CCT2"]}
+{"gene": "HMMR", "perturbations": ["YEATS4", "GINS3", "NFYB", "NRBP1", "MCMBP", "GPS1"]}
+{"gene": "HNRNPA3", "perturbations": ["COPS2", "ORC6", "SMN2", "MBTPS1", "MED14", "SRSF10", "TBC1D28"]}
+{"gene": "HNRNPAB", "perturbations": ["NUDCD3", "TIMELESS", "BUB3", "VARS2", "EXOSC6"]}
+{"gene": "HNRNPC", "perturbations": ["PMF1", "CPSF4", "C12orf45"]}
+{"gene": "HNRNPDL", "perturbations": ["DAP3", "MRPL43", "RPL12", "CLTC", "C6orf15"]}
+{"gene": "HNRNPH3", "perturbations": ["EIF6", "UQCRFS1", "AHCY", "HNRNPU", "C1QBP"]}
+{"gene": "HNRNPK", "perturbations": ["EPRS", "YEATS4", "RPS15", "RBM19", "PMF1", "RPS26"]}
+{"gene": "HNRNPM", "perturbations": ["AURKA", "HIST1H2AE", "C1QBP", "NOL10", "ARMC7", "RPLP1"]}
+{"gene": "HOMEZ", "perturbations": ["EXOSC2", "KLHL11", "SNAPC1", "SUPT5H", "NOL10", "RPL17", "ABCE1", "TMEM199"]}
+{"gene": "HOXB2", "perturbations": ["CDC5L", "RPS3", "MYBBP1A", "EXOSC6", "TBP", "PDPK1", "JAZF1", "NAT10"]}
+{"gene": "HOXB4", "perturbations": ["SLC25A10", "CCDC84", "RAD21", "LTV1", "PNO1", "RBM19"]}
+{"gene": "HOXB9", "perturbations": ["TEFM", "RIOK1", "N6AMT1", "MCMBP", "COPS2"]}
+{"gene": "HSP90AA1", "perturbations": ["BNIP1", "HNRNPC", "POLR2I", "CPSF4", "RPL7L1", "XRN2"]}
+{"gene": "HSP90AB1", "perturbations": ["PSMG3", "NAT10", "KRR1", "INTS1", "SNRPC"]}
+{"gene": "HSP90B1", "perturbations": ["UFM1", "MED29", "DHDDS", "MED20", "MRPL34", "RAD21", "RBBP5", "HSPA5", "SEC61B"]}
+{"gene": "HSPA1A", "perturbations": ["DHX36", "HIST1H2AE", "PDPK1", "PELP1", "INTS5"]}
+{"gene": "HSPA5", "perturbations": ["BNIP1", "PSMG3", "RRP9", "UFM1", "EIF2B5", "NOP58", "DHDDS", "RAD21", "PHB"]}
+{"gene": "IARS", "perturbations": ["DICER1", "RRP9", "XRN2", "KRR1", "POLRMT", "CENPK"]}
+{"gene": "IFITM2", "perturbations": ["MED6", "SFSWAP", "METTL3", "NRBP1", "METAP2", "COPS6", "TPR", "ILF2", "MOB4"]}
+{"gene": "IFRD1", "perturbations": ["RPA3", "VPS28", "HNRNPC", "GINS3", "NOP10", "EBNA1BP2", "GON4L"]}
+{"gene": "IGFBP2", "perturbations": ["EIF2B1", "HARS2", "CEBPZ", "MRPL2", "ZNF335", "EBNA1BP2", "EIF2B5", "SRRM1", "RBM19", "MED20", "TRMT10C", "THAP11"]}
+{"gene": "IK", "perturbations": ["C12orf45", "PTBP1", "EIF3G", "EIF3A", "RPL7L1"]}
+{"gene": "IMPDH2", "perturbations": ["TADA2A", "INTS1", "HIST1H2AE", "STARD7", "MRPL9", "RPS3"]}
+{"gene": "IQGAP2", "perturbations": ["POLD3", "CEBPZ", "NIFK", "ALG13", "CWC25", "GINS3"]}
+{"gene": "IRF2BP2", "perturbations": ["PSMD4", "NFYB", "KLHL11", "RPS3"]}
+{"gene": "ISOC2", "perturbations": ["ZNF506", "MOB4", "HIST1H2AE", "MCMBP", "RBM4"]}
+{"gene": "ITM2B", "perturbations": ["GPS1", "CNOT3", "CMTR1", "OGFOD1", "INTS5", "EXOSC6", "MED29", "GTF2E1", "COPS6", "GPR61"]}
+{"gene": "JAK1", "perturbations": ["RPL12", "GSPT1", "ARMC7", "SF3A1", "VPS28", "WDR26", "HARS2", "XRN2"]}
+{"gene": "KCMF1", "perturbations": ["TRMT6", "TAF12", "GTF2H3", "EIF3A", "TADA2A", "NFRKB", "FCF1", "SRP68", "DR1", "CTDP1", "EIF2B1"]}
+{"gene": "KDELR2", "perturbations": ["UFM1", "EIF2B5", "NDUFB8", "LTV1", "EXOSC2"]}
+{"gene": "KDM5B", "perturbations": ["NAA38", "SUGT1", "DDX10", "IMP4", "TMSB10", "POLR2C", "POLRMT"]}
+{"gene": "KIF2A", "perturbations": ["GSPT1", "NOP10", "DOHH", "BYSL"]}
+{"gene": "KPNA4", "perturbations": ["RPS26", "RRP9", "RPLP1", "PRPF3", "DR1", "PNO1", "BDP1"]}
+{"gene": "KRT18", "perturbations": ["MBTPS1", "SMARCE1", "ARMC7", "RPL36", "COPS6", "ATP6V1B2", "GRB2", "TCOF1", "THAP11", "CCT7"]}
+{"gene": "LAMTOR2", "perturbations": ["WDR75", "NOL10", "NIFK", "MRPL51", "DDX49", "METTL3"]}
+{"gene": "LAPTM4B", "perturbations": ["CCDC84", "MRPL27", "SRSF10", "NOL7", "POLR2C", "RAD21", "PRPF40A", "SUGT1", "CMTR1", "MED6"]}
+{"gene": "LCP1", "perturbations": ["DHX36", "GAB2", "RPL36", "BUB3", "MCM3AP", "PDPK1", "RPLP1"]}
+{"gene": "LGALS1", "perturbations": ["CCT2", "CCDC84", "DR1", "YEATS4", "MRPL34", "EBNA1BP2", "UBL5", "VPS28", "BNIP1", "CHD4", "HUWE1"]}
+{"gene": "LIMD2", "perturbations": ["C6orf15", "RAD21", "BNIP1", "EIF6", "PTBP1", "INTS1"]}
+{"gene": "LIMS1", "perturbations": ["C12orf45", "OPA1", "TAF12", "TIMM9", "ENO1", "TSR2", "KRR1"]}
+{"gene": "LMNB1", "perturbations": ["GRB2", "POLR2I"]}
+{"gene": "LRPPRC", "perturbations": ["MRPL34", "CENPK", "KRR1"]}
+{"gene": "LSM12", "perturbations": ["UFM1", "KRR1", "ZNF506"]}
+{"gene": "LSM3", "perturbations": ["NAT10", "RPL27", "RPLP1", "NUDCD3"]}
+{"gene": "LSM4", "perturbations": ["MED20", "DDB1", "CMTR1", "SP2", "PSMG3", "RPLP1", "MRPS28", "COG2"]}
+{"gene": "LST1", "perturbations": ["NUP88", "SAP30BP", "RFC3", "MBTPS1", "DHX36", "DDX24"]}
+{"gene": "MACF1", "perturbations": ["MRPL38", "DICER1"]}
+{"gene": "MAD2L1", "perturbations": ["IMP4", "ALG13", "RNGTT", "SFSWAP", "SMARCE1", "GEMIN4"]}
+{"gene": "MANF", "perturbations": ["DHDDS", "SGPP1", "HSPA5"]}
+{"gene": "MAP1A", "perturbations": ["NELFB", "SUGT1", "PSMC1", "RAD21", "SNRNP25"]}
+{"gene": "MAP7D1", "perturbations": ["RIOK1", "TBP", "NFRKB", "PSMD11", "ZNF674", "INTS5"]}
+{"gene": "MAPK1", "perturbations": ["FCF1", "RPS6", "RPS26", "OGFOD1", "TSR2", "KRR1", "RPS11", "RPS18", "BYSL", "PNO1", "RPS3", "AHCY", "RPSA", "DICER1", "IMP4", "RIOK1"]}
+{"gene": "MARCKSL1", "perturbations": ["MRPL9", "INTS1", "INTS5", "RPP38", "RPL7L1", "TBC1D28", "CENPK", "CTDP1", "KLHL11", "NUP133", "SNRPC", "GPR61", "THOC6"]}
+{"gene": "MDN1", "perturbations": ["N6AMT1", "NUP88", "PSMD11", "GTF2H3", "BUB3", "MBTPS1"]}
+{"gene": "MED10", "perturbations": ["EIF6", "RPS6", "RPS11", "XRN2", "WDR46", "FCF1", "RPLP1", "C12orf45", "KRR1", "MED14", "RPS26", "MED20", "RPSA"]}
+{"gene": "MEF2C", "perturbations": ["RBBP5", "RANGAP1", "SAP30BP"]}
+{"gene": "MGST1", "perturbations": ["NFRKB", "RPL31"]}
+{"gene": "MLLT11", "perturbations": ["RPS15", "PSMC1", "PSMD11", "MRPL27", "COG2", "PSMD4", "PPP1R8", "TTI1", "RPS11"]}
+{"gene": "MOB1A", "perturbations": ["HSPA5", "SEM1", "RPL31", "METTL3", "TADA2A", "SNRNP25", "COG2", "DICER1"]}
+{"gene": "MORN2", "perturbations": ["STARD7", "RPL4", "GPS1", "HSPE1", "POLR2C"]}
+{"gene": "MPC1", "perturbations": ["ZNF506", "KIF20A", "RIOK1"]}
+{"gene": "MPC2", "perturbations": ["RPL31", "SNRPG"]}
+{"gene": "MRPL1", "perturbations": ["FCF1", "MRPL16", "SMARCE1", "LSM5"]}
+{"gene": "MRPL12", "perturbations": ["SNAPC1", "XRN2", "DDX23", "COG2", "PRPF3"]}
+{"gene": "MRPL13", "perturbations": ["INTS1", "SRRM1", "POP7", "CPSF4", "MRPL38", "POLR1C", "TOE1", "LPA"]}
+{"gene": "MRPL14", "perturbations": ["METTL3", "KCNA10", "TRMT10C", "RPS6", "CAPZB"]}
+{"gene": "MRPL21", "perturbations": ["UTP20", "NOP10", "RPS6", "BYSL", "NOP58", "PTBP1", "NIFK", "RIOK1", "C12orf45"]}
+{"gene": "MRPL3", "perturbations": ["RPS3", "CWC25"]}
+{"gene": "MRPL36", "perturbations": ["HIST1H2AE", "DDX56", "ZNF506", "PDPK1", "METTL3", "SMARCE1", "KRR1"]}
+{"gene": "MRPL47", "perturbations": ["POLD3", "RPS3", "CLTC", "PARN", "BYSL", "RPSA", "FCF1", "SUGT1", "RPL27"]}
+{"gene": "MRPS10", "perturbations": ["DICER1", "RPL17", "CWC25", "RPL27", "CEBPZ", "EBNA1BP2", "CCT2"]}
+{"gene": "MRPS12", "perturbations": ["RRM1", "DAP3", "PARN", "METTL3", "PSMD4", "GPS1", "TMEM199", "C6orf15"]}
+{"gene": "MRPS18B", "perturbations": ["LAS1L", "VPS28", "EBNA1BP2", "MCM3AP", "MRPL27", "AURKA", "C12orf45", "EXOSC2", "POLRMT", "OPA1"]}
+{"gene": "MRPS2", "perturbations": ["CDC5L", "METTL3", "TRMT6", "TANGO6"]}
+{"gene": "MRPS22", "perturbations": ["PARN", "AARS2", "EXOSC6", "LAS1L", "EIF6", "TRMT10C"]}
+{"gene": "MRPS6", "perturbations": ["NIFK", "ILF2", "CSTF1", "VARS2", "EXOC4", "SDE2"]}
+{"gene": "MS4A3", "perturbations": ["MVD", "POLRMT", "GPS1", "PCBP1", "METAP2", "GINS3", "MRPL10", "JAZF1", "TIMM9", "POLD3", "COPS6", "PSMD4", "EPRS", "HUWE1", "SUGT1", "PRPF40A"]}
+{"gene": "MT-CO1", "perturbations": ["C1QBP", "SDE2", "RPF2", "RPL7L1", "MRPS2", "COX17", "DHX36", "OPA1", "UQCRFS1", "TAF5", "CDC5L", "MRPL9", "JAZF1", "RPS20", "EIF3G", "MED6", "MRPL16", "ILF2", "NAA10", "TIMM9", "DICER1", "CTDP1", "TANGO6", "CCT7", "TAF12", "GTF2E1", "DNAJC8", "MRPS5", "URB2"]}
+{"gene": "MT-CYB", "perturbations": ["TTI1", "MRPL43", "MRPL9", "AARS2", "VARS2", "TAF12", "N6AMT1", "HNRNPC", "ARMC7", "MRPS28", "MVD", "RNGTT", "RBM19", "RFC3", "DHX36", "C1QBP", "XRN2", "GRB2", "MRPL16", "TAF5", "LSM10", "MRPL34", "POLR2I", "RPL7L1", "MED20", "ENO1", "POP7", "CENPK", "DDX49", "CTDP1", "MRPL51", "RBBP5", "TANGO6", "OPA1", "CDC5L", "SDE2", "MRPS24", "SUPT5H", "STARD7", "MRPL27", "EIF3G", "MRPL10", "MRPL38", "HARS2", "MRPL2", "RPS20"]}
+{"gene": "MT-ND1", "perturbations": ["POP7", "MRPL2", "TAF12", "MRPL27", "MRPL38", "DNAJC8", "DR1", "ATP6V1B2", "DHX36", "EXOSC2", "MRPS28", "CDC5L", "MRPL51", "MRPL43", "SNRPG", "MRPL16", "NOP10", "TAF5", "RBBP5", "VARS2", "C1QBP", "TANGO6", "MRPL9", "LSM10", "MRPL10", "OPA1", "ARMC7", "MRPS14", "SDE2", "MRPL34", "POLR2C", "N6AMT1", "MCMBP", "MED14", "NELFB", "EXOSC6", "GTF2E1", "AARS2", "ZNF506", "DAP3", "DICER1", "MRPS2"]}
+{"gene": "MT-ND2", "perturbations": ["MRPL43", "MRPL27", "MRPS24", "MRPL34", "SNRPC", "MRPL38", "TAF5", "PCBP1", "GTF2E1", "METTL3", "MRPL2", "TRMT10C", "MRPS28", "VPS28", "RPF2", "MRPS2", "MRPL9", "SUGT1", "CDC5L", "RPL12", "XRN2", "EIF3G", "URB2", "MRPS14", "RPL7L1", "VARS2", "WDR46", "OPA1", "LSM10", "STARD7", "PRPF40A", "MVD", "MRPL10", "MRPS5", "MRPL51", "POLR2I", "C1QBP", "AARS2", "CTDP1", "PWP1", "DAP3", "TANGO6", "ACTL6A", "TIMM9", "MRPL16"]}
+{"gene": "MT-ND4L", "perturbations": ["TIMM9", "MRPS14", "ZNF335", "MRPL43", "MED29", "MRPL34", "MRPL16", "DNAJC8", "MRPL10", "MRPL2", "MRPL38", "HNRNPU", "MRPL27", "URB2", "RPL12", "MCMBP", "MRPL51", "NOP58", "HIST1H2AE", "TRMT10C", "DOHH", "ZNF506", "TAF5", "PWP1", "EIF3G"]}
+{"gene": "MT-ND5", "perturbations": ["MRPL51", "PPP1R8", "POLR2I", "EIF3G", "MRPS24", "TANGO6", "TAF12", "RPL12", "MRPL10", "RPL7L1", "SEM1", "KCNA10", "ALG13", "UFM1", "DOHH", "MRPL27", "RBBP5", "OPA1", "MRPL43", "SNRPC", "STARD7", "MRPL34", "PRPF40A", "MRPS14", "VARS2", "CDC5L", "MRPL38", "TAF5", "GTF2H3", "NUDCD3", "PWP1", "LSM10", "AARS2", "MRPL2", "DHX36", "NELFB", "URB2", "MRPL16", "RNGTT"]}
+{"gene": "MT-ND6", "perturbations": ["STARD7", "MRPS14", "N6AMT1", "CPSF4", "LSM10", "NRBP1", "RPL12", "TADA2A", "SNRPC"]}
+{"gene": "MT1X", "perturbations": ["NAT10", "SMN2", "KPNA6", "VARS2", "RPL12", "KCNA10", "NFRKB", "RBBP5"]}
+{"gene": "MTDH", "perturbations": ["RPF2", "HSPA5", "DHDDS", "PSMC1", "C6orf15", "TRMT6", "SGPP1", "SP2", "ATF5", "CHD4", "EIF6"]}
+{"gene": "MTHFD2", "perturbations": ["METAP2", "NRBP1"]}
+{"gene": "MTRNR2L12", "perturbations": ["TEFM", "ILF2", "CSTF1", "MVD", "GCOM1", "INTS1", "MRPL43", "ARMC7", "KPNA6", "NOC2L", "PSMG3"]}
+{"gene": "MTRNR2L8", "perturbations": ["SUPT5H", "MVD", "HNRNPC", "KLHL11", "DAP3", "VARS2", "TIMELESS", "MRPL43", "TEFM", "CPSF4", "MRPL10"]}
+{"gene": "MYC", "perturbations": ["TTI1", "CCT2", "GPR61", "ATF5", "DDX49", "PSMG3", "ILF2", "AHCY"]}
+{"gene": "MYCBP2", "perturbations": ["JAZF1", "MRPS5"]}
+{"gene": "MYH10", "perturbations": ["SNRPC", "GCOM1"]}
+{"gene": "MYL6", "perturbations": ["MED1", "PRIM2", "GTF2E1", "MED29", "CAPZB", "RBBP5", "MED20", "PELP1", "RPL27", "MED14", "ABCE1", "DDB1", "DR1", "MED6", "RPLP1", "HNRNPC", "FCF1", "BDP1"]}
+{"gene": "N4BP2L2", "perturbations": ["RPL36", "GAB2", "RNGTT", "CCDC84", "GPS1"]}
+{"gene": "NAA10", "perturbations": ["EIF6", "CENPK"]}
+{"gene": "NAA38", "perturbations": ["MRPS5", "MRPL43", "NUDCD3", "THAP11", "AURKA"]}
+{"gene": "NAA50", "perturbations": ["NRBP1", "TOP1", "RRP9", "CLTC", "TIMELESS"]}
+{"gene": "NACA", "perturbations": ["TIMELESS", "C6orf15", "EIF3A", "MYBBP1A", "SFSWAP", "CPSF4", "LAS1L", "SRRM1", "EIF6", "RBMX2", "ILF2", "URB2", "DOHH", "KAT8"]}
+{"gene": "NAE1", "perturbations": ["SNRPC", "CHD4", "TBP"]}
+{"gene": "NARF", "perturbations": ["HSPA5", "PSMC1", "CEBPZ", "RPS15", "CHD4", "SNRPG", "BCR"]}
+{"gene": "NASP", "perturbations": ["NOP10", "SNRPC", "EIF2B1", "POLR1C", "GAB2", "SRRM1", "MBTPS1"]}
+{"gene": "NCOA4", "perturbations": ["BCR", "DICER1", "RPS11", "TPR", "UQCRFS1", "SSBP1", "CCT7"]}
+{"gene": "NDUFA11", "perturbations": ["POP7", "N6AMT1", "HIST1H2AE", "ARMC7", "EPRS", "TOP1", "AHCY", "TANGO6", "METAP2"]}
+{"gene": "NDUFA2", "perturbations": ["RPSA", "ORC6", "RPL27", "TMSB10"]}
+{"gene": "NDUFA6", "perturbations": ["RPL4", "MRPL27", "OXA1L", "GEMIN4", "SRRM1", "TRMT6", "RPA3", "EIF2B1", "TEFM"]}
+{"gene": "NDUFAF3", "perturbations": ["XRN2", "MOB4"]}
+{"gene": "NDUFAF4", "perturbations": ["KLHL11", "TCOF1", "NELFB", "PMF1", "RPL31", "RPL17"]}
+{"gene": "NDUFB10", "perturbations": ["NFYB", "PELP1", "GEMIN4", "LAS1L"]}
+{"gene": "NDUFB2", "perturbations": ["THAP11", "HNRNPU", "THOC6", "RPP38"]}
+{"gene": "NDUFB5", "perturbations": ["RBBP5", "ABCE1", "METAP2"]}
+{"gene": "NDUFB8", "perturbations": ["CSTF1", "PRIM2", "ABCE1", "FARSA", "NOP10", "SRSF10"]}
+{"gene": "NDUFS5", "perturbations": ["RRP9", "TMEM199", "ATP6V1B2", "TTI1", "CSTF1"]}
+{"gene": "NEDD8", "perturbations": ["SSBP1", "LSM10", "POLR1C"]}
+{"gene": "NEFH", "perturbations": ["MRPL2", "AHCY", "SF3A1"]}
+{"gene": "NFE2L2", "perturbations": ["NFRKB", "ATP6V1B2", "LTV1", "GPR61", "NOL10"]}
+{"gene": "NGRN", "perturbations": ["RAD21", "DOHH", "PRPF40A", "NOP10", "GAB2", "MRPL16", "PSMA2", "MRPL51", "SDE2"]}
+{"gene": "NME4", "perturbations": ["HUWE1", "COPS2"]}
+{"gene": "NOL7", "perturbations": ["PPIE", "RPSA", "TSR2", "UFM1", "RPL17", "BYSL", "MRPL9", "TAF5", "PNO1", "RBM19", "FCF1"]}
+{"gene": "NOP58", "perturbations": ["WDR75", "LTV1", "GINS3", "TANGO6", "MRPL16", "C12orf45", "NOL7"]}
+{"gene": "NPM1", "perturbations": ["PCBP1", "ACTL6A", "HNRNPU", "TOE1", "NUP88", "YEATS4", "SRRM1", "RPA3", "SNRPC"]}
+{"gene": "NQO2", "perturbations": ["PELP1", "RPL7L1", "CLTC", "TSR2", "SLC25A10", "DNAJC8"]}
+{"gene": "NR2F2", "perturbations": ["GPS1", "ENO1", "RPF2", "MOB4", "NFRKB"]}
+{"gene": "NRBP1", "perturbations": ["CMTR1", "NOP10", "RPL31", "ACTL6A", "UTP20", "DICER1", "MRPL2"]}
+{"gene": "NUDCD2", "perturbations": ["NAA10", "RPS26", "KAT8"]}
+{"gene": "NUP205", "perturbations": ["GINS3", "ILF2", "TMSB10", "TEFM", "NOP58", "RPL31", "COX17", "LAS1L", "CLTC", "SSBP1"]}
+{"gene": "OAT", "perturbations": ["RPL4", "NOP58", "UFM1", "INTS5", "NFRKB", "TMEM199", "MRPL16"]}
+{"gene": "ODC1", "perturbations": ["UFM1", "NOP10", "ZNF674", "RPSA", "SEM1", "TOE1"]}
+{"gene": "OGA", "perturbations": ["SFSWAP", "MBTPS1", "PTBP1", "PPP1R8", "SMN2", "DNAJC8", "NAA10", "TCOF1", "GAB2"]}
+{"gene": "P4HB", "perturbations": ["PWP1", "JAZF1", "SEC61B", "SDE2", "RIOK1", "ABCE1", "SNRNP25", "DDX23", "UFM1", "MED14", "HSPA5"]}
+{"gene": "PAM16", "perturbations": ["VARS2", "PPIE", "CWC25", "RPL12", "PMF1"]}
+{"gene": "PCBP1", "perturbations": ["SRRM1", "CAPZB", "CCT2", "GRB2", "RPF2", "NELFB", "GPR61", "SDE2"]}
+{"gene": "PCF11", "perturbations": ["EXOSC6", "NAT10", "EIF2B5", "DHX36", "RPL27", "POLRMT", "CHD4"]}
+{"gene": "PCK2", "perturbations": ["MRPL10", "HARS2", "DDX49"]}
+{"gene": "PCLAF", "perturbations": ["NUP133", "RPP38", "RRP9", "WDR46", "OPA1", "EIF2B1"]}
+{"gene": "PCM1", "perturbations": ["HNRNPU", "IMP4", "TIMELESS", "DDX49"]}
+{"gene": "PCNA", "perturbations": ["RBM4", "TMSB10", "RPS11"]}
+{"gene": "PDCD4", "perturbations": ["MRPS24", "UFM1", "XPO1", "CNOT3", "TMEM199", "AARS2", "SSBP1", "RPS3"]}
+{"gene": "PDCD5", "perturbations": ["BYSL", "GTF2E1", "DDX10", "RPP38", "RRP9"]}
+{"gene": "PDIA4", "perturbations": ["TAF12", "MRPS24", "RPS20", "RANGAP1", "PSMA2", "SRRM1", "HSPA5", "THAP11"]}
+{"gene": "PDIA6", "perturbations": ["COG2", "SEC61B", "NFRKB", "HSPA5", "UFM1", "DHDDS", "RAD21"]}
+{"gene": "PDLIM7", "perturbations": ["CMTR1", "BDP1", "HNRNPC", "POLR2C", "PCBP1", "CCT7"]}
+{"gene": "PFDN5", "perturbations": ["DDX56", "METAP2", "TTI1", "CNOT3", "CCT7", "INTS9", "PPP1R8", "NIFK", "NAA38", "BDP1", "RPLP1", "SFSWAP", "MYBBP1A", "EIF6", "SMN2", "RBMX2"]}
+{"gene": "PFDN6", "perturbations": ["FCF1", "ATF5", "TIMELESS", "RPLP1", "RPL12", "GAB2"]}
+{"gene": "PFN1", "perturbations": ["ZNF674", "PRPF40A", "SMN2", "CAPZB", "EIF2B1", "RPS3", "COG2", "CMTR1", "NFRKB"]}
+{"gene": "PGD", "perturbations": ["ARCN1", "BUB3", "SP2", "NFYB", "RBBP5", "PHB"]}
+{"gene": "PGK1", "perturbations": ["MRPL34", "SP2", "COPS6"]}
+{"gene": "PHPT1", "perturbations": ["CCT2", "POLR2I", "PCBP1", "ATF5", "SRSF10", "RBBP5"]}
+{"gene": "PHYH", "perturbations": ["POLR1C", "MRPL34", "SMN2", "XPO1", "MRPS5"]}
+{"gene": "PITHD1", "perturbations": ["GCOM1", "CCDC84", "MRPS5", "SP2", "DDX10", "MRPL43", "DDX24", "NOP10", "NELFB", "RPS6"]}
+{"gene": "PLD3", "perturbations": ["MRPL38", "DDX10", "BUB3", "HNRNPC", "POLR2I", "CCT2", "GSPT1", "GON4L", "PSMD11", "JAZF1"]}
+{"gene": "PNRC1", "perturbations": ["CNOT3", "BUB3", "ZNF506", "INTS5", "TRMT10C", "LTV1"]}
+{"gene": "POLD2", "perturbations": ["AURKA", "EXOC4", "GTF2E1"]}
+{"gene": "POLR1C", "perturbations": ["NELFB", "CNOT3", "IMP4", "ZNF335"]}
+{"gene": "POLR2A", "perturbations": ["EPRS", "SEC61B", "TANGO6", "TAF12", "GTF2E1", "SF3A1", "POLR2I", "MED6", "C1QBP", "RPL31", "TAF5", "MED29", "CTDP1", "ACTL6A", "SAP30BP"]}
+{"gene": "POLR2K", "perturbations": ["PSMA2", "C6orf15", "SNRNP25", "SUGT1", "RPS3", "SSBP1", "AHCY", "N6AMT1", "RPLP1", "TOP1", "NOC2L"]}
+{"gene": "POLR3K", "perturbations": ["SNRNP25", "MOB4", "EIF3G"]}
+{"gene": "PPA1", "perturbations": ["RPS20", "LPA", "TOP1", "PMF1"]}
+{"gene": "PPDPF", "perturbations": ["XPO1", "PELP1", "CEBPZ", "NFYB", "URB2", "SFSWAP", "TTI1", "GSPT1", "ATF5", "POLD3"]}
+{"gene": "PPIB", "perturbations": ["UFM1", "GSPT1", "HSPA5", "ARCN1", "SEC61B", "DHDDS", "RAD21"]}
+{"gene": "PPIE", "perturbations": ["RPS18", "PNO1", "NDUFB8", "UTP20", "TPR", "RPL36", "BYSL"]}
+{"gene": "PPIG", "perturbations": ["ZNF335", "DICER1", "MVD", "TMEM199", "CEBPZ", "RPLP1", "DHX36"]}
+{"gene": "PPP1R10", "perturbations": ["EXOSC2", "COX17", "GSPT1", "RPS6", "RANGAP1", "INTS5"]}
+{"gene": "PPP1R14A", "perturbations": ["OPA1", "NFRKB", "LPA", "RIOK1", "LAS1L", "RPS15", "DNAJC8", "RRP9", "BUB3", "NRBP1", "MYBBP1A"]}
+{"gene": "PPP1R15A", "perturbations": ["CLTC", "C12orf45", "RBBP5", "PDPK1", "RPS15", "IMP4", "PTBP1", "GRB2"]}
+{"gene": "PPP1R18", "perturbations": ["RPL27", "WDR75", "PRPF3", "CLTC", "GRB2", "METAP2"]}
+{"gene": "PRAME", "perturbations": ["CCT7", "CMTR1", "XRN2", "MCMBP", "GPS1", "INTS5", "DR1", "SUPT5H"]}
+{"gene": "PRDX1", "perturbations": ["PPP1R8", "PWP1", "NOP58", "N6AMT1", "EIF3G", "RAD21", "CLTC", "CHD4", "MRPL38"]}
+{"gene": "PRDX2", "perturbations": ["THAP11", "ORC6", "OGFOD1", "CHD4", "MED1", "MBTPS1", "TEFM"]}
+{"gene": "PRKAR2B", "perturbations": ["MRPL16", "TOE1", "ATP6V1B2", "CENPK", "SMARCE1"]}
+{"gene": "PRMT1", "perturbations": ["RNGTT", "STARD7"]}
+{"gene": "PRPF40A", "perturbations": ["WDR46", "EXOSC6", "URB2", "MBTPS1", "SAMM50"]}
+{"gene": "PSMA4", "perturbations": ["PCBP1", "PSMC1", "PHB", "RRP9"]}
+{"gene": "PSMA6", "perturbations": ["CMTR1", "NOC2L", "OXA1L", "HARS2"]}
+{"gene": "PSMA7", "perturbations": ["COPS6", "NFRKB"]}
+{"gene": "PSMB2", "perturbations": ["PSMC1", "C1QBP", "KLHL11", "CMTR1", "PSMG3", "PSMD4", "THAP11"]}
+{"gene": "PSMB3", "perturbations": ["PSMG3", "RAD21", "PSMD4", "PSMD11", "POLR1C", "PSMA2", "IMP4", "MRPL34", "MRPL38", "PSMC1"]}
+{"gene": "PSMB4", "perturbations": ["PMF1", "RNGTT", "BCR", "PSMD11", "PSMC1"]}
+{"gene": "PSMB6", "perturbations": ["CEBPZ", "PRPF40A", "DDX23", "NIFK", "CPSF4", "MYBBP1A", "RPL4", "MED29", "RPL23", "DDX56", "NOL7", "DDX24"]}
+{"gene": "PSMB7", "perturbations": ["GRB2", "PSMD11", "PSMC1", "INTS5", "SAMM50", "HARS2", "PSMD4"]}
+{"gene": "PSMC4", "perturbations": ["SEM1", "EBNA1BP2", "PSMD11", "RBBP5"]}
+{"gene": "PSMC5", "perturbations": ["ALG13", "GON4L", "IMP4", "RPS3", "TMEM199", "COG2", "NOL10"]}
+{"gene": "PSMC6", "perturbations": ["CHD4", "PPP1R8", "GRB2", "THAP11", "GON4L", "PSMG3", "CMTR1"]}
+{"gene": "PSMD14", "perturbations": ["AURKA", "PSMC1", "AARS2", "C1QBP", "SF3A1", "CTDP1", "UBL5"]}
+{"gene": "PSME1", "perturbations": ["SLC25A10", "CNOT3", "EXOC4", "XRN2", "TBC1D28"]}
+{"gene": "PSME2", "perturbations": ["TRMT10C", "NDUFB8", "CLTC", "KCNA10", "PSMG3", "TSR2", "MRPS24"]}
+{"gene": "PTPN7", "perturbations": ["NAA38", "EIF6", "RPL31", "ALG13", "EXOSC6", "SMARCE1"]}
+{"gene": "PTTG1IP", "perturbations": ["PPIE", "VPS28", "PDPK1", "ZNF506", "MVD", "CCT2", "ABCE1", "MOB4", "HARS2", "GCOM1"]}
+{"gene": "PYCARD", "perturbations": ["C6orf15", "EPRS", "MRPL38", "NFYB", "N6AMT1", "CNOT3"]}
+{"gene": "PYURF", "perturbations": ["THOC6", "PHB", "RBM4", "NUP133", "NDUFA8", "AHCY", "NELFB", "KLHL11", "RPP38"]}
+{"gene": "RAB11FIP1", "perturbations": ["NRBP1", "RRM1", "SAP30BP", "NELFB", "ZNF674", "SEM1", "MOB4"]}
+{"gene": "RAC2", "perturbations": ["PDPK1", "SRRM1", "SRSF10", "SF3A1", "MRPS14"]}
+{"gene": "RAC3", "perturbations": ["TCOF1", "UTP20", "NOC2L"]}
+{"gene": "RACK1", "perturbations": ["NOP58", "POLRMT", "PMF1", "PTBP1", "HSPE1", "CCDC84", "RANGAP1", "MRPS24", "SAMM50", "ILF2", "PDPK1", "KCNA10"]}
+{"gene": "RAD23A", "perturbations": ["MED14", "PPIE", "GEMIN4", "CCDC84", "RPLP1", "DDX24", "LAS1L", "SGPP1", "RPL4", "CDC5L", "CEBPZ", "BDP1", "RPL17", "BYSL", "UTP20", "DDX56", "PELP1", "TEFM", "RPL7L1"]}
+{"gene": "RAN", "perturbations": ["MRPS24", "COPS2", "ORC6", "TIMELESS", "MRPL2", "PCBP1", "PPIE"]}
+{"gene": "RBM28", "perturbations": ["PCBP1", "TIMELESS", "TRMT6", "UBL5", "PMF1"]}
+{"gene": "RBM3", "perturbations": ["COPS2", "BNIP1", "GINS3", "PELP1", "FARSA"]}
+{"gene": "RBM8A", "perturbations": ["RIOK1", "SUGT1", "LSM5", "URB2", "LSM10", "UQCRFS1", "TEFM"]}
+{"gene": "RBX1", "perturbations": ["NIFK", "EIF6", "INTS1", "DDX24", "EBNA1BP2", "SEC61B", "TANGO6", "CEBPZ", "BDP1", "RPL4", "RPL23", "MYBBP1A"]}
+{"gene": "RCSD1", "perturbations": ["VARS2", "MRPS5", "RNGTT", "CCT7", "VPS28"]}
+{"gene": "RESF1", "perturbations": ["SF3A1", "RPA3", "CCDC84", "JAZF1", "MCM3AP", "ORC6", "PRPF40A", "LTV1", "RBMX2", "SMARCE1", "ETF1"]}
+{"gene": "RFESD", "perturbations": ["TADA2A", "URB2", "DDX24", "RPL31", "MRPL51", "SNRPG", "LAS1L", "PMF1"]}
+{"gene": "RGS16", "perturbations": ["GSPT1", "EIF2B5", "RPL12", "HNRNPC"]}
+{"gene": "RHOBTB3", "perturbations": ["NRBP1", "SDE2", "DICER1", "PPIE", "EIF6", "UTP20", "NELFB"]}
+{"gene": "RHOC", "perturbations": ["THOC6", "HNRNPC"]}
+{"gene": "RNASEH2B", "perturbations": ["DDX10", "PTBP1", "BCR", "NOL10", "GTF2H3", "PDPK1", "SSBP1"]}
+{"gene": "RNF114", "perturbations": ["EBNA1BP2", "PARN", "RPL17", "DDX56", "RPL36", "XPO1", "RBM19", "CMTR1", "URB2", "POLD3", "BYSL"]}
+{"gene": "RNF130", "perturbations": ["STARD7", "JAZF1", "MRPS5", "GEMIN4", "DDX24", "RANGAP1", "SF3A1", "RIOK1"]}
+{"gene": "RNF24", "perturbations": ["RANGAP1", "N6AMT1", "MRPL9", "JAZF1", "DDX24", "SEM1", "ATF5", "WDR46"]}
+{"gene": "RNPS1", "perturbations": ["SGPP1", "AHCY", "NOL7", "NIFK", "RBMX2"]}
+{"gene": "RPA2", "perturbations": ["C1QBP", "VPS28", "RPS20"]}
+{"gene": "RPF2", "perturbations": ["RPS11", "YEATS4", "CLTC", "INTS1"]}
+{"gene": "RPL10", "perturbations": ["RBM19", "GRB2", "TEFM", "DHDDS", "CNOT3", "NDUFB8", "NOL7", "SSBP1", "AURKA", "HSPE1", "MRPL38", "SRP68", "PARN", "SLC25A10", "MRPS2", "NAA38", "TIMM9"]}
+{"gene": "RPL12", "perturbations": ["MRPL34", "MRPL10", "DDX49", "COX17", "PMF1", "MRPL2", "XRN2", "URB2", "SLC25A10", "NOL10", "UQCRFS1", "RANGAP1", "SRSF10", "PWP1", "POP7", "YEATS4", "MRPS28", "NOL7", "MVD", "TRMT10C", "RPF2", "MRPL16", "RBM19", "ARMC7", "KPNA6", "MRPS24", "RPP38"]}
+{"gene": "RPL13A", "perturbations": ["FARSA", "GEMIN4", "MRPL43", "PPP1R8", "MRPS14", "COPS6", "DAP3", "PARN", "METTL3", "TIMM9", "EPRS", "RBM4", "COX17", "NOL7", "MRPL51", "MRPL27", "TEFM", "EIF2B1", "MRPL10", "SFSWAP", "CCT2", "MRPS5", "MRPS24", "PPIE", "RPL12", "NUDCD3", "RPS20", "OPA1", "TRMT10C", "PMF1", "MRPS28", "KAT8"]}
+{"gene": "RPL14", "perturbations": ["LAS1L", "ILF2", "CENPK", "DDX49", "GRB2", "COX17", "SRRM1", "UQCRFS1", "POP7", "NOL10", "RNGTT"]}
+{"gene": "RPL18", "perturbations": ["NFYB", "ETF1", "SAMM50", "NOL10", "HNRNPU", "INTS9", "SRP68", "POP7", "PPIE", "NAA10", "PCBP1", "LSM5", "SNAPC1", "NAT10", "MRPS14"]}
+{"gene": "RPL18A", "perturbations": ["TEFM", "MARS", "CEBPZ", "TRMT10C", "HNRNPU", "POLRMT", "RBM19", "DAP3", "NUDCD3", "TBP", "STARD7", "MRPS14", "SP2", "RPP38", "RNGTT", "NFRKB", "FARSA", "MRPL38"]}
+{"gene": "RPL19", "perturbations": ["CCDC84", "NUDCD3", "POLRMT", "NOL10", "SAMM50", "RPS15", "EBNA1BP2", "HSPE1", "NAT10", "FARSA", "RBM19", "EPRS", "SNAPC1", "RPP38", "DDX49", "TBP", "SRRM1"]}
+{"gene": "RPL21", "perturbations": ["POLR2C", "ZNF335", "ATF5", "GTF2H3", "UFM1", "MOB4", "TBP", "KAT8", "NUDCD3", "ATP6V1B2", "MRPL27"]}
+{"gene": "RPL22L1", "perturbations": ["CNOT3", "PRIM2", "CDC5L", "RRP9", "PPIE", "GRB2", "KIF20A", "SDE2"]}
+{"gene": "RPL23", "perturbations": ["EIF3G", "C1QBP", "NAA10", "POP7", "RRM1", "METTL3"]}
+{"gene": "RPL23A", "perturbations": ["DR1", "INTS9", "CSTF1", "SUGT1", "NDUFB8", "DDX49", "NAT10", "RPS20", "CPSF4"]}
+{"gene": "RPL24", "perturbations": ["GTF2H3", "ATP6V1B2", "CTDP1", "RPL27", "NUP133", "GTF2E1", "MCMBP"]}
+{"gene": "RPL26", "perturbations": ["SRRM1", "CDC5L", "GSPT1", "TRMT10C", "OXA1L", "RANGAP1", "POLRMT", "PPIE", "INTS9", "LSM5", "HSPE1", "SAMM50", "SLC25A10", "PRPF40A", "SFSWAP", "RPP38", "EIF3A", "UQCRFS1", "NOP58", "SMN2", "ETF1", "MRPS5", "MRPL27", "ARMC7", "NAA38", "DAP3", "FARSA", "NAA10", "TADA2A"]}
+{"gene": "RPL27", "perturbations": ["SRSF10", "ORC6", "CHD4", "RPF2", "PPIE"]}
+{"gene": "RPL28", "perturbations": ["EIF2B5", "PDPK1", "MRPS28", "GRB2", "HSPE1", "KAT8", "POLD3", "POP7", "TADA2A", "PPP1R8", "INTS1", "RBBP5", "SFSWAP", "YEATS4", "RPP38"]}
+{"gene": "RPL29", "perturbations": ["MRPS14", "NOL10", "POP7", "PPIE", "NAT10", "THOC6"]}
+{"gene": "RPL32", "perturbations": ["POP7", "CCDC84", "COPS6", "CTDP1", "OPA1", "NOL10", "STARD7", "NUDCD3", "TADA2A", "SLC25A10"]}
+{"gene": "RPL35", "perturbations": ["MARS", "RANGAP1", "YEATS4", "POP7", "TBP", "NAA10"]}
+{"gene": "RPL36A", "perturbations": ["NAA38", "CTDP1", "MRPL43", "ATF5", "GEMIN4", "YEATS4", "MOB4", "RANGAP1", "NUP133", "PHB", "NOP58", "DAP3", "SFSWAP", "OXA1L"]}
+{"gene": "RPL36AL", "perturbations": ["RRP9", "METTL3", "PRPF3", "INTS5"]}
+{"gene": "RPL37A", "perturbations": ["POLRMT", "DDX49", "RPP38", "NUDCD3", "EIF3M", "SMN2", "EPRS", "NAT10", "SNRPC", "FARSA", "ETF1", "GINS3", "SLC25A10", "LSM5", "DAP3", "SSBP1", "NDUFA8", "SNAPC1", "TADA2A", "SAMM50"]}
+{"gene": "RPL39", "perturbations": ["NOL7", "PRPF40A", "RNGTT", "RPS20", "CHD4", "SNAPC1", "SMN2", "TBP", "TANGO6"]}
+{"gene": "RPL39L", "perturbations": ["RPF2", "SNAPC1", "WDR26", "N6AMT1", "KAT8"]}
+{"gene": "RPL41", "perturbations": ["DDX24", "CLTC", "GTF2H3", "CSTF1", "RANGAP1", "MRPS28", "RFC3", "SEM1", "RBM19", "POLR2C", "POP7", "METTL3", "DDX49", "NAA10", "RNGTT"]}
+{"gene": "RPL5", "perturbations": ["NAA10", "OPA1", "TMEM199", "ATF5", "SLC25A10", "MRPS24", "SRRM1", "SF3A1", "RNGTT", "POP7", "HNRNPU", "LSM5", "ILF2", "RPS15", "TCOF1", "PARN"]}
+{"gene": "RPL6", "perturbations": ["BDP1", "YEATS4", "LPA", "DDX49", "THAP11", "GTF2H3", "NOC2L", "SMARCE1", "POP7", "RBM19"]}
+{"gene": "RPL7A", "perturbations": ["TRMT10C", "MRPL51", "MRPS14", "PARN", "KAT8", "MRPS28", "MRPL2", "TCOF1", "YEATS4", "TEFM", "ORC6", "TIMELESS", "RPP38", "RANGAP1", "NAA10", "UQCRFS1", "MRPS24", "SLC25A10", "GRB2"]}
+{"gene": "RPL8", "perturbations": ["YEATS4", "DR1", "ARMC7", "STARD7", "RPL36", "KAT8", "ATF5", "PSMD11", "SNAPC1", "MYBBP1A", "TRMT6", "NAA10"]}
+{"gene": "RPL9", "perturbations": ["HSPE1", "OXA1L", "STARD7", "RBMX2", "PPIE", "MRPL51", "NOL10", "SSBP1", "GEMIN4", "TRMT10C", "CCDC84", "ABCE1", "SRP68", "RANGAP1", "RBM19", "UBL5", "NUP133", "CCT2", "NAT10", "POLRMT", "DAP3", "ILF2", "LSM5", "MRPL2", "EIF2B1", "GSPT1", "YEATS4", "PHB", "GAB2", "UQCRFS1"]}
+{"gene": "RPLP1", "perturbations": ["FARSA", "NAT10", "SSBP1", "DHDDS", "SRP68", "EIF3M", "TADA2A", "INTS5", "GTF2H3", "SAMM50", "KAT8", "MOB4", "HNRNPC", "POP7", "NOL10", "TIMELESS", "ARMC7", "RFC3", "DICER1", "MVD", "AURKA", "OXA1L", "PPP1R8", "HUWE1", "TOP1", "SRSF10", "POLRMT", "EIF2B1", "EIF2B5", "INTS1"]}
+{"gene": "RPLP2", "perturbations": ["HUWE1", "GSPT1", "AARS2", "EIF3A", "PPP1R8", "NIFK", "CENPK", "PRPF3", "N6AMT1", "NAT10", "TCOF1", "LSM5", "KAT8"]}
+{"gene": "RPN2", "perturbations": ["MED29", "RRP9", "RPLP1", "GRB2"]}
+{"gene": "RPS11", "perturbations": ["EIF3M", "TIMM9", "MRPS28", "MRPL34", "MARS", "NOL10", "MRPL43", "EIF2B1", "MCM3AP", "ARCN1", "RNGTT", "UQCRFS1", "SSBP1", "BDP1", "SRRM1", "ATF5", "RBM4", "N6AMT1", "RPS20", "MRPS24"]}
+{"gene": "RPS12", "perturbations": ["EIF3M", "MRPS28", "GTF2H3", "GRB2", "GAB2", "POLRMT", "RBM19", "NOL10", "TRMT10C", "INTS1", "TOE1", "LAS1L", "PHB", "HARS2", "DDX49"]}
+{"gene": "RPS13", "perturbations": ["DDX49", "SRRM1", "RPS20", "NFYB", "NAA38", "PPIE", "GAB2", "TEFM"]}
+{"gene": "RPS14", "perturbations": ["TEFM", "MRPL2", "PRIM2", "MARS", "SAMM50", "MRPS14", "MRPL51", "FARSA", "SDE2", "ETF1", "NOL10", "TADA2A", "MRPL27", "RPP38", "MRPS28", "EIF2B1", "MRPL10", "AARS2", "TBP", "OXA1L", "EIF3M", "SRP68", "MCMBP", "YEATS4", "SLC25A10", "NOC2L", "HSPE1"]}
+{"gene": "RPS15", "perturbations": ["DDB1", "DR1", "MYBBP1A", "KAT8", "LAS1L", "RBM19", "ATF5", "RANGAP1", "GPS1", "POLR2I", "HNRNPU", "SUPT5H", "SFSWAP", "CCDC84", "CTDP1", "NAA10"]}
+{"gene": "RPS16", "perturbations": ["OPA1", "PPIE", "SMN2", "NOL10", "EIF2B1", "MRPS24", "DAP3", "KAT8", "INTS9", "CLTC", "PSMG3", "PCBP1", "NAA38", "GRB2", "LSM5"]}
+{"gene": "RPS17", "perturbations": ["PCBP1", "NAA10", "PPP1R8", "SEM1", "KCNA10"]}
+{"gene": "RPS19", "perturbations": ["POP7", "UQCRFS1", "EIF3M", "DDX23", "HUWE1", "SRRM1", "INTS9", "RPP38", "LSM5", "NUDCD3", "KAT8", "POLRMT", "PPP1R8", "RANGAP1", "MARS", "NOL10", "NAA10", "TEFM", "TANGO6", "RFC3", "INTS1", "SSBP1", "EIF3A", "RNGTT", "FARSA", "PCBP1", "PPIE"]}
+{"gene": "RPS19BP1", "perturbations": ["DDX10", "TSR2", "SEC61B", "NOP10", "KRR1", "RPL23", "GPS1", "CEBPZ", "IMP4", "RRP9", "FCF1", "C12orf45", "RIOK1", "RPSA", "RPS18", "EIF3A", "N6AMT1", "LTV1", "UTP20", "WDR75", "RPS11", "NOP58"]}
+{"gene": "RPS2", "perturbations": ["RBM4", "RPS11", "PCBP1", "TADA2A", "ACTL6A", "RANGAP1", "C1QBP", "GRB2", "TCOF1", "POLRMT"]}
+{"gene": "RPS20", "perturbations": ["NELFB", "RPL27", "ORC6", "UQCRFS1", "GRB2", "HNRNPU"]}
+{"gene": "RPS24", "perturbations": ["EPRS", "CTDP1", "RPP38", "NAA10", "ZNF335", "HNRNPU", "SFSWAP", "MYBBP1A", "POP7", "PDPK1", "KAT8", "DAP3", "RBM19", "MED6", "SLC25A10", "OXA1L", "MED20", "CSTF1", "CCDC84", "SRRM1", "PRPF3", "COPS6", "SRSF10"]}
+{"gene": "RPS25", "perturbations": ["PTBP1", "MVD", "PPP1R8", "NOP58", "PWP1", "SSBP1", "GRB2", "SRP68"]}
+{"gene": "RPS27", "perturbations": ["DHDDS", "MRPS5", "MARS", "GRB2", "MRPL16", "FARSA", "TIMELESS", "MRPL51", "MRPS14", "CENPK", "HSPE1", "EIF3M", "EIF2B1", "SRP68", "INTS1", "SLC25A10", "MRPS28", "RBM19", "ETF1", "UQCRFS1", "SAMM50", "PSMD11", "TMSB10", "OPA1", "PHB", "MVD", "OXA1L", "SFSWAP", "GSPT1", "INTS9", "NAT10", "EIF2B5", "MRPL27", "DDX49"]}
+{"gene": "RPS27A", "perturbations": ["RBM19", "WDR46", "SSBP1", "NUDCD3", "PDPK1", "EIF3M", "MRPS28", "GRB2", "TBP", "HNRNPU", "SRRM1", "HIST1H2AE"]}
+{"gene": "RPS28", "perturbations": ["NAT10", "DNAJC8", "MRPL38", "MOB4", "GINS3", "TBP"]}
+{"gene": "RPS29", "perturbations": ["SEM1", "INTS1", "MCMBP", "PELP1", "C1QBP", "RPS20", "UFM1", "HNRNPC"]}
+{"gene": "RPS3A", "perturbations": ["MRPS5", "CTDP1", "ETF1", "RPL17", "MRPS2", "SAMM50", "HUWE1", "MRPL2", "OXA1L", "RPL27", "FARSA", "DAP3", "EIF2B1", "POP7", "KAT8", "HNRNPC", "TADA2A", "XPO1", "SRP68", "TIMELESS", "HSPE1", "TIMM9", "DHDDS", "MRPL16", "CCT7", "SSBP1", "PHB", "MVD", "TRMT10C", "POLRMT", "MRPS14", "MRPL10", "SLC25A10", "DDX49"]}
+{"gene": "RPS4X", "perturbations": ["LSM5", "TIMM9", "SAMM50", "UQCRFS1", "TADA2A", "CEBPZ", "PRPF40A", "TEFM", "CWC25", "EIF2B1", "TCOF1", "VARS2", "CCT7", "MRPL27", "INTS1", "SMN2", "NUP133", "INTS9", "PARN", "NOL7", "HUWE1", "COPS6", "SDE2", "OGFOD1", "OXA1L", "GPS1", "GRB2", "NAA38"]}
+{"gene": "RPS5", "perturbations": ["EIF3A", "DNAJC8", "UBL5", "CENPK", "KAT8", "RANGAP1", "INTS9", "INTS5", "GPS1", "JAZF1", "TIMM9", "PPP1R8", "LSM5", "HIST1H2AE", "MRPS24", "EIF3M", "SNAPC1", "MRPS14", "AURKA", "SNRPG", "COPS6", "SSBP1"]}
+{"gene": "RPS6", "perturbations": ["MRPL51", "RBM4", "GRB2", "C6orf15", "NAT10", "MRPL16", "SSBP1", "NOP58", "MRPL43", "MRPS5", "MRPL2"]}
+{"gene": "RPS7", "perturbations": ["POLRMT", "RPS15", "TADA2A", "LSM5", "RBM19", "STARD7"]}
+{"gene": "RRP1", "perturbations": ["CENPK", "SDE2", "NIFK", "DDX23"]}
+{"gene": "RSRP1", "perturbations": ["SUPT5H", "SEC61B", "MARS", "COPS2", "HIST1H2AE", "GTF2E1"]}
+{"gene": "RTN4", "perturbations": ["RPSA", "CEBPZ", "EIF2B5", "NOL7", "SF3A1", "HNRNPU"]}
+{"gene": "RUVBL1", "perturbations": ["MRPS24", "SFSWAP", "EIF3A", "SP2"]}
+{"gene": "S100A13", "perturbations": ["TANGO6", "HIST1H2AE", "TAF5", "MED14", "POLR2C", "TRMT10C", "OXA1L", "GEMIN4"]}
+{"gene": "SAP30", "perturbations": ["RPS3", "GTF2H3", "CTDP1", "ORC6", "NAA10", "RPS20", "PDPK1"]}
+{"gene": "SAT1", "perturbations": ["SEM1", "AHCY", "NAT10", "PRPF40A", "SDE2", "GON4L", "SEC61B"]}
+{"gene": "SBDS", "perturbations": ["IMP4", "GCOM1"]}
+{"gene": "SEC63", "perturbations": ["N6AMT1", "MYBBP1A", "SUGT1", "GON4L", "CCDC84", "MRPS14", "NOP58", "EXOC4"]}
+{"gene": "SELENOS", "perturbations": ["JAZF1", "CNOT3", "RPS18", "OGFOD1", "HARS2", "PPP1R8", "TMEM199", "PRPF40A"]}
+{"gene": "SELENOW", "perturbations": ["CDC5L", "MRPL27", "SNAPC1", "WDR26", "CHD4", "PHB", "ZNF674", "CPSF4", "MED1", "SAMM50", "MCMBP"]}
+{"gene": "SERBP1", "perturbations": ["AURKA", "NFRKB", "COX17", "NRBP1", "C6orf15", "GTF2H3", "SEM1"]}
+{"gene": "SERP1", "perturbations": ["FCF1", "OGFOD1", "GSPT1"]}
+{"gene": "SERPINB6", "perturbations": ["GCOM1", "ILF2", "PSMC1", "MRPL2", "MRPS28", "DDX24"]}
+{"gene": "SERPINF1", "perturbations": ["NDUFB8", "MED6", "EIF3M", "MRPL51", "UBL5"]}
+{"gene": "SET", "perturbations": ["DDX10", "CLTC", "FCF1", "RPA3", "EIF3G", "NOP10", "SEM1", "TIMELESS", "NOP58"]}
+{"gene": "SF3B5", "perturbations": ["LSM10", "MRPL27", "NUP133", "PPIE"]}
+{"gene": "SH3BGRL", "perturbations": ["WDR46", "RPS15", "MED1", "CNOT3", "EPRS", "EXOSC6"]}
+{"gene": "SH3GLB1", "perturbations": ["OPA1", "SRP68", "NDUFB8", "TTI1", "TOE1", "CNOT3", "LAS1L"]}
+{"gene": "SHMT2", "perturbations": ["SAP30BP", "ARMC7", "HARS2", "TMEM199", "PCBP1"]}
+{"gene": "SKAP2", "perturbations": ["EIF6", "EIF3A", "ZNF674", "HSPA5", "NFYB", "NOL7", "GTF2E1", "COX17"]}
+{"gene": "SKP1", "perturbations": ["MED29", "HNRNPU", "MRPL34"]}
+{"gene": "SLC20A1", "perturbations": ["URB2", "COPS6", "LAS1L", "CMTR1", "TBC1D28", "PRPF40A", "WDR46", "MED14"]}
+{"gene": "SLC25A1", "perturbations": ["SGPP1", "BUB3", "N6AMT1", "PDPK1", "PWP1"]}
+{"gene": "SLC25A37", "perturbations": ["TAF12", "KIF20A", "TOP1", "FARSA", "TPR", "RRM1", "GAB2", "GINS3", "POLD3", "SUGT1", "WDR75", "PWP1", "MCM3AP", "HNRNPU", "PRIM2", "POLR1C", "EBNA1BP2", "PSMD4", "BCR", "MED1", "RFC3", "GRB2", "RPA3"]}
+{"gene": "SLC25A6", "perturbations": ["GRB2", "MRPL34", "RBM19", "NOL10", "RPP38", "PTBP1", "TBP", "NUP133"]}
+{"gene": "SLC2A3", "perturbations": ["LAS1L", "IMP4", "DICER1", "EIF2B5", "LPA", "KCNA10", "RPSA"]}
+{"gene": "SLC39A3", "perturbations": ["XRN2", "COPS2", "KAT8", "INTS1"]}
+{"gene": "SLC39A8", "perturbations": ["HUWE1", "CHD4", "NUP88", "PTBP1"]}
+{"gene": "SLC7A8", "perturbations": ["TPR", "RPS3", "RPSA", "MOB4", "RPL23", "SUGT1", "GINS3", "GCOM1"]}
+{"gene": "SMIM19", "perturbations": ["CSTF1", "COPS2", "ATF5", "ETF1", "SUPT5H", "ACTL6A", "DDX10", "NELFB", "OXA1L", "SP2"]}
+{"gene": "SNAPC5", "perturbations": ["DOHH", "RPL4", "OPA1", "IMP4"]}
+{"gene": "SNHG32", "perturbations": ["HSPE1", "GPS1", "COPS6", "EXOC4", "LSM5", "UBL5", "NRBP1", "BYSL", "ZNF335", "UQCRFS1"]}
+{"gene": "SNRNP40", "perturbations": ["TRMT6", "POLRMT", "MRPL9", "RPL4", "MED1", "TIMELESS"]}
+{"gene": "SNRNP70", "perturbations": ["GTF2E1", "CENPK", "MRPL9", "TOP1", "RPS15", "TOE1"]}
+{"gene": "SNRPA1", "perturbations": ["C1QBP", "MCMBP", "SNAPC1", "GEMIN4", "RPL27", "CTDP1", "TANGO6", "INTS9", "GTF2E1"]}
+{"gene": "SNRPC", "perturbations": ["MBTPS1", "EIF3A", "RPLP1", "NOP10"]}
+{"gene": "SNRPD1", "perturbations": ["SMN2", "SNRPG", "NDUFB8", "NFRKB"]}
+{"gene": "SNW1", "perturbations": ["EIF6", "DDX10", "COG2", "EXOC4"]}
+{"gene": "SOCS1", "perturbations": ["SEM1", "TOP1", "HSPA5", "PPP1R8", "N6AMT1", "ZNF335", "CPSF4"]}
+{"gene": "SOD1", "perturbations": ["CLTC", "ILF2", "PSMD4", "SLC25A10", "UBL5", "PSMC1", "GINS3", "PSMD11", "CAPZB"]}
+{"gene": "SOD2", "perturbations": ["SAP30BP", "MRPS24", "DNAJC8", "SP2", "RANGAP1", "C6orf15", "OGFOD1"]}
+{"gene": "SON", "perturbations": ["RPP38", "INTS9", "OPA1", "ETF1", "HNRNPC", "POLR2I", "ATF5", "SUPT5H", "GTF2E1", "NAA10", "KLHL11", "CWC25"]}
+{"gene": "SPCS2", "perturbations": ["PWP1", "GSPT1", "CEBPZ", "RPL27", "RPL36", "UFM1", "DDX49", "CAPZB", "UBL5", "MED20", "DDX24", "TMSB10", "COG2", "METTL3"]}
+{"gene": "SPTBN1", "perturbations": ["MRPS5", "EXOSC6", "ATF5", "GPR61"]}
+{"gene": "SQSTM1", "perturbations": ["DDX10", "MRPL38", "DICER1", "MED1", "PSMC1", "SUPT5H", "TAF5", "RPL27", "RANGAP1", "PSMG3", "DDB1", "VPS28", "ORC6"]}
+{"gene": "SRM", "perturbations": ["RAD21", "ATP6V1B2", "BUB3", "NAA10", "THAP11", "DDX10", "WDR46", "KPNA6", "UTP20"]}
+{"gene": "SRP14", "perturbations": ["TIMM9", "AARS2", "KLHL11", "DAP3", "SUPT5H", "NAA38", "METAP2", "DICER1", "LSM5"]}
+{"gene": "SRP19", "perturbations": ["RIOK1", "RPS3", "N6AMT1", "C12orf45", "LTV1", "SUPT5H", "RPS11", "MBTPS1", "SGPP1", "EIF3G"]}
+{"gene": "SRP9", "perturbations": ["MRPS24", "RPL31", "TSR2", "KRR1", "RPS18", "COX17", "WDR75", "RPSA", "RPS6", "RPS26"]}
+{"gene": "SRPK2", "perturbations": ["LTV1", "ILF2", "CLTC", "INTS5"]}
+{"gene": "SRPRB", "perturbations": ["CNOT3", "BDP1", "SSBP1", "TAF5", "GSPT1", "DDB1", "GINS3", "UFM1", "NOC2L"]}
+{"gene": "SRRM2", "perturbations": ["NOC2L", "XPO1", "RPS3", "RPL36", "PELP1", "CMTR1", "ACTL6A", "IMP4"]}
+{"gene": "SRSF10", "perturbations": ["VPS28", "ARMC7", "GTF2H3"]}
+{"gene": "SRSF11", "perturbations": ["DOHH", "DDX49", "COPS6"]}
+{"gene": "SRSF7", "perturbations": ["RPL12", "SLC25A10", "KCNA10", "TRMT6", "RPP38", "MED29"]}
+{"gene": "SSBP1", "perturbations": ["HUWE1", "CSTF1", "LSM10", "TEFM", "PELP1"]}
+{"gene": "SSR3", "perturbations": ["SEC61B", "RPL31", "SRP68", "HSPA5", "SSBP1", "PMF1", "MYBBP1A", "UFM1", "LTV1"]}
+{"gene": "STAR", "perturbations": ["ILF2", "YEATS4", "GTF2E1", "DNAJC8", "RBM19"]}
+{"gene": "STMN1", "perturbations": ["MED29", "GAB2", "WDR46", "MED20", "MCM3AP", "TBC1D28", "POLR1C", "UQCRFS1", "MRPS5", "NOP10", "MED14"]}
+{"gene": "STT3B", "perturbations": ["NOP58", "STARD7", "MRPL10", "HSPA5", "MED6", "HUWE1", "PNO1", "TANGO6", "TOP1"]}
+{"gene": "STX12", "perturbations": ["AHCY", "CCT2", "GAB2", "TPR"]}
+{"gene": "STX3", "perturbations": ["SMN2", "NAT10", "YEATS4", "RPS15", "TAF5", "TCOF1", "AURKA"]}
+{"gene": "STXBP6", "perturbations": ["HARS2", "LSM5", "RANGAP1", "GINS3", "OGFOD1", "UBL5", "WDR26", "MRPS24"]}
+{"gene": "SURF1", "perturbations": ["RPL17", "RBMX2", "MRPL51", "TMSB10", "EXOC4"]}
+{"gene": "SUZ12", "perturbations": ["NOC2L", "BUB3", "MCMBP"]}
+{"gene": "SWI5", "perturbations": ["TTI1", "MRPS2", "PELP1", "N6AMT1", "NOP58"]}
+{"gene": "TAC3", "perturbations": ["PRIM2", "TTI1", "MRPL43", "SUGT1", "COPS2", "SAP30BP", "FARSA", "RPS3", "DDX56"]}
+{"gene": "TAF15", "perturbations": ["MRPL2", "PHB", "GEMIN4", "TAF5", "RNGTT", "TOP1"]}
+{"gene": "TAF1D", "perturbations": ["SRRM1", "NAA38", "LSM5", "TBC1D28", "ORC6", "NOL10", "RPS3", "PPIE"]}
+{"gene": "TAF7", "perturbations": ["SNRPC", "RNGTT", "SMN2", "EPRS", "ALG13", "RPL12", "POLR2I"]}
+{"gene": "TAFA2", "perturbations": ["RBMX2", "NELFB", "MRPL9", "MRPL43", "DDX23", "RPS26", "NRBP1", "CCDC84"]}
+{"gene": "TAGLN2", "perturbations": ["SP2", "NOP10", "DHDDS", "NUP88"]}
+{"gene": "TAOK3", "perturbations": ["C12orf45", "RPS11", "NOP58", "MARS", "ZNF335", "DDX56", "NOC2L", "ETF1", "TRMT6", "GRB2", "TADA2A", "NOL7", "DR1", "PNO1", "MYBBP1A"]}
+{"gene": "TAX1BP1", "perturbations": ["SNRPC", "HARS2", "WDR46", "ETF1", "TBP", "SRSF10"]}
+{"gene": "TCAF1", "perturbations": ["TRMT6", "PPIE", "PSMD4", "FCF1"]}
+{"gene": "TCEA1", "perturbations": ["RPSA", "RPS26", "HSPE1", "RFC3", "RIOK1", "RPLP1", "CTDP1", "ALG13", "MARS", "POLR2I", "ARMC7", "EIF2B5"]}
+{"gene": "TCF4", "perturbations": ["THOC6", "RPLP1", "C1QBP", "GAB2", "LTV1", "MOB4", "EPRS", "DDB1", "SMARCE1", "GINS3"]}
+{"gene": "TCP1", "perturbations": ["RPS26", "TMEM199", "MRPL43", "SNRNP25"]}
+{"gene": "TERF2IP", "perturbations": ["PDPK1", "SMN2"]}
+{"gene": "TESC", "perturbations": ["RNGTT", "EIF3A", "POLD3", "SUGT1", "METTL3"]}
+{"gene": "TFDP1", "perturbations": ["RPS6", "TSR2", "RPS18", "TMSB10", "MRPS28", "TIMELESS"]}
+{"gene": "TFRC", "perturbations": ["DOHH", "SSBP1", "CLTC", "TMEM199", "MRPL2", "KIF20A", "MRPL9", "EIF3G", "OGFOD1", "TANGO6", "TIMELESS"]}
+{"gene": "TGFBR1", "perturbations": ["HIST1H2AE", "NOP58", "NRBP1", "EXOSC6"]}
+{"gene": "THUMPD2", "perturbations": ["PWP1", "MRPL51", "LTV1", "ETF1", "INTS9", "NOL10", "DOHH", "PSMA2", "TOE1", "RRP9"]}
+{"gene": "TIMM13", "perturbations": ["CMTR1", "CEBPZ", "VPS28", "AHCY", "ATP6V1B2", "BUB3"]}
+{"gene": "TIMP1", "perturbations": ["CCT7", "AHCY", "RAD21", "NAA38", "METAP2", "TIMM9"]}
+{"gene": "TJP2", "perturbations": ["POLR2C", "ABCE1", "KCNA10", "RPL4", "POP7"]}
+{"gene": "TMA7", "perturbations": ["PRPF3", "DOHH", "THOC6", "ZNF506"]}
+{"gene": "TMEM141", "perturbations": ["GRB2", "ZNF506", "SFSWAP", "LPA", "DNAJC8", "CNOT3"]}
+{"gene": "TMEM14B", "perturbations": ["MRPL51", "RPS20", "ARMC7", "MRPL38", "TOE1", "PARN", "CSTF1"]}
+{"gene": "TMEM54", "perturbations": ["PNO1", "EXOC4", "NUP133", "KIF20A", "MRPL16", "POLR2C"]}
+{"gene": "TMEM99", "perturbations": ["ABCE1", "EBNA1BP2", "PHB", "RPL36", "RPL23", "XRN2", "RPLP1", "LAS1L", "MYBBP1A", "RPL31", "URB2", "GPR61", "PSMA2", "NIFK"]}
+{"gene": "TMSB10", "perturbations": ["NELFB", "MCM3AP", "HUWE1", "INTS5", "GTF2E1", "POP7", "AARS2", "INTS9", "RAD21", "PRPF40A", "OPA1"]}
+{"gene": "TNNT1", "perturbations": ["C12orf45", "DDB1", "MCMBP", "DHX36", "METTL3", "ILF2", "GTF2H3", "PRPF40A", "RPL36"]}
+{"gene": "TNRC6B", "perturbations": ["CEBPZ", "CMTR1", "ATF5", "GPS1"]}
+{"gene": "TOMM20", "perturbations": ["CSTF1", "CENPK", "TCOF1", "PSMA2", "MARS", "SRRM1"]}
+{"gene": "TOX4", "perturbations": ["XRN2", "RPS26", "RPL17", "POLR2C", "CENPK", "MRPL2"]}
+{"gene": "TPGS1", "perturbations": ["SUPT5H", "ATF5", "SRSF10", "SAP30BP", "SRRM1", "PRIM2", "HNRNPC"]}
+{"gene": "TPI1", "perturbations": ["DICER1", "TAF12", "ARMC7", "C1QBP", "CWC25"]}
+{"gene": "TPM4", "perturbations": ["MRPS28", "RFC3", "CAPZB", "CTDP1"]}
+{"gene": "TRAPPC6A", "perturbations": ["MED6", "COG2", "RBM19", "ARCN1", "ENO1", "SEC61B", "SNAPC1", "MED20", "LSM10", "ZNF335"]}
+{"gene": "TRIAP1", "perturbations": ["AHCY", "TMSB10", "PARN"]}
+{"gene": "TRIB2", "perturbations": ["C12orf45", "LPA", "CEBPZ", "GPR61", "MED29", "KCNA10", "EPRS", "AHCY", "ZNF335"]}
+{"gene": "TRIB3", "perturbations": ["RPL23", "DHX36", "RBM19", "CENPK", "MARS", "EIF2B5", "HNRNPU", "NFRKB"]}
+{"gene": "TRMT10C", "perturbations": ["SMARCE1", "N6AMT1", "SLC25A10"]}
+{"gene": "TRMT112", "perturbations": ["NOC2L", "BUB3", "POLR1C", "ABCE1", "NDUFB8", "MED20"]}
+{"gene": "TSC22D1", "perturbations": ["RBBP5", "CCT2", "DHX36", "POLR1C", "PSMD11", "ATF5"]}
+{"gene": "TUBA1A", "perturbations": ["VPS28", "TBC1D28", "DAP3", "SEM1"]}
+{"gene": "TUBB", "perturbations": ["SUGT1", "MRPS2", "HARS2", "WDR46", "RRP9", "TBC1D28", "COG2"]}
+{"gene": "TUBB2B", "perturbations": ["HARS2", "CMTR1", "RPP38", "BCR", "MED6", "KIF20A", "ATP6V1B2", "SLC25A10", "PRIM2"]}
+{"gene": "TUBB4B", "perturbations": ["CWC25", "AHCY", "COX17", "CCT7", "GEMIN4", "RPS15"]}
+{"gene": "TUSC3", "perturbations": ["MED20", "GSPT1", "RPS20", "KPNA6"]}
+{"gene": "TWF1", "perturbations": ["MRPS28", "DICER1", "SNRPG"]}
+{"gene": "TXN", "perturbations": ["TRMT10C", "RPF2", "THAP11", "RPS11", "NAT10"]}
+{"gene": "TXNL4A", "perturbations": ["ZNF674", "COG2", "MBTPS1", "ATP6V1B2", "TSR2"]}
+{"gene": "TXNRD2", "perturbations": ["ZNF335", "TOE1", "DICER1", "NOL7", "KIF20A", "RPL36"]}
+{"gene": "UBA2", "perturbations": ["RPL31", "HNRNPU", "POLR2I"]}
+{"gene": "UBA52", "perturbations": ["CCT2", "TOP1", "NUP133", "HUWE1", "CCT7", "NAA38", "KIF20A", "KLHL11", "NELFB", "JAZF1"]}
+{"gene": "UBAC1", "perturbations": ["LPA", "MRPL43", "TTI1", "MRPS2", "LSM10", "PMF1", "CDC5L", "BYSL"]}
+{"gene": "UBC", "perturbations": ["PSMG3", "PSMC1", "RPS18", "JAZF1", "VARS2", "IMP4", "TSR2", "RPL31", "RPSA", "SUPT5H", "PSMD4", "VPS28", "NELFB", "RPS26"]}
+{"gene": "UBE2I", "perturbations": ["RPS18", "RBBP5", "SSBP1", "RPS26", "PCBP1"]}
+{"gene": "UBE2L3", "perturbations": ["OGFOD1", "EBNA1BP2", "DDX56", "RPL27", "NIFK", "RPL31", "BDP1", "NDUFA8", "RBM19", "LSM10", "MRPL16"]}
+{"gene": "UBE2L6", "perturbations": ["RPS6", "METAP2", "NRBP1", "COX17", "FCF1"]}
+{"gene": "UBE2M", "perturbations": ["DDX10", "DDX24", "RPS6", "PNO1", "PELP1", "KRR1"]}
+{"gene": "UBXN4", "perturbations": ["MRPS14", "ENO1", "MRPS2", "MED29", "PSMC1"]}
+{"gene": "UCA1", "perturbations": ["TTI1", "THOC6", "LPA", "WDR75", "PSMG3", "POLD3", "GCOM1", "DNAJC8", "HARS2", "NIFK", "XPO1", "GPS1", "COPS6", "DDX24", "RPL4", "KIF20A"]}
+{"gene": "UCP2", "perturbations": ["POLR2C", "PRPF3", "SAMM50", "PELP1", "XRN2", "RFC3", "DDX56"]}
+{"gene": "UFM1", "perturbations": ["NELFB", "ARMC7", "METTL3", "LPA", "EIF2B1", "OGFOD1"]}
+{"gene": "UHMK1", "perturbations": ["SUPT5H", "SGPP1", "MCM3AP", "DICER1", "C12orf45", "PNO1", "TIMM9"]}
+{"gene": "UPF3B", "perturbations": ["RPS11", "RPS15", "SFSWAP", "PELP1"]}
+{"gene": "UQCC2", "perturbations": ["ETF1", "ORC6", "ACTL6A", "GTF2E1", "ATP6V1B2", "RPA3"]}
+{"gene": "UQCRB", "perturbations": ["XRN2", "TMEM199", "GPS1", "JAZF1", "RAD21"]}
+{"gene": "UQCRH", "perturbations": ["RPL17", "CPSF4", "VARS2"]}
+{"gene": "UROD", "perturbations": ["MRPL27", "RFC3", "FARSA", "TOP1", "PELP1"]}
+{"gene": "VAPB", "perturbations": ["SNRPG", "TANGO6", "KPNA6", "TEFM", "PHB", "SEM1", "RIOK1"]}
+{"gene": "VARS", "perturbations": ["JAZF1", "URB2", "N6AMT1", "ABCE1", "NDUFA8", "ZNF335", "GEMIN4", "BUB3", "WDR46", "THOC6"]}
+{"gene": "VASP", "perturbations": ["KCNA10", "METAP2", "GEMIN4", "OPA1", "MRPL9", "PARN", "BYSL", "INTS9", "KAT8"]}
+{"gene": "VAT1", "perturbations": ["DDB1", "METAP2", "RPL4", "HIST1H2AE"]}
+{"gene": "VCL", "perturbations": ["CPSF4", "KPNA6", "NOP58", "CNOT3", "CHD4", "SNAPC1"]}
+{"gene": "VIM", "perturbations": ["SNAPC1", "PSMG3", "DDX56", "COPS2", "NAA10", "INTS1", "ALG13", "DNAJC8", "KPNA6", "CNOT3", "PTBP1", "PCBP1", "INTS5"]}
+{"gene": "VMA21", "perturbations": ["CHD4", "BDP1", "SNRPG", "OGFOD1", "RPL7L1"]}
+{"gene": "VPS25", "perturbations": ["TMEM199", "HARS2", "POLRMT", "HNRNPU", "SNRPG", "UBL5", "SDE2", "RPS18", "KPNA6"]}
+{"gene": "VPS29", "perturbations": ["MYBBP1A", "PCBP1", "POLR2C", "ORC6", "UFM1", "RPL17", "SEC61B", "TMEM199", "KLHL11", "MED6", "CNOT3"]}
+{"gene": "VPS35", "perturbations": ["ZNF506", "ORC6", "AURKA", "UBL5", "POLR2I", "LSM10"]}
+{"gene": "WARS", "perturbations": ["POLD3", "EPRS", "EIF2B1", "RBMX2"]}
+{"gene": "WASF2", "perturbations": ["CEBPZ", "DOHH", "XPO1", "RPA3", "KIF20A"]}
+{"gene": "WASL", "perturbations": ["SUPT5H", "DICER1", "NOL7", "POLRMT", "C1QBP", "TMEM199", "PSMD4", "TIMM9"]}
+{"gene": "WDR18", "perturbations": ["NUDCD3", "HIST1H2AE", "PCBP1", "CENPK"]}
+{"gene": "WDR43", "perturbations": ["PMF1", "C1QBP", "KCNA10", "NOP58", "LSM5", "RBM4"]}
+{"gene": "WDR83OS", "perturbations": ["PRIM2", "RBMX2"]}
+{"gene": "YBX1", "perturbations": ["RRP9", "DDX49", "C12orf45", "FCF1", "WDR46", "DDX10", "TEFM", "PARN", "ABCE1", "NOP10"]}
+{"gene": "YDJC", "perturbations": ["GPR61", "TSR2", "COG2", "AARS2", "VARS2", "GINS3", "AHCY"]}
+{"gene": "YES1", "perturbations": ["MRPL9", "DICER1", "THOC6", "COX17", "EIF2B1", "PRPF3", "TEFM"]}
+{"gene": "ZCCHC8", "perturbations": ["EXOSC2", "TOE1", "TTI1", "CCDC84", "ARCN1", "CEBPZ"]}
+{"gene": "ZCRB1", "perturbations": ["RPL12", "RPLP1", "DOHH"]}
+{"gene": "ZEB2", "perturbations": ["CDC5L", "GINS3", "RPS3", "PSMC1", "COPS6", "MRPS14", "EIF2B1", "SNRPC", "RBM4"]}
+{"gene": "ZFP91", "perturbations": ["MBTPS1", "DICER1", "NRBP1"]}
+{"gene": "ZNF273", "perturbations": ["ALG13", "HARS2"]}
+{"gene": "ZNF280B", "perturbations": ["TMEM199", "PPP1R8", "POP7", "TOE1", "TBC1D28", "MCM3AP", "SSBP1"]}
+{"gene": "ZNF428", "perturbations": ["THOC6", "TBC1D28", "SGPP1", "KPNA6", "NFRKB"]}
+{"gene": "ZNF431", "perturbations": ["BUB3", "GPS1", "CDC5L", "EIF3A", "BCR"]}
+{"gene": "ZNF580", "perturbations": ["TIMM9", "METTL3", "ORC6", "BNIP1"]}
+{"gene": "ZNF593", "perturbations": ["STARD7", "CEBPZ", "METTL3", "ACTL6A", "C1QBP", "SSBP1"]}
+{"gene": "ZNF595", "perturbations": ["BUB3", "SUGT1", "EXOSC6", "SNRPC", "EXOSC2", "CMTR1", "OGFOD1"]}
+{"gene": "ZRANB2", "perturbations": ["UQCRFS1", "EXOSC2", "EIF3M", "COX17", "N6AMT1"]}
+{"gene": "ZWINT", "perturbations": ["GINS3", "MRPL27", "MRPL34", "EXOC4"]}

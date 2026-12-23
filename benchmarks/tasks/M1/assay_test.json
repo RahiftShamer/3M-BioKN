@@ -1,0 +1,452 @@
+[
+ {
+  "DMS_id": "A4_HUMAN_Seuma_2022",
+  "measure": "nucleation of amyloid-β (Aβ42) fibrils, measured in a yeast selection in which Aβ fused to Sup35N seeds Sup35 aggregation and lets cells grow without adenine; the score is the nucleation score relative to wild-type Aβ42 (wild type = 0, higher = faster nucleation)",
+  "high": "the variant nucleates amyloid aggregation about as fast as wild-type Aβ42 or faster (variants that slow or abolish aggregation score low)",
+  "raw_direction_meaning": "High nucleation score = more Aβ nucleation/aggregation (more growth on adenine-lacking medium); wild type = 0, non-nucleating variants strongly negative. It is an aggregation score, not a 'function' score.",
+  "directionality": 1,
+  "evidence": "Seuma 2022 Nat Commun, Fig. 1 legend/Results: Aβ-Sup35N seeds Sup35 aggregation, ade1 stop read-through, growth without adenine; enrichment scores are called 'nucleation scores' and correlate with in-vitro nucleation rate constants; 43% of substitutions reduce nucleation vs WT. Read Europe PMC full text of PMC9674652 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC9674652/. Data check: familial-AD aggravating variants E693G (Arctic) 2.54, E693Q (Dutch) 1.95, D694N (Iowa) 1.68 have high DMS_score; Pro/charged substitutions lowest.",
+  "confidence": "high",
+  "note": "ProteinGym file also holds multi-mutants; only singles matter for the exam. Cutoff -2.0 is far below WT (0), so 'high' in the binarised sense is 'not strongly non-nucleating'; the ranking direction is what matters."
+ },
+ {
+  "DMS_id": "ADRB2_HUMAN_Jones_2020",
+  "measure": "signaling activity of the β2-adrenergic receptor in HEK293T cells lacking endogenous ADRB2, read out as expression of a cAMP-responsive (CRE) transcriptional reporter after stimulation with 0.625 µM isoproterenol (a saturating agonist dose)",
+  "high": "the variant signals at least as strongly as wild-type β2AR",
+  "raw_direction_meaning": "High score = more CRE-reporter transcript per variant (relative to wild type) = stronger receptor signaling at the EC100 isoproterenol dose (625 nM); frameshift/null variants low.",
+  "directionality": 1,
+  "evidence": "Jones 2020 eLife Results 'Measurement of mutant activities': library screened at vehicle, EC50 (150 nM), EC100 (625 nM) and Emax (5 µM) isoproterenol; activity from CRE-reporter RNA-seq barcodes. The raw_DMS_phenotype_name '0.625' is the µM concentration. Read Europe PMC full text of PMC7707821 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7707821/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "BRCA2_HUMAN_Erwood_2022_HEK293T",
+  "measure": "fitness of haploidized human HEK293T cells in which BRCA2 variants were installed in the endogenous gene by prime editing; loss-of-function variants are depleted during growth",
+  "high": "the variant keeps BRCA2 function, so the cells grow about as well as with wild-type BRCA2",
+  "raw_direction_meaning": "Function score = log-fold change of each allele across two time points, centred on the silent PAM-destroying edit, divided by the mean nonsense score, then multiplied by -1 and +1: nonsense ~0, wild type ~1, so high = growth like wild type.",
+  "directionality": 1,
+  "evidence": "Erwood 2022 (bioRxiv 2021.05.11.443710 v1 PDF, opened: https://www.biorxiv.org/content/10.1101/2021.05.11.443710v1.full.pdf), Results on BRCA2 and Methods 'function scores': BRCA2 haploidized HEK293T, pooled cell-growth assay, frameshift/missense LOF alleles deplete between day 4 and 14. Published Nat Biotechnol version not opened.",
+  "confidence": "high",
+  "note": "Preprint version read; the ProteinGym id cites the 2022 Nat Biotechnol paper, whose BRCA2 section may differ in detail."
+ },
+ {
+  "DMS_id": "CAR11_HUMAN_Meitlis_2020_gof",
+  "measure": "survival of TMD8 B-cell lymphoma cells carrying CARD11 variants in the endogenous gene (saturation genome editing) under the BTK inhibitor ibrutinib, which kills the cells unless CARD11-to-NF-κB signaling is increased",
+  "high": "the variant is gain-of-function, raising CARD11 signaling enough to rescue the cells from ibrutinib",
+  "raw_direction_meaning": "High log2 score = variant enriched in ibrutinib-treated cells = gain of function (more NF-κB signaling); wild-type-like and loss-of-function variants score low.",
+  "directionality": 1,
+  "evidence": "Meitlis 2020 AJHG Results: TMD8 growth depends on BCR-CARD11-NF-κB; ibrutinib kills TMD8, 'gain-of-function CARD11 variants can rescue TMD8 survival'; variants classified in the ibrutinib assay using the lowest-scoring known GoF variant. Europe PMC full text of PMC7820631 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7820631/. Data check: known GoF C49Y 2.01, C49E 3.99, F115I 2.67, T117P 4.07, F130C 2.74 sit in the top 1% of DMS_score.",
+  "confidence": "high",
+  "note": "Only about 13% of variants exceed the cutoff (0.14), so the positive class is mostly gain-of-function variants."
+ },
+ {
+  "DMS_id": "CAR11_HUMAN_Meitlis_2020_lof",
+  "measure": "growth of TMD8 B-cell lymphoma cells carrying CARD11 variants in the endogenous gene (saturation genome editing); the cells depend on CARD11 signaling to NF-κB",
+  "high": "the variant keeps CARD11 function, so the cells grow like wild type (loss-of-function variants are depleted)",
+  "raw_direction_meaning": "High log2 score = variant retained/enriched in the untreated growth assay = CARD11 function retained; nonsense and loss-of-function variants low.",
+  "directionality": 1,
+  "evidence": "Meitlis 2020 AJHG Results/Methods: 'growth assay' classes defined against distributions of nonsense and synonymous variants; TMD8 growth depends on CARD11. Same source as the gof entry: https://pmc.ncbi.nlm.nih.gov/articles/PMC7820631/. Data check: Pro lowest; the GoF variants above score >0 here.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "CBS_HUMAN_Sun_2020",
+  "measure": "ability of human cystathionine β-synthase to rescue the growth of yeast lacking its own CYS4 (complementation), in medium with a defined vitamin B6 level",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High fitness score = growth like wild-type CBS (0 = stop codon level, 1 = synonymous level).",
+  "directionality": 1,
+  "evidence": "Sun 2020 Genome Med Methods: cys4Δ yeast complementation, pooled screens at 0, 1 and 400 ng/ml vitamin B6; fitness s = ln(Φ_MUT/Φ_STOP)/ln(Φ_SYN/Φ_STOP). Europe PMC full text of PMC6993387 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC6993387/.",
+  "confidence": "high",
+  "note": "The paper has maps at three B6 levels (plus a B6-remediability delta); which one ProteinGym used was not resolved. Direction is unaffected."
+ },
+ {
+  "DMS_id": "CCR5_HUMAN_Gill_2023",
+  "measure": "cell-surface expression of CCR5 variants in Expi293F cells, measured by flow cytometry (anti-myc staining) of a single-site saturation library; the score is the log2 enrichment of each variant among cells sorted for surface expression",
+  "high": "the variant reaches the cell surface at least as well as wild-type CCR5",
+  "raw_direction_meaning": "High log2 enrichment ratio in the surface-expression sort = better surface expression; depleted (negative) = poorly expressed.",
+  "directionality": 1,
+  "evidence": "Gill 2023 JBC (PMC10551899, https://pmc.ncbi.nlm.nih.gov/articles/PMC10551899/ read as cached Europe PMC text) and the GEO file GSE125426_X4R5_BiFC_enrichment_ratios.xlsx (header: 'The SSM libraries were evolved for surface expression (based on detection of the myc epitope)'). Numerical match: ProteinGym DMS_score vs mean of the two 'Surface expression' replicate columns r = 0.99, vs the 'BiFC sort' columns r = 0.145 (script ccr5_cmp.py).",
+  "confidence": "high",
+  "note": "The metadata says 'binding affinity, surface expression' but the score is the surface-expression column, not the BiFC (self-association) column."
+ },
+ {
+  "DMS_id": "CD19_HUMAN_Klesmith_2019_FMC_singles",
+  "measure": "binding of the yeast-displayed CD19 extracellular domain to the anti-CD19 antibody FMC63 (the antibody behind CD19 CAR T cells), measured by flow-cytometric sorting",
+  "high": "the variant binds FMC63 at least as well as wild-type CD19",
+  "raw_direction_meaning": "High fitness = variant enriched in the antibody-binding sort relative to wild type (cutoff 0 = wild-type level); most variants score below 0.",
+  "directionality": 1,
+  "evidence": "Klesmith 2019 Mol Pharm: only the PubMed/Europe PMC abstract was opened (yeast display DMS of CD19 ECD with flow-cytometric selections for protease resistance and anti-CD19 antibody binding); full text is paywalled and not in PMC. 'FMC' in the id read as FMC63. Mean-by-substituted-amino-acid check shows Gly/Trp/Cys lowest, no sign of inversion.",
+  "confidence": "medium",
+  "note": "Full text not read: the antibody identity (FMC63) and 'fitness' = log enrichment relative to WT are inferred from the id and the abstract. Direction (high = better binding) is very likely right."
+ },
+ {
+  "DMS_id": "CP2C9_HUMAN_Amorosi_2021_abundance",
+  "measure": "steady-state abundance of CYP2C9 in HEK293T cells, measured by VAMP-seq (a fluorescent-protein fusion read by flow cytometry, cells sorted into fluorescence bins)",
+  "high": "the variant is about as abundant as wild-type CYP2C9",
+  "raw_direction_meaning": "High abundance score = high protein level (wild-type/synonymous median set to 1, nonsense to 0).",
+  "directionality": 1,
+  "evidence": "Amorosi 2021 AJHG Methods: 'FACS-based deep mutational scan of abundance library (VAMP-seq)' in HEK293T landing-pad cells; scores normalised to synonymous (1) and nonsense (0). Opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC8456167/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "CP2C9_HUMAN_Amorosi_2021_activity",
+  "measure": "enzymatic activity of CYP2C9 expressed in yeast, read out by labeling cells with a CYP2C9-specific activity-based probe (TAHA-ABP, detected by click chemistry) and sorting by fluorescence (click-seq)",
+  "high": "the variant keeps wild-type-like CYP2C9 enzymatic activity",
+  "raw_direction_meaning": "High activity score = more probe labeling = more active CYP2C9 (synonymous median = 1, nonsense = 0).",
+  "directionality": 1,
+  "evidence": "Amorosi 2021 AJHG Methods: 'FACS-based deep mutational scan of activity library (click-seq)', probe 'tienilic acid hexynyl amide activity-based probe (TAHA-ABP)', gates from most to least fluorescent. https://pmc.ncbi.nlm.nih.gov/articles/PMC8456167/ (opened).",
+  "confidence": "high",
+  "note": "Distinct from the abundance entry: same protein, but activity is measured in yeast, abundance in human cells."
+ },
+ {
+  "DMS_id": "DLG4_HUMAN_Faure_2021",
+  "measure": "yeast growth in a protein-fragment complementation (DHFR) selection on the third PDZ domain of PSD95 (DLG4)",
+  "high": "the variant behaves like wild type in this selection",
+  "raw_direction_meaning": "High fitness = growth like wild-type PDZ3 in the selection (low = reduced PCA signal); WT-like at 0 relative scale, cutoff -0.56.",
+  "directionality": 1,
+  "evidence": "Faure 2022 Nature: only the abstract and figure legends were visible (nature.com page is paywalled; https://www.nature.com/articles/s41586-022-04586-4 opened via cookie handshake): ddPCA = abundancePCA and bindingPCA, fitness from DHFR-PCA growth; data GSE184042. Mean-by-amino-acid check (Pro, Arg, Trp lowest) shows no inversion.",
+  "confidence": "medium",
+  "note": "Could not determine whether ProteinGym's 'fitness' is the bindingPCA (CRIPT-ligand binding) or abundancePCA column. The binding-pocket residue H372 is WT-like on average (position mean +0.01), which hints at abundancePCA, but this is weak evidence, so the readout is kept generic (as in the dev-set GRB2 entry). Direction is clear."
+ },
+ {
+  "DMS_id": "GDIA_HUMAN_Silverstein_2021",
+  "measure": "ability of human GDI1 to rescue the growth of yeast carrying a temperature-sensitive allele of its ortholog GDI1 at the restrictive temperature (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "Fitness score rescaled so that a fully functional protein = 1 and complete loss of function = 0; high = complements yeast like wild type.",
+  "directionality": 1,
+  "evidence": "Silverstein 2021 bioRxiv, Results 'Multiplexed yeast complementation...' and 'A variant effect map for GDI1': HsGDI1 complements ScGdi1(Ts) at restrictive temperature (38 °C); fitness score 1 = fully functional, 0 = complete loss. Opened PDF https://www.biorxiv.org/content/10.1101/2021.10.06.463360v2.full.pdf.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "HEM3_HUMAN_Loggerenberg_2023",
+  "measure": "ability of human hydroxymethylbilane synthase (HMBS) to rescue the growth of yeast carrying a temperature-sensitive allele of its ortholog HEM3 at the restrictive temperature (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High score = growth like wild-type HMBS in the multiplexed complementation (null = 0, wild type = 1).",
+  "directionality": 1,
+  "evidence": "van Loggerenberg 2023 AJHG (published version PMC10577081 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC10577081/): strain MATα ts-hem3::KanR; host library transformed into the hem3-ts mutant and selected en masse; 'multiplexed yeast-based assay of human HMBS'.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "HMDH_HUMAN_Jiang_2019",
+  "measure": "growth of yeast lacking both of its own HMG-CoA reductase genes (hmg1Δ hmg2Δ) and rescued by human HMGCR, in the presence of a statin that inhibits the enzyme",
+  "high": "the variant keeps HMG-CoA reductase activity and supports yeast growth under statin treatment about as well as wild-type HMGCR",
+  "raw_direction_meaning": "Fitness score rescaled so that stop codons = 0 and synonymous = 1: high = yeast growth like wild-type HMGCR under statin; catalytically dead variants low. Statin-resistant variants would score above 1.",
+  "directionality": 1,
+  "evidence": "Jiang 2019 MSc thesis, University of Toronto (PDF downloaded and read: https://utoronto.scholaris.ca/bitstreams/40acd58b-5d63-4974-b21e-7da53486955e/download via https://hdl.handle.net/1807/98076): hmg1Δhmg2Δ yeast complemented by human HMGCR; maps for no statin, atorvastatin and rosuvastatin; fitness = log(Φ_MUT/Φ_STOP)/log(Φ_SYN/Φ_STOP). Data check: Pro, Trp, Lys substitutions lowest.",
+  "confidence": "medium",
+  "note": "Which map ProteinGym used (atorvastatin or rosuvastatin) was not resolved, so the statin is left generic. ProteinGym calls it 'Resistance to statin inhibition' but the score is growth fitness under statin, not a drug-resistance readout of gain-of-resistance. Direction is clear."
+ },
+ {
+  "DMS_id": "HXK4_HUMAN_Gersing_2022_activity",
+  "measure": "ability of human glucokinase (GCK) to rescue growth on glucose of yeast lacking all three of its own hexokinase genes (hxk1Δ hxk2Δ glk1Δ); activity score of nonsense variants = 0, synonymous = 1",
+  "high": "the variant keeps at least wild-type-like glucokinase activity",
+  "raw_direction_meaning": "High activity score = more GCK activity (hyperactive variants score above 1); loss-of-activity variants low.",
+  "directionality": 1,
+  "evidence": "Gersing 2023 Genome Biol (published version PMC10131484 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC10131484/): multiplexed yeast complementation, hxk1Δ hxk2Δ glk1Δ strain cannot grow on glucose and is rescued by human GCK; activity scores rescaled so synonymous = 1 and nonsense = 0.",
+  "confidence": "high",
+  "note": "Metadata column 'molecule_name' says 'glucokinase regulatory protein' but HXK4 = glucokinase (GCK) itself."
+ },
+ {
+  "DMS_id": "HXK4_HUMAN_Gersing_2023_abundance",
+  "measure": "cellular abundance of human glucokinase (GCK) in yeast, read out by growth in a DHFR protein-fragment complementation assay in which GCK is fused to half of a methotrexate-resistant DHFR",
+  "high": "the variant is about as abundant as wild-type glucokinase",
+  "raw_direction_meaning": "High score = more growth in methotrexate = higher GCK-fusion abundance; null = 0, wild type = 1.",
+  "directionality": 1,
+  "evidence": "Gersing 2024 Genome Biol (published version PMC11021015 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC11021015/), Results 'Measuring glucokinase variant abundance using the DHFR-PCA'.",
+  "confidence": "high",
+  "note": "Distinct from the activity entry (same protein; abundance assay in yeast PCA vs activity complementation)."
+ },
+ {
+  "DMS_id": "KCNH2_HUMAN_Kozek_2020",
+  "measure": "cell-surface trafficking of the KV11.1 (hERG) potassium channel in HEK293T cells, measured by flow cytometry of an extracellular HA tag (pilot scan of residues 545-555 in the S5 helix)",
+  "high": "the variant traffics to the cell surface about as well as wild-type KV11.1 (trafficking-deficient variants score low)",
+  "raw_direction_meaning": "High trafficking score = more channel at the cell surface (nonsense variants average 5, synonymous/wild type 101 on a 0-100+ scale).",
+  "directionality": 1,
+  "evidence": "Kozek 2020 Heart Rhythm Results: HA tag in the first extracellular loop, cells sorted into four pools; 'Nonsense variants had an average score of 5 (0 was the lowest possible score) and synonymous variants had an average score of 101'. Europe PMC full text of PMC7704534 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7704534/. ProteinGym missense mean 54.8 matches the paper's mean of 55.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "MSH2_HUMAN_Jia_2020",
+  "measure": "mismatch-repair function of MSH2 in MSH2-knockout human HAP1 cells, read out by survival under 6-thioguanine (6-TG), which kills only mismatch-repair-proficient cells; the benchmark flips the paper's loss-of-function score so that higher means more MSH2 function",
+  "high": "the variant keeps MSH2 mismatch-repair function, so the cells stay sensitive to 6-thioguanine (loss-of-function variants survive the drug and score low)",
+  "raw_direction_meaning": "Raw LoF score = log2 ratio of variant frequency after 6-TG over mock treatment; positive = deleterious (survives 6-TG), negative = functionally neutral. ProteinGym multiplies by -1, so high DMS_score = low LoF score = MMR function retained.",
+  "directionality": -1,
+  "evidence": "Jia 2020 AJHG Methods: 'Cells expressing loss-of-function MSH2 variants were enriched by adding 6-thioguanine'; LoF score = log2 ratio 6-TG/mock; Results: 'LoF score is positive for deleterious variants and negative for functionally neutral ones'; '6-TG is selectively toxic to MMR-proficient cells'. Europe PMC full text of PMC7820803 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7820803/. Data check: Pro/Asp/Glu substitutions have the lowest DMS_score after the flip.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "MTHR_HUMAN_Weile_2021",
+  "measure": "ability of human MTHFR to rescue the growth of yeast lacking its ortholog MET13 (and unable to make folate) in medium without methionine, at a defined folinate level (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High score = growth like wild-type MTHFR in the selective (methionine-free) condition relative to the non-selective one; low = loss of function.",
+  "directionality": 1,
+  "evidence": "Weile 2021 AJHG Methods overview: met13Δ fol3Δ yeast rescued by human MTHFR, growth with vs without methionine at 12.5/25/100/200 µg/mL folinate, with and without p.Ala222Val background. Europe PMC full text of PMC8322931 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC8322931/.",
+  "confidence": "high",
+  "note": "The paper has eight maps (4 folinate levels x 2 backgrounds); which one ProteinGym used was not resolved. Direction is unaffected."
+ },
+ {
+  "DMS_id": "NPC1_HUMAN_Erwood_2022_HEK293T",
+  "measure": "NPC1 function in haploidized HEK293T cells carrying NPC1 variants installed by prime editing, read out by flow-cytometric sorting on LysoTracker staining (loss of NPC1 function shifts the signal higher)",
+  "high": "the variant keeps NPC1 function (LysoTracker signal as low as with wild-type NPC1)",
+  "raw_direction_meaning": "Function score = log-fold change low->high LysoTracker gate, wild-type subtracted, divided by mean nonsense score, then multiplied by -1 and +1: nonsense ~0, wild type ~1; high = functional NPC1.",
+  "directionality": 1,
+  "evidence": "Erwood 2022 (bioRxiv 2021.05.11.443710 v1 PDF, opened: https://www.biorxiv.org/content/10.1101/2021.05.11.443710v1.full.pdf): 'each mutant had a fluorescent distribution shifted right of the haploidized wild type'; 'non-functional variants would be disproportionately represented in the high fluorescence gate'; scores 'multiplied by -1, then increased by 1 such that the average nonsense score was approximately 0, and the average function score approximately 1'.",
+  "confidence": "high",
+  "note": "Preprint version read."
+ },
+ {
+  "DMS_id": "NPC1_HUMAN_Erwood_2022_RPE1",
+  "measure": "NPC1 function in RPE1 cells carrying NPC1 variants installed by prime editing, read out by flow-cytometric sorting on LysoTracker staining (loss of NPC1 function shifts the signal higher)",
+  "high": "the variant keeps NPC1 function (LysoTracker signal as low as with wild-type NPC1)",
+  "raw_direction_meaning": "Same scale as the HEK293T entry: function score nonsense ~0, wild type ~1; high = functional NPC1.",
+  "directionality": 1,
+  "evidence": "Erwood 2022: only the HEK293T experiments are described in the preprint I opened (https://www.biorxiv.org/content/10.1101/2021.05.11.443710v1.full.pdf; it does not mention RPE1). The RPE1 dataset has identical ProteinGym metadata (Fluorescence measurement / Flow Cytometry Assay, 'Function Score'), so the same assay in a second cell line is assumed.",
+  "confidence": "medium",
+  "note": "RPE1 section of the published Nat Biotechnol paper not read; the assay is inferred to be identical to the HEK293T LysoTracker sort. Only 63 variants. Direction is the same as for HEK293T."
+ },
+ {
+  "DMS_id": "OPSD_HUMAN_Wan_2019",
+  "measure": "cell-surface expression of rhodopsin variants in HEK293 cells, measured by pooled flow cytometry with an antibody against an extracellular rhodopsin epitope on non-permeabilized cells",
+  "high": "the variant reaches the cell surface about as well as wild-type rhodopsin",
+  "raw_direction_meaning": "High score = high surface expression (low = retained inside the cell, as for P23H).",
+  "directionality": 1,
+  "evidence": "Wan 2019 Hum Mutat Abstract/Methods: 'characterized the surface expression of every RHO library variant'; assay validated on non-permeabilized cells with wild type vs P23H. Europe PMC full text of PMC7027811 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7027811/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "OTC_HUMAN_Lo_2023",
+  "measure": "ability of human ornithine transcarbamylase (OTC) to rescue the growth of yeast lacking its ortholog Arg3 in medium without arginine (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High relative-growth score = growth like wild-type OTC; low = loss of enzyme activity.",
+  "directionality": 1,
+  "evidence": "Lo 2023 AJHG Introduction: 'a complementation assay in which growth of yeast cells in the absence of arginine serves as a proxy for the function of human OTC', relative growth scores for 1,570 variants. Opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC10183466/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "PAI1_HUMAN_Huttinger_2021",
+  "measure": "inhibition of the protease uPA by PAI-1 displayed on M13 phage: phage whose PAI-1 forms a stable complex with uPA are pulled down by immunoprecipitation, and the score is the log2 fold enrichment after selection",
+  "high": "the variant keeps PAI-1's ability to inhibit uPA (is enriched in the uPA-selected phage pool)",
+  "raw_direction_meaning": "High log2 fold change = enriched after uPA selection = retained inhibitory function (gain-of-function variants are also enriched); depleted (<=0) = loss of inhibitory function.",
+  "directionality": 1,
+  "evidence": "Huttinger 2021 Sci Rep Abstract/Results: DMS of PAI-1 inhibition of uPA with M13 phage display; 'variants enriched or depleted... depleted variants (log2-fold enrichment score <= 0, n = 1137) are broadly classified here as loss-of-function'. Europe PMC full text of PMC8458277 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC8458277/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "PPM1D_HUMAN_Miller_2022",
+  "measure": "activity of the phosphatase PPM1D in K562 cells with wild-type p53 and a p21-GFP reporter: after DNA damage by daunorubicin, active PPM1D suppresses p21-GFP induction, and variants are scored by their enrichment in GFP-low versus GFP-high sorted cells",
+  "high": "the variant keeps PPM1D activity, so the cells stay GFP-low after daunorubicin (inactive variants end up GFP-high and score low)",
+  "raw_direction_meaning": "High score = log-fold enrichment in the GFP-low (PPM1D activity retained) fraction relative to GFP-high (activity impaired).",
+  "directionality": 1,
+  "evidence": "Miller 2022 Nat Commun Results: 'daunorubicin was added and 24 h later the cells were sorted into GFP-hi and GFP-low fractions... log-fold change of representation in the GFP-low (retained PPM1D activity) and GFP-high (impaired PPM1D activity) populations'. Europe PMC full text of PMC9246869 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC9246869/. Data check: Pro and Trp lowest.",
+  "confidence": "high",
+  "note": "ProteinGym labels this 'Fitness with GFP reporter', but it is a reporter-sort activity score, not growth."
+ },
+ {
+  "DMS_id": "PRKN_HUMAN_Clausen_2023",
+  "measure": "steady-state abundance of Parkin in HEK293T cells, measured by VAMP-seq (GFP-tagged Parkin with an mCherry control, cells sorted by GFP:mCherry ratio)",
+  "high": "the variant is about as abundant as wild-type Parkin (or more)",
+  "raw_direction_meaning": "High abundance score = high Parkin protein level (1 = wild-type-like, 0 = strongly reduced).",
+  "directionality": 1,
+  "evidence": "Clausen 2024 Nat Commun (published version PMC10879094 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC10879094/): 'we calculated an abundance score with 1 indicating WT-like abundance and 0 representing strongly reduced abundance'.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "PTEN_HUMAN_Matreyek_2021",
+  "measure": "steady-state abundance of PTEN in HEK293T cells, measured by VAMP-seq (EGFP-tagged PTEN with an mCherry control, cells sorted by EGFP:mCherry ratio)",
+  "high": "the variant is about as abundant as wild-type PTEN",
+  "raw_direction_meaning": "High score = high PTEN protein abundance (about 1 = wild-type-like, about 0 = total loss of abundance).",
+  "directionality": 1,
+  "evidence": "Matreyek 2021 Genome Med and Matreyek 2018 Nat Genet: VAMP-seq measures 'steady-state abundance'; EGFP:mCherry ratio, abundance score from ~0 (total loss) to ~1 (WT-like). Europe PMC full texts of PMC8518224 and PMC5980760 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC8518224/.",
+  "confidence": "high",
+  "note": "ProteinGym 'score_total' is the combined abundance dataset of this paper, not the 2018 one."
+ },
+ {
+  "DMS_id": "PTEN_HUMAN_Mighell_2018",
+  "measure": "lipid phosphatase activity of PTEN in a humanized yeast model: membrane-targeted human PI3K p110α makes PIP3 and is toxic to yeast, and active PTEN (which converts PIP3 back to PIP2) rescues growth",
+  "high": "the variant keeps PTEN lipid phosphatase activity, so yeast growth is rescued about as well as with wild-type PTEN",
+  "raw_direction_meaning": "High fitness score = faster yeast growth under p110α-CAAX = more PTEN lipid phosphatase activity (variants above wild type exist).",
+  "directionality": 1,
+  "evidence": "Mighell 2018 AJHG Results: 'cells proliferate at a rate that is proportional to the ability of the PTEN variant to convert PIP3 to PIP2... Co-expression of wild-type PTEN, but not catalytically dead, rescues growth'. Opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC5986715/.",
+  "confidence": "high",
+  "note": "Distinct from the Matreyek entry: activity in yeast vs abundance in human cells."
+ },
+ {
+  "DMS_id": "Q53Z42_HUMAN_McShan_2019_binding-TAPBPR",
+  "measure": "association of HLA-A*02:01 α1/α2 groove-domain variants with the chaperone TAPBPR inside Expi293F cells, measured by bimolecular fluorescence complementation (BiFC) and flow-cytometric sorting; the score is the log2 enrichment of each variant in the BiFC sort",
+  "high": "the variant associates with TAPBPR at least as strongly as wild-type HLA-A*02:01 (variants that lose TAPBPR recognition score low)",
+  "raw_direction_meaning": "High log2 enrichment ratio in the BiFC sort = more MHC-I/TAPBPR BiFC signal = stronger intracellular association.",
+  "directionality": 1,
+  "evidence": "McShan 2019 PNAS Results: 'FACS for MHC-I/TAPBPR BiFC in TAPBPR-TM-VC-expressing cells... determined based on their enrichment or depletion'; data GSE128957. Europe PMC full text of PMC6926029 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC6926029/. Numerical match: ProteinGym DMS_score vs the GEO 'BiFC with TAPBPR' columns (mean of two replicates, residue offset +24) r = 0.99999 over 3,328 variants (GSE128957_enrichment_ratios_HLA-A2_TAPBPR-1.xlsx).",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "Q53Z42_HUMAN_McShan_2019_expression",
+  "measure": "cell-surface expression of HLA-A*02:01 α1/α2 groove-domain variants in Expi293F cells, measured by flow-cytometric sorting for the extracellular myc tag; the score is the log2 enrichment of each variant among surface-expressing cells",
+  "high": "the variant reaches the cell surface at least as well as wild-type HLA-A*02:01",
+  "raw_direction_meaning": "High log2 enrichment ratio = better MHC-I surface expression; depleted = poor folding/trafficking.",
+  "directionality": 1,
+  "evidence": "McShan 2019 PNAS Results: 'FACS for MHC-I surface expression in wild-type cells'; GEO sheet header 'The SSM libraries were evolved for surface expression (based on detection of the myc epitope...)'. Numerical match: ProteinGym DMS_score vs the GEO 'Surface expression' columns (mean of two replicates, offset +24) r = 0.99999 over 3,328 variants. https://pmc.ncbi.nlm.nih.gov/articles/PMC6926029/ (cached text).",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "RAF1_HUMAN_Zinkus-Boltz_2019",
+  "measure": "binding of the RAF1 Ras-binding domain to KRAS, read out as replication of M13 phage in a phage-assisted continuous selection in E. coli (binding drives a split-RNA-polymerase biosensor that controls an essential phage gene); the score is derived from variant enrichment",
+  "high": "the variant keeps RAF1-KRAS binding at least as well as wild-type RAF1 (is enriched during the selection)",
+  "raw_direction_meaning": "High functional score = variant enriched during continuous selection = stronger KRAS binding (functional scores correlate with measured K_D values).",
+  "directionality": 1,
+  "evidence": "Zinkus-Boltz 2019 ACS Chem Biol: only the Europe PMC abstract was read ('functional scores obtained from enrichment data through continuous selection for individual variants correlated with K_D values'; PACS built on split-RNAP biosensors, validated on KRAS/RAF). Full text (ACS, ChemRxiv 403) could not be opened. Data check: Pro, Glu, Arg lowest.",
+  "confidence": "medium",
+  "note": "Full text not read: KRAS isoform/mutant and exact score normalisation unverified. Direction (high = binds KRAS better) follows from the abstract and the amino-acid trend."
+ },
+ {
+  "DMS_id": "RASH_HUMAN_Bandaru_2017",
+  "measure": "binding of GTP-loaded H-Ras to the Raf Ras-binding domain in a bacterial two-hybrid antibiotic-selection assay, with Ras expressed without its regulators (no GAP, no GEF: the 'unregulated-Ras' experiment)",
+  "high": "the variant binds Raf-RBD at least as well as wild-type H-Ras in the unregulated condition (activating variants score above wild type)",
+  "raw_direction_meaning": "High relative enrichment ΔE = higher growth under chloramphenicol = more Ras·GTP:Raf-RBD binding (more active Ras); 'unregulated' names the no-GAP/no-GEF condition, not a score direction.",
+  "directionality": 1,
+  "evidence": "Bandaru 2017 eLife Results and Fig. 1: bacterial two-hybrid couples Ras·GTP:Raf-RBD binding to an antibiotic resistance factor; 'enrichment of individual Ras variants is approximately proportional to the change in Ras·GTP:Raf-RBD binding free energy'; unregulated-Ras = variants of wild-type Ras expressed without the GAP and the GEF, where gain-of-function hotspot mutations appear. Europe PMC full text of PMC5538825 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC5538825/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "S22A1_HUMAN_Yee_2023_abundance",
+  "measure": "cell-surface/total expression of the organic cation transporter OCT1 in HEK293T landing-pad cells, measured with a split-fluorescent-protein (mNeonGreen) tag and flow-cytometric sorting into four fluorescence bins",
+  "high": "the variant is expressed about as well as wild-type OCT1",
+  "raw_direction_meaning": "High GFP score = brighter fluorescence = higher OCT1 expression; the paper counts a GFP score <= -0.72 as functionally impaired.",
+  "directionality": 1,
+  "evidence": "Yee 2024 Mol Cell (published version PMC11382353 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC11382353/): 'a variation on VAMP-seq... only cells with OCT1 expression will have complementation and yield fluorescence'; Methods: 'functionally impaired... cytotoxicity score >= 0.68 or a GFP score <= -0.72'. Data check: Asp/Pro/Glu lowest.",
+  "confidence": "high",
+  "note": "ProteinGym cites the 2023 bioRxiv version; the published text was read. The Mol Cell Methods sentence 'GFP scores >= 0.68 (corresponding to loss of function)' elsewhere looks like a typo; the explicit '<= -0.72 impaired' statement and the Pro/Asp trend agree with high = expressed."
+ },
+ {
+  "DMS_id": "S22A1_HUMAN_Yee_2023_activity",
+  "measure": "uptake of a cytotoxic OCT1 substrate (the cisplatin analog SM73) by OCT1-expressing HEK293T landing-pad cells, scored by variant frequency over time under SM73 treatment; the benchmark flips the paper's cytotoxicity score so that higher means more transport activity",
+  "high": "the variant keeps wild-type-like or higher OCT1 transport of SM73, so the cells are killed by the substrate (variants with reduced transport survive and score low)",
+  "raw_direction_meaning": "Raw SM73 score: variants with decreased effective transport increase in frequency (survive), so high raw = impaired transport (cytotoxicity score >= 0.68 = impaired). ProteinGym multiplies by -1, so high DMS_score = transport retained.",
+  "directionality": -1,
+  "evidence": "Yee 2024 Mol Cell Results: 'In this negative selection setup, variants with decreased effective transport will increase in frequency in a pooled screen compared with variants with WT-like or increased activity'; Methods: impaired = 'cytotoxicity score of >= 0.68'. https://pmc.ncbi.nlm.nih.gov/articles/PMC11382353/ (cached text). Data check: after the flip Pro/Arg/Asp are lowest.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "SCN5A_HUMAN_Glazer_2019",
+  "measure": "survival of HEK293T cells carrying SCN5A (Nav1.5) variants in the S4 voltage sensor of domain IV after a triple-drug challenge (veratridine + brevetoxin + ouabain) that kills cells expressing functional sodium channels; the benchmark multiplies the paper's DMS score by -1",
+  "high": "the variant reduces or abolishes Nav1.5 channel function, so the cells survive the drug challenge; wild-type-like and gain-of-function variants score low",
+  "raw_direction_meaning": "In the paper, DMS score = log10(prevalence before / after drug) rescaled so nonsense = 0 and synonymous = 100: HIGH paper score = depleted by the drugs = functional channel (gain of function > 100). ProteinGym multiplies by -1, so HIGH DMS_score = LOW paper score = loss of function.",
+  "directionality": -1,
+  "evidence": "Glazer 2019 Circ Genom Precis Med, Fig. 3 legend and Table 1 (opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC7031040/): 'Deep Mutational Scan scores... scaled so that the mean nonsense variant had a score of 0 and the mean synonymous variant had a score of 100'; V1624E (no detectable current) = 32.4, partial-LoF Brugada variants R1629Q/R1632C/R1632H = 69.1/61.9/66.6, gain-of-function R1623Q/R1626P/V1624S = 129.5/143.9/154.1. Numerical check against the ProteinGym file: all 9 Table 1 variants have DMS_score exactly = -(paper score) (e.g. V1624E -32.4, V1624S -154.1), so in the benchmark V1624E (loss) ranks among the highest and V1624S (gain) among the lowest.",
+  "confidence": "high",
+  "note": "SEMANTIC INVERSION TO WATCH: unlike every other entry in this set, here a high DMS_score means LOSS of function (ProteinGym's -1 flip appears to be applied the wrong way round relative to the 'higher = fitter' convention; the metadata phrase 'select against function' describes the selection, not the score). Do not describe it as 'function retained'. Only 12 positions (1621-1632), 224 variants."
+ },
+ {
+  "DMS_id": "SERC_HUMAN_Xie_2023",
+  "measure": "ability of human phosphoserine aminotransferase PSAT1 to rescue the growth of yeast lacking its ortholog SER1 on minimal medium without serine (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High relative-growth score = growth like wild-type PSAT1 (null = 0, wild type = 1).",
+  "directionality": 1,
+  "evidence": "Xie 2023 bioRxiv Results: 'growth on minimal medium lacking serine provides a quantitative readout of PSAT1 activity... scale of activity between the level associated with no activity (complete gene deletion) and that conferred by the wild type human protein'; growth normalised with null = 0 and wild type = 1 (ser1Δ0 background). Opened PDF https://www.biorxiv.org/content/10.1101/2023.01.11.523651v1.full.pdf.",
+  "confidence": "high",
+  "note": "Haploid single-variant growth data, not a pooled selection."
+ },
+ {
+  "DMS_id": "SHOC2_HUMAN_Kwon_2022",
+  "measure": "survival of KRAS-mutant cancer cells that depend on SHOC2, expressing SHOC2 variants and treated with the MEK inhibitor trametinib (10 nM, 16 days) compared with vehicle; the score is the scaled log2 fold change (wild type centred at 0, nonsense variants at -1)",
+  "high": "the variant keeps (or increases) SHOC2 function, so the cells are not depleted under trametinib",
+  "raw_direction_meaning": "High scaled log2 fold change (trametinib vs DMSO) = enriched = functional SHOC2 (gain of function > 0.6); depleted = loss of function.",
+  "directionality": 1,
+  "evidence": "Kwon 2022 Nature, Results 'Systematic structure-function analysis of SHOC2' and Methods 'DMS analysis': ~12,000 variants assayed 'in KRAS-mutant cancer cells under SHOC2-dependent conditions'; LFC between day 16 10 nM trametinib and vehicle, 'centered to the mean of... wildtype SHOC2 (silent mutations) and normalized against the mean of SHOC2 non-sense variants'; GOF > 0.6, LOF < -0.6. PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC9694338/ (opened).",
+  "confidence": "high",
+  "note": "Which KRAS-mutant line (MIA PaCa-2 / PA-TU-8902) was used for the screen, and that the endogenous SHOC2 was knocked out (inferred from 'functionally rescue viability'), were not confirmed in the text; generic wording used."
+ },
+ {
+  "DMS_id": "SRC_HUMAN_Ahler_2019",
+  "measure": "a yeast growth screen of the Src kinase catalytic domain, in which active Src is toxic (it slows yeast growth); the benchmark orients the score so that higher means more Src kinase activity",
+  "high": "the variant keeps Src kinase activity (wild-type-like or hyperactive); kinase-dead and low-activity variants score low",
+  "raw_direction_meaning": "Activity score is the inverse of the Enrich2 output: high = depleted during yeast outgrowth = more Src activity (more phosphotyrosine, slower growth).",
+  "directionality": 1,
+  "evidence": "Ahler 2019 Mol Cell Results and Methods: growth-based DMS; 'growth rates correlating to overall levels of cellular phospho-tyrosine'; 'individually-determined growth rates were negatively correlated with large-scale variant activity scores'; '\"Activity Scores\" are the inverse of the Enrich2 output score function'. PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC6474823/ (opened). Data check: Pro/Glu/Asp lowest.",
+  "confidence": "high",
+  "note": "The score tracks toxicity to yeast, i.e. kinase activity, not yeast fitness."
+ },
+ {
+  "DMS_id": "SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM",
+  "measure": "yeast expressing the Src kinase catalytic domain grown in 25 µM of the inhibitor dasatinib; active Src is toxic to yeast, so the score is higher the more Src activity remains despite dasatinib",
+  "high": "the variant is dasatinib-resistant, i.e. keeps Src kinase activity in the presence of dasatinib",
+  "raw_direction_meaning": "Activity score (inverse of the Enrich2 slope, as in Ahler 2019) in the presence of dasatinib: high = depleted = Src still active under the drug = drug-resistant; dasatinib-resistant = activity score > 2 SD above the synonymous mean.",
+  "directionality": 1,
+  "evidence": "Chakraborty 2023 Cell Chem Biol (published version PMC10902203 read as cached Europe PMC text; https://pmc.ncbi.nlm.nih.gov/articles/PMC10902203/): outgrowth after Src induction in 25 or 100 µM dasatinib; 'We defined a Src mutant as being drug resistant if it showed an activity score greater than two times the standard deviation from the mean of the synonymous distribution'; 'almost all dasatinib-resistant mutations were either activating (~65%) or WT-like (~30%)'.",
+  "confidence": "high",
+  "note": "ProteinGym metadata says 'Fluorescence measurement' but the paper's assay is barcode-sequenced yeast outgrowth."
+ },
+ {
+  "DMS_id": "SRC_HUMAN_Nguyen_2022",
+  "measure": "dependence of Src kinase activity on the chaperone Hsp90: yeast growth suppression by Src catalytic-domain variants measured with and without the Hsp90 inhibitor radicicol; the benchmark flips the paper's client score so that higher means stronger Hsp90 dependence",
+  "high": "the variant is a strong Hsp90 client: its kinase activity (and hence its toxicity to yeast) drops sharply when Hsp90 is inhibited, so yeast growth recovers in radicicol",
+  "raw_direction_meaning": "Raw client score = calibrated radicicol activity score minus DMSO activity score (range -3.04 to 2.56); negative = strong Hsp90 dependence, near 0 = weak client (Src wild type 0.27); positive = inactive variants (K298M 1.09). ProteinGym multiplies by -1, so high DMS_score = strong Hsp90 dependence; inactive and non-client variants score low.",
+  "directionality": -1,
+  "evidence": "Nguyen 2023 Protein Sci Results 2.1 and Fig. 2 (opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC10273359/): 'Client scores ranged from -3.04 to 2.56, with negative values indicating a strong dependence on Hsp90'; 84 variants below 2 SD of the synonymous distribution are 'functionally dependent clients'; growth of functionally dependent clients is rescued by Hsp90 inhibition. Numerical check: ProteinGym DMS_score range is -2.557 to +3.045, i.e. exactly the negated paper range.",
+  "confidence": "high",
+  "note": "Only about 5% of variants exceed the cutoff (0.536); Pro/Asp/Lys (inactive) are lowest, consistent with 'dependence correlates with activity'. The score is not kinase activity itself."
+ },
+ {
+  "DMS_id": "SUMO1_HUMAN_Weile_2017",
+  "measure": "ability of human SUMO1 to rescue the growth at the restrictive temperature of yeast carrying a temperature-sensitive allele of its ortholog SMT3 (complementation)",
+  "high": "the variant rescues yeast growth like wild type",
+  "raw_direction_meaning": "High screen score = growth like wild-type SUMO1 (null = 0, wild type = 1); some variants complement better than wild type.",
+  "directionality": 1,
+  "evidence": "Weile 2017 Mol Syst Biol: yeast ts strains used include 'smt3-331'; pools grown at permissive (25 °C) and selective (37 °C) temperature; TileSeq fitness. Europe PMC full text of PMC5740498 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC5740498/.",
+  "confidence": "high",
+  "note": "The paper presents SUMO1 maps both with and without a transform that turns above-wild-type fitness into 'deleterious'; ProteinGym's 'screenscore' is presumably the untransformed score (Pro/Glu/Trp lowest in the data), direction unaffected."
+ },
+ {
+  "DMS_id": "TPMT_HUMAN_Matreyek_2018",
+  "measure": "steady-state abundance of thiopurine S-methyltransferase (TPMT) in HEK293T cells, measured by VAMP-seq (EGFP-tagged TPMT with an mCherry control, cells sorted by EGFP:mCherry ratio)",
+  "high": "the variant is about as abundant as wild-type TPMT",
+  "raw_direction_meaning": "High abundance score = high TPMT protein level (about 1 = wild-type-like, about 0 = total loss of abundance).",
+  "directionality": 1,
+  "evidence": "Matreyek 2018 Nat Genet Results: 'Abundance scores ranged from about zero, indicating total loss of abundance, to about one, indicating WT-like abundance'; N-terminally EGFP-tagged ORF recombined into an engineered HEK 293T line. Europe PMC full text of PMC5980760 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC5980760/.",
+  "confidence": "high",
+  "note": ""
+ },
+ {
+  "DMS_id": "VKOR1_HUMAN_Chiasson_2020_abundance",
+  "measure": "steady-state abundance of VKORC1 (vitamin K epoxide reductase) in HEK293T cells, measured by VAMP-seq with an eGFP fusion and flow-cytometric sorting",
+  "high": "the variant is about as abundant as wild-type VKOR",
+  "raw_direction_meaning": "High abundance score = higher eGFP:mCherry ratio = more VKOR protein (destabilised variants are degraded).",
+  "directionality": 1,
+  "evidence": "Chiasson 2020 eLife Results/Fig. 1: 'an eGFP reporter is fused to VKOR... a destabilized variant is degraded... leading to low eGFP fluorescence'; cells binned by eGFP:mCherry ratio. Europe PMC full text of PMC7462613 (cached) = https://pmc.ncbi.nlm.nih.gov/articles/PMC7462613/.",
+  "confidence": "high",
+  "note": "Distinct from the activity entry (abundance vs carboxylation activity)."
+ },
+ {
+  "DMS_id": "VKOR1_HUMAN_Chiasson_2020_activity",
+  "measure": "activity of VKORC1 in HEK293 cells lacking endogenous VKOR, read out by vitamin K-dependent gamma-glutamyl carboxylation of a cell-surface Factor IX reporter detected with a carboxylation-specific antibody (flow cytometry)",
+  "high": "the variant keeps wild-type-like VKOR activity (carboxylation of the reporter)",
+  "raw_direction_meaning": "High activity score = more reporter carboxylation (more antibody binding on the cell surface) = more active VKOR.",
+  "directionality": 1,
+  "evidence": "Chiasson 2020 eLife Results 'Multiplexed measurement of VKOR variant activity using a gamma-glutamyl carboxylation reporter': 'if VKOR is active, a Factor IX domain reporter is carboxylated, secreted and retained on the cell surface where it is detected with a carboxylation-specific, fluorophore-labeled antibody... if VKOR is inactive, the reporter is not carboxylated'. https://pmc.ncbi.nlm.nih.gov/articles/PMC7462613/ (cached text).",
+  "confidence": "high",
+  "note": "Only 697 variants."
+ },
+ {
+  "DMS_id": "YAP1_HUMAN_Araya_2012",
+  "measure": "binding of the YAP1 (hYAP65) WW domain to its proline-rich peptide ligand GTPPPPYTVG, measured by selection of T7 phage displaying WW-domain variants on immobilised biotinylated peptide; the score is the enrichment slope relative to wild type",
+  "high": "the variant binds the peptide ligand at least as well as the wild-type WW domain",
+  "raw_direction_meaning": "High functional score = variant enriched across three rounds of peptide selection relative to wild type (wild type = 1) = better ligand binding.",
+  "directionality": 1,
+  "evidence": "Araya 2012 PNAS Results: 'library of variants of the hYAP65 WW domain on the surface of T7 bacteriophage... three rounds of selection for binding to a biotinylated form of the GTPPPPYTVG peptide ligand'; 'To calculate a functional score, we divided each variant's slope by the wild type (WT) slope'. Opened PMC page https://pmc.ncbi.nlm.nih.gov/articles/PMC3479514/.",
+  "confidence": "high",
+  "note": "ProteinGym file also contains double mutants; singles are what the exam uses."
+ }
+]

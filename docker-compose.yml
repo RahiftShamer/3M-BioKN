@@ -1,0 +1,33 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: biokn_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${BIOKN_PG_DB:-biokn}
+      POSTGRES_USER: ${BIOKN_PG_USER:-biokn}
+      POSTGRES_PASSWORD: ${BIOKN_PG_PASSWORD:-biokn_local_dev}
+    ports:
+      - "${BIOKN_PG_PORT:-5432}:5432"
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d:ro
+      - ${BIOKN_DATA_DIR:-./data}:/data:ro
+      - biokn_pgdata:/var/lib/postgresql/data
+    command:
+      - postgres
+      - -c
+      - shared_buffers=2GB
+      - -c
+      - work_mem=64MB
+      - -c
+      - maintenance_work_mem=512MB
+      - -c
+      - max_parallel_workers_per_gather=4
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${BIOKN_PG_USER:-biokn} -d ${BIOKN_PG_DB:-biokn}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  biokn_pgdata:

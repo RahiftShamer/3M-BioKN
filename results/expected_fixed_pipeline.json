@@ -1,0 +1,180 @@
+{
+  "description": "Reference scores for the fixed-pipeline control evaluated on the exact same question subsets as the agentic benchmark suite (IQuest-Q1).",
+  "benchmarks": {
+    "P1": {
+      "metric": "AUROC",
+      "scores_4dp": {
+        "hetionet": 0.658,
+        "3m_biokn": 0.7271,
+        "3m_biokn_noP": 0.7044,
+        "none": 0.5834,
+        "optimuskg": 0.6877,
+        "primekg": 0.6915,
+        "train": 0.6897
+      },
+      "scores_3dp": {
+        "hetionet": "0.658",
+        "3m_biokn": "0.727",
+        "3m_biokn_noP": "0.704",
+        "none": "0.583",
+        "optimuskg": "0.688",
+        "primekg": "0.692",
+        "train": "0.690"
+      }
+    },
+    "P2": {
+      "metric": "Top-1 acc.",
+      "scores_4dp": {
+        "none": 0.325,
+        "primekg": 0.31,
+        "hetionet": 0.33,
+        "optimuskg": 0.355,
+        "3m_biokn": 0.62,
+        "3m_biokn_noP": 0.31
+      },
+      "scores_3dp": {
+        "none": "0.325",
+        "primekg": "0.310",
+        "hetionet": "0.330",
+        "optimuskg": "0.355",
+        "3m_biokn": "0.620",
+        "3m_biokn_noP": "0.310"
+      }
+    },
+    "P3": {
+      "metric": "AUROC",
+      "scores_4dp": {
+        "none": 0.7771,
+        "primekg": 0.7964,
+        "hetionet": 0.8019,
+        "optimuskg": 0.7982,
+        "3m_biokn": 0.8586,
+        "3m_biokn_noP": 0.8123
+      },
+      "scores_3dp": {
+        "none": "0.777",
+        "primekg": "0.796",
+        "hetionet": "0.802",
+        "optimuskg": "0.798",
+        "3m_biokn": "0.859",
+        "3m_biokn_noP": "0.812"
+      }
+    },
+    "M1": {
+      "metric": "Spearman",
+      "scores_4dp": {
+        "3m_biokn_noM": 0.2707,
+        "3m_biokn": 0.3795,
+        "none": 0.2443,
+        "optimuskg": 0.2497,
+        "primekg": 0.2339,
+        "hetionet": 0.2415
+      },
+      "scores_3dp": {
+        "3m_biokn_noM": "0.271",
+        "3m_biokn": "0.380",
+        "none": "0.244",
+        "optimuskg": "0.250",
+        "primekg": "0.234",
+        "hetionet": "0.242"
+      }
+    },
+    "M2": {
+      "metric": "AUROC",
+      "scores_4dp": {
+        "3m_biokn": 0.6965,
+        "3m_biokn_noM": 0.5585,
+        "primekg": 0.5309,
+        "hetionet": 0.5836,
+        "none": 0.5544,
+        "optimuskg": 0.5818
+      },
+      "scores_3dp": {
+        "3m_biokn": "0.697",
+        "3m_biokn_noM": "0.559",
+        "primekg": "0.531",
+        "hetionet": "0.584",
+        "none": "0.554",
+        "optimuskg": "0.582"
+      }
+    },
+    "S1": {
+      "metric": "Accuracy",
+      "scores_4dp": {
+        "none": 0.49,
+        "primekg": 0.55,
+        "hetionet": 0.4875,
+        "optimuskg": 0.5625,
+        "3m_biokn": 0.68,
+        "3m_biokn_noS": 0.4925
+      },
+      "scores_3dp": {
+        "none": "0.490",
+        "primekg": "0.550",
+        "hetionet": "0.488",
+        "optimuskg": "0.563",
+        "3m_biokn": "0.680",
+        "3m_biokn_noS": "0.493"
+      }
+    },
+    "S2": {
+      "metric": "AUROC",
+      "scores_4dp": {
+        "none": 0.5656,
+        "primekg": 0.5634,
+        "hetionet": 0.5435,
+        "optimuskg": 0.5112,
+        "3m_biokn": 0.6465,
+        "3m_biokn_noS": 0.5008
+      },
+      "scores_3dp": {
+        "none": "0.566",
+        "primekg": "0.563",
+        "hetionet": "0.544",
+        "optimuskg": "0.511",
+        "3m_biokn": "0.647",
+        "3m_biokn_noS": "0.501"
+      }
+    },
+    "S3": {
+      "metric": "AUROC",
+      "scores_4dp": {
+        "none": 0.4935,
+        "primekg": 0.4893,
+        "hetionet": 0.5044,
+        "optimuskg": 0.696,
+        "3m_biokn": 0.9809,
+        "3m_biokn_noS": 0.496
+      },
+      "scores_3dp": {
+        "none": "0.494",
+        "primekg": "0.489",
+        "hetionet": "0.504",
+        "optimuskg": "0.696",
+        "3m_biokn": "0.981",
+        "3m_biokn_noS": "0.496"
+      }
+    },
+    "M3H": {
+      "metric": "Concordance",
+      "scores_4dp": {
+        "none": 0.5514,
+        "train": 0.5321,
+        "primekg": 0.523,
+        "hetionet": 0.5238,
+        "optimuskg": 0.5157,
+        "3m_biokn": 0.6375,
+        "3m_biokn_noM": 0.5244
+      },
+      "scores_3dp": {
+        "none": "0.551",
+        "train": "0.532",
+        "primekg": "0.523",
+        "hetionet": "0.524",
+        "optimuskg": "0.516",
+        "3m_biokn": "0.637",
+        "3m_biokn_noM": "0.524"
+      }
+    }
+  }
+}

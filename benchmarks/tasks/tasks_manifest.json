@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0.0",
+  "benchmarks": [
+    {
+      "id": "P1",
+      "name": "PerturbQA",
+      "dimension": "Perturbation (P)",
+      "metric": "Per-gene AUROC (auc_per_gene)",
+      "n_evaluated": 200,
+      "n_pool": 665,
+      "n_items_evaluated": 1778,
+      "n_items_pool": 5641,
+      "files": [
+        "P1/questions.jsonl",
+        "P1/test_pairs.parquet",
+        "P1/support.parquet",
+        "P1/subset_P1.json"
+      ],
+      "note": "P1/test_pairs.parquet contains all 23,212 test-split pairs across 4,118 downstream genes; 665 genes with both positive and negative test knockdowns qualify for per-gene AUROC (5,641 pool pairs; 1,778 evaluated pairs in the 200-question subset).",
+      "citation": "Wu et al. (2025) ICLR (PerturbQA); Replogle et al. (2022) Cell 185(14):2559-2575.e28 (doi:10.1016/j.cell.2022.05.013)"
+    },
+    {
+      "id": "P2",
+      "name": "Knockdown identification",
+      "dimension": "Perturbation (P)",
+      "metric": "Top-1 accuracy (5-way forced choice)",
+      "n_evaluated": 200,
+      "n_pool": 200,
+      "n_items_evaluated": 1000,
+      "n_items_pool": 1000,
+      "files": [
+        "P2/questions.json"
+      ],
+      "citation": "Huang et al. (2025) bioRxiv (doi:10.1101/2025.06.11.659105; X-Atlas/Orion HCT116 CRISPRi Perturb-seq)"
+    },
+    {
+      "id": "P3",
+      "name": "Compound response",
+      "dimension": "Perturbation (P)",
+      "metric": "Pooled AUROC",
+      "n_evaluated": 199,
+      "n_pool": 199,
+      "n_items_evaluated": 199,
+      "n_items_pool": 199,
+      "files": [
+        "P3/items.csv",
+        "P3/questions_199.json"
+      ],
+      "citation": "Srivatsan et al. (2020) Science 367(6473):45-51 (doi:10.1126/science.aax6234; MCF7 sci-Plex processed via Chem-PerturBridge, Szalata et al. 2026, arXiv:2605.31522); Hadjikyriacou et al. (2025) Zenodo (doi:10.5281/zenodo.14291446; Novartis DRUG-seq U2OS)"
+    },
+    {
+      "id": "M1",
+      "name": "ProteinGym",
+      "dimension": "Modality (M)",
+      "metric": "Official hierarchical Spearman correlation (imputed)",
+      "n_evaluated": 210,
+      "n_pool": 210,
+      "n_items_evaluated": 8383,
+      "n_items_pool": 8383,
+      "files": [
+        "M1/questions.jsonl",
+        "M1/answers.parquet",
+        "M1/assay_test.json"
+      ],
+      "note": "M1/questions.jsonl and M1/answers.parquet cover all 53 human DMS test assays (210 questions, 8,383 substitutions). M1/assay_test.json provides curated primary-literature readout notes for the 45 non-Tsuboyama assays; the 8 Tsuboyama et al. (2023) folding stability assays carry their readout descriptions directly in M1/questions.jsonl.",
+      "citation": "Notin et al. (2023) NeurIPS Datasets & Benchmarks 36:64331-64379 (doi:10.52202/075280-2810; 53 human DMS assays, including 8 stability assays from Tsuboyama et al. 2023, Nature 620:434-444)"
+    },
+    {
+      "id": "M2",
+      "name": "Mutation--interaction",
+      "dimension": "Modality (M)",
+      "metric": "Pooled AUROC",
+      "n_evaluated": 200,
+      "n_pool": 300,
+      "n_items_evaluated": 474,
+      "n_items_pool": 692,
+      "files": [
+        "M2/questions.parquet",
+        "M2/subset_M2.json"
+      ],
+      "citation": "Sahni et al. (2015) Cell 161(3):647-660 (doi:10.1016/j.cell.2015.04.013); Fragoza et al. (2019) Nat. Commun. 10:4141 (doi:10.1038/s41467-019-11959-3); curated via MutPred-PPI (Stewart et al. 2025, bioRxiv doi:10.64898/2025.12.20.695738; Zenodo doi:10.5281/zenodo.17645488)"
+    },
+    {
+      "id": "M3H",
+      "name": "Methionine oxidation",
+      "dimension": "Modality (M)",
+      "metric": "Mean per-question pairwise concordance",
+      "n_evaluated": 200,
+      "n_pool": 200,
+      "n_items_evaluated": 1293,
+      "n_items_pool": 1293,
+      "files": [
+        "M3H/questions.parquet",
+        "M3H/train_examples.parquet"
+      ],
+      "note": "Machine task key M3H corresponds to benchmark M3 (Methionine oxidation, HR-SPROX) in the paper.",
+      "citation": "Walker et al. (2019) Proc. Natl. Acad. Sci. USA 116(13):6081-6090 (doi:10.1073/pnas.1819851116; HR-SPROX native-lysate methionine oxidation)"
+    },
+    {
+      "id": "S1",
+      "name": "TrIP-seq",
+      "dimension": "Scale (S)",
+      "metric": "Pairwise accuracy",
+      "n_evaluated": 200,
+      "n_pool": 1000,
+      "n_items_evaluated": 200,
+      "n_items_pool": 1000,
+      "files": [
+        "S1/questions.parquet",
+        "S1/subset_S1.json"
+      ],
+      "citation": "Floor and Doudna (2016) eLife 5:e10921 (doi:10.7554/eLife.10921; TrIP-seq isoform translation)"
+    },
+    {
+      "id": "S2",
+      "name": "TFIso1",
+      "dimension": "Scale (S)",
+      "metric": "Question-equal weighted AUROC",
+      "n_evaluated": 89,
+      "n_pool": 89,
+      "n_items_evaluated": 1366,
+      "n_items_pool": 1366,
+      "files": [
+        "S2/questions.parquet"
+      ],
+      "citation": "Lambourne et al. (2025) Molecular Cell 85(7):1445-1466.e13 (doi:10.1016/j.molcel.2025.03.004; TFIso1 TF isoform interactome)"
+    },
+    {
+      "id": "S3",
+      "name": "Exon usage",
+      "dimension": "Scale (S)",
+      "metric": "Mean per-question AUROC",
+      "n_evaluated": 200,
+      "n_pool": 200,
+      "n_items_evaluated": 1228,
+      "n_items_pool": 1228,
+      "files": [
+        "S3/questions.parquet"
+      ],
+      "citation": "ENCODE Project Consortium (2020) Nature 583(7818):699-710 (doi:10.1038/s41586-020-2493-4; Jurkat baseline exon PSI)"
+    },
+    {
+      "id": "3M-Chain",
+      "name": "3M-Chain integrated benchmark",
+      "dimension": "Perturbation + Modality + Scale (P+M+S)",
+      "metric": "Joint 16-way accuracy and stepwise P / S / M accuracies",
+      "n_evaluated": 97,
+      "n_pool": 97,
+      "n_items_evaluated": 388,
+      "n_items_pool": 388,
+      "files": [
+        "3M_Chain/questions.parquet",
+        "3M_Chain/candidates.parquet"
+      ],
+      "citation": "Integrated multi-context CRISPRi/KO (Replogle et al. 2022; Nadig et al. 2025, Nat. Genet. 57:1228-1237; Huang et al. 2025; GSE295214; GSE345058) + ENCODE PSI (2020) + Walker et al. (2019) HR-SPROX"
+    }
+  ]
+}
