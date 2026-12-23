@@ -98,11 +98,11 @@ Repository: [`https://huggingface.co/datasets/rahift/3M-BioKN`](https://huggingf
 
 ### Option B: Zenodo Permanent Archival DOI
 
-Download `3m_biokn_v1.0_a3.tar` from [`https://doi.org/10.5281/zenodo.25567724`](https://doi.org/10.5281/zenodo.25567724) and extract it directly to `./data_a3/`:
+Download `3m_biokn_v1.0_a3.tar.part00`..`part30` and `3m_biokn_v1.0_a3.tar.md5` from [`https://doi.org/10.5281/zenodo.25567724`](https://doi.org/10.5281/zenodo.25567724), verify checksums, and extract directly to `./data_a3/`:
 
 ```bash
-curl -L "https://zenodo.org/records/25567724/files/3m_biokn_v1.0_a3.tar?download=1" -o 3m_biokn_v1.0_a3.tar
-tar -xf 3m_biokn_v1.0_a3.tar
+md5sum -c 3m_biokn_v1.0_a3.tar.md5
+cat 3m_biokn_v1.0_a3.tar.part* | tar -xf -
 export BIOKN_DATA_DIR="$(pwd)/data_a3"
 ```
 
