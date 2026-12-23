@@ -5,6 +5,8 @@
 [![Data Provenance](https://img.shields.io/badge/Provenance-Audited-brightgreen.svg)](DATA_LICENSES.md)
 [![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-336791.svg)](docker-compose.yml)
 [![DuckDB](https://img.shields.io/badge/DuckDB-Zero--Install-FFF000.svg)](biokn/backends/duckdb_backend.py)
+[![Hugging Face Dataset](https://img.shields.io/badge/HuggingFace-rahift%2F3M--BioKN-FFD21E.svg)](https://huggingface.co/datasets/rahift/3M-BioKN)
+[![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25567724-blue.svg)](https://doi.org/10.5281/zenodo.25567724)
 
 **3M-BioKN** is a neuro-symbolic biomedical knowledge network that extends conventional triple-based knowledge graphs along three biological dimensions (**3M**):
 
@@ -18,6 +20,11 @@ Evaluated language models:
 - **IQuest-Q1** (`arXiv:2610.30949`)
 - **DeepSeek-Flash** (`DeepSeek-V4.1-Flash-1017`, 17 October 2026)
 - **GLM-5.3-Flash** (`glm-5.3-flash`, 26 August 2026)
+
+<p align="center">
+  <img src="assets/fig1_overview.png" alt="Figure 1: 3M-BioKN architecture and AI agent workflow" width="100%">
+</p>
+<p align="center"><em><b>Figure 1.</b> 3M-BioKN as symbolic memory for a biomedical AI agent: (a) entities and relations around FDXR; (b) multi-perturbation (P), multi-modal (M), and multi-scale (S) design; (c) unified query tools and a real agent reasoning trace.</em></p>
 
 ---
 
@@ -240,6 +247,31 @@ python benchmarks/rivals/build_rivals.py --raw-dir ./data/rivals --out-dir ./dat
 
 ---
 
+## Paper Results & Biological Case Studies
+
+### Benchmark Evaluation, Ablation & Interpretability Atlas (Figure 2)
+
+<p align="center">
+  <img src="assets/fig2_ablation_interp.png" alt="Figure 2: Evaluation, ablation and interpretability atlas of 3M-BioKN" width="100%">
+</p>
+<p align="center"><em><b>Figure 2.</b> Evaluation across all 27 runs (9 benchmarks × 3 language models), integrated 3M-Chain benchmark, fine-grained ablations, counterfactual swap/rotation tests, and per-question paired outcomes.</em></p>
+
+### Population-Scale Biophysical & Transcriptomic Grounding (Figure 3)
+
+<p align="center">
+  <img src="assets/fig3_bio_landscape.png" alt="Figure 3: Population-scale biophysical and transcriptomic grounding" width="100%">
+</p>
+<p align="center"><em><b>Figure 3.</b> Proteome-wide 3D burial × conservation phase maps on ProteinGym, 15-cell-line ENCODE exon inclusion landscapes, and cross-context calibration on knockdown identification and TFIso1.</em></p>
+
+### Single-Property Biological Case Studies (Figure 4)
+
+<p align="center">
+  <img src="assets/fig4_case_studies.png" alt="Figure 4: Single-property biological case studies" width="100%">
+</p>
+<p align="center"><em><b>Figure 4.</b> Representative single-question reasoning comparisons across perturbation (TMA16 vs. NOP2 in HCT116), modality (NPC1 AlphaFold burial &amp; conservation), and scale (ATP1B3 exon PSI in Jurkat).</em></p>
+
+---
+
 ## Automated Invariant Test Suite
 
 Run the **35+ automated tests (40 test cases) covering 22 numbered invariants** (formal math, scale partial order, PostgreSQL/DuckDB session config, tool sorting, ablation purity, leakage masks, and open-source hygiene):
@@ -263,6 +295,7 @@ BIOKN_DATA_DIR=./data_a3 pytest -v
 ├── pyproject.toml                         # Package metadata & optional [benchmarks,dev,all] extras (Python >= 3.10)
 ├── docker-compose.yml                     # PostgreSQL 16 + auto-init sql/001..004
 ├── sql/                                   # PostgreSQL 16 DDL, 12-level scale order & Eq. (4) SQL functions
+├── assets/                                # Paper figures (Figures 1–4) rendered for documentation
 ├── biokn/                                 # Core Python package (schema, reasoning, PG/DuckDB backends, 7 tools, MCP)
 ├── benchmarks/
 │   ├── benchmark_masks.json               # Transparent leakage-exclusion rules for all 10 benchmarks
