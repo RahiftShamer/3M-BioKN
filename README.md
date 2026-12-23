@@ -321,12 +321,11 @@ BIOKN_DATA_DIR=./data_a3 pytest -v
 
 ## Authors & Contact
 
-**Hongyu Chen**<sup>1,2</sup>, **Bingkun Zhao**<sup>2</sup>, **Zhuorui Jiang**<sup>1,2</sup>, **Cheng Gui**<sup>2</sup>, **Yi Luo**<sup>1,2</sup>, **Beining Bao**<sup>1,2</sup>, **Hongsen Liang**<sup>3</sup>, **Tianchi Lu**<sup>4</sup>, **Yao Wang**<sup>2</sup>, **Xiaoyun Huang**<sup>2</sup>, **Maolin Wang**<sup>2,*</sup>, **Jun Yan**<sup>1,2,*</sup>
+**Hongyu Chen**<sup>1,2</sup>, **Bingkun Zhao**<sup>2</sup>, **Zhuorui Jiang**<sup>1,2</sup>, **Cheng Gui**<sup>2</sup>, **Yi Luo**<sup>1,2</sup>, **Beining Bao**<sup>1,2</sup>, **Hongsen Liang**<sup>2</sup>, **Tianchi Lu**<sup>3</sup>, **Yao Wang**<sup>2</sup>, **Xiaoyun Huang**<sup>2</sup>, **Maolin Wang**<sup>2,*</sup>, **Jun Yan**<sup>1,2,*</sup>
 
 1. Department of Biostatistics, City University of Hong Kong, Hong Kong SAR, China
 2. Hong Kong Institute of AI for Science (HKAI-Sci), City University of Hong Kong, Hong Kong SAR, China
-3. Department of Biomedical Sciences, City University of Hong Kong, Hong Kong SAR, China
-4. The Hong Kong Polytechnic University, Hong Kong SAR, China
+3. The Hong Kong Polytechnic University, Hong Kong SAR, China
 
 <sup>*</sup>**Corresponding authors:** Jun Yan (`yan.jun@cityu.edu.hk`), Maolin Wang (`morin.wang@my.cityu.edu.hk`)
 
